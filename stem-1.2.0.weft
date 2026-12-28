@@ -1,0 +1,5387 @@
+fibercode 1
+weft stem 4
+warp 620b30036b4bf970f56da0ba984ac0cae0117d2b2a2c11ea1ad7559fdf21c437
+on meaning 1
+text aa3cb9252e669a6177aad757d9487841925120a6a319d6d11fe288aaa15fc06a
+n 400000 {"name":"linen"}
+n 400001 {"name":"female"}
+n 400002 {"name":"east"}
+n 400003 {"name":"winter"}
+n 400004 {"name":"enough"}
+n 400005 {"name":"thing"}
+n 400006 {"name":"being a context"}
+n 400007 {"name":"man"}
+n 400008 {"name":"words"}
+n 400009 {"name":"bent"}
+n 400010 {"name":"sister"}
+n 400011 {"name":"whip"}
+n 400012 {"name":"join"}
+n 400014 {"name":"taste"}
+n 400015 {"name":"fall"}
+n 400016 {"name":"oil"}
+n 400017 {"name":"garden"}
+n 400018 {"name":"horse"}
+n 400019 {"name":"nail"}
+n 400020 {"name":"such"}
+n 400021 {"name":"current"}
+n 400022 {"name":"secretary"}
+n 400024 {"name":"last"}
+n 400025 {"name":"disgust"}
+n 400026 {"name":"button"}
+n 400027 {"name":"day"}
+n 400028 {"name":"clean"}
+n 400029 {"name":"push"}
+n 400030 {"name":"moment","plural":"moments"}
+n 400031 {"name":"superset of moments"}
+n 400032 {"name":"intension of moment"}
+n 400033 {"name":"concept no source defines","plural":"concepts no source defines"}
+n 400034 {"name":"superset of concepts no source defines"}
+n 400035 {"name":"intension of concept no source defines"}
+n 400036 {"alias":"IS_THE_ONLY_ROLE_FOR","name":"is the only role for"}
+n 400037 {"name":"increase"}
+n 400038 {"name":"length","plural":"lengths"}
+n 400039 {"name":"superset of lengths"}
+n 400040 {"name":"intension of length"}
+n 400041 {"name":"representative"}
+n 400042 {"name":"effect"}
+n 400043 {"name":"week"}
+n 400044 {"name":"now"}
+n 400046 {"name":"and"}
+n 400047 {"name":"tight"}
+n 400048 {"name":"direction"}
+n 400049 {"name":"meat"}
+n 400050 {"name":"healthy"}
+n 400051 {"name":"kind"}
+n 400052 {"name":"responsible"}
+n 400053 {"name":"happening","plural":"happenings"}
+n 400054 {"name":"superset of happenings"}
+n 400055 {"name":"intension of happening"}
+n 400056 {"name":"step 7 of building a graph from sources"}
+n 400057 {"name":"ant"}
+n 400058 {"name":"play"}
+n 400059 {"name":"parcel"}
+n 400060 {"name":"stating a kind-of edge and linking the supersets","plural":"acts of stating a kind-of edge and linking the supersets"}
+n 400061 {"name":"superset of acts of stating a kind-of edge and linking the supersets"}
+n 400062 {"name":"intension of stating a kind-of edge and linking the supersets"}
+n 400063 {"name":"hope"}
+n 400064 {"name":"floor"}
+n 400065 {"name":"oven"}
+n 400067 {"name":"weeks"}
+n 400068 {"name":"pronoun","plural":"pronouns"}
+n 400069 {"name":"superset of pronouns"}
+n 400070 {"name":"intension of pronoun"}
+n 400071 {"name":"near"}
+n 400072 {"name":"almost"}
+n 400073 {"name":"thick"}
+n 400074 {"name":"flat"}
+n 400075 {"name":"quickly"}
+n 400076 {"name":"talk"}
+n 400077 {"alias":"IS_THE_INVERSE_OF","name":"is the inverse of"}
+n 400078 {"name":"furry"}
+n 400079 {"name":"generalisation that is part of a meaning","plural":"generalisations that are part of a meaning"}
+n 400080 {"name":"superset of generalisations that are part of a meaning"}
+n 400081 {"name":"intension of generalisation that is part of a meaning"}
+n 400082 {"name":"bucket"}
+n 400083 {"name":"tongue"}
+n 400084 {"name":"metal"}
+n 400085 {"name":"library"}
+n 400086 {"name":"period"}
+n 400087 {"name":"plan","plural":"plans"}
+n 400088 {"name":"superset of plans"}
+n 400089 {"name":"intension of plan"}
+n 400090 {"name":"shade"}
+n 400091 {"name":"soft"}
+n 400092 {"name":"pen"}
+n 400093 {"name":"placing a thing in the concept a sign points to","plural":"acts of placing a thing in the concept a sign points to"}
+n 400094 {"name":"superset of acts of placing a thing in the concept a sign points to"}
+n 400095 {"name":"intension of placing a thing in the concept a sign points to"}
+n 400096 {"name":"father"}
+n 400097 {"name":"why"}
+n 400098 {"name":"how"}
+n 400099 {"name":"produce"}
+n 400100 {"name":"take"}
+n 400101 {"name":"brown"}
+n 400102 {"name":"asking the user","plural":"acts of asking the user"}
+n 400103 {"name":"superset of acts of asking the user"}
+n 400104 {"name":"intension of asking the user"}
+n 400106 {"name":"blood"}
+n 400107 {"name":"dear"}
+n 400108 {"name":"relation"}
+n 400109 {"name":"wash"}
+n 400110 {"name":"order"}
+n 400111 {"name":"keeping a phrase in words on a node","plural":"acts of keeping a phrase in words on a node"}
+n 400112 {"name":"superset of acts of keeping a phrase in words on a node"}
+n 400113 {"name":"intension of keeping a phrase in words on a node"}
+n 400114 {"name":"control"}
+n 400115 {"name":"kind-of statement found","plural":"kind-of statements found"}
+n 400116 {"name":"superset of kind-of statements found"}
+n 400117 {"name":"intension of kind-of statement found"}
+n 400118 {"name":"doubt"}
+n 400119 {"name":"store"}
+n 400120 {"name":"middle"}
+n 400121 {"name":"behaviour"}
+n 400122 {"name":"necessary"}
+n 400123 {"name":"walk"}
+n 400125 {"name":"worm"}
+n 400126 {"name":"memory"}
+n 400127 {"name":"coal"}
+n 400128 {"name":"government"}
+n 400129 {"name":"adverb","plural":"adverbs"}
+n 400130 {"name":"superset of adverbs"}
+n 400131 {"name":"intension of adverb"}
+n 400132 {"name":"twist"}
+n 400133 {"name":"tin"}
+n 400134 {"name":"military"}
+n 400135 {"name":"concept a source defines","plural":"concepts a source defines"}
+n 400136 {"name":"superset of concepts a source defines"}
+n 400137 {"name":"intension of concept a source defines"}
+n 400138 {"name":"ship"}
+n 400139 {"alias":"IS_HELD_BY","name":"is held by"}
+n 400140 {"alias":"IS_USED_TO_DERIVE","name":"is used to derive"}
+n 400141 {"name":"shock"}
+n 400142 {"name":"someone is acting","plural":"times someone is acting"}
+n 400143 {"name":"superset of times someone is acting"}
+n 400144 {"name":"intension of someone is acting"}
+n 400145 {"name":"adjective","plural":"adjectives"}
+n 400146 {"name":"superset of adjectives"}
+n 400147 {"name":"intension of adjective"}
+n 400148 {"name":"point"}
+n 400149 {"name":"safe"}
+n 400150 {"name":"tree"}
+n 400151 {"name":"liquid"}
+n 400152 {"name":"star"}
+n 400153 {"name":"fight"}
+n 400154 {"name":"discussion"}
+n 400155 {"name":"balance"}
+n 400156 {"name":"when"}
+n 400157 {"name":"something a source says holds in a context","plural":"things a source says hold in a context"}
+n 400158 {"name":"superset of things a source says hold in a context"}
+n 400159 {"name":"intension of something a source says holds in a context"}
+n 400161 {"name":"decision"}
+n 400162 {"name":"connection"}
+n 400163 {"name":"new"}
+n 400165 {"name":"driving"}
+n 400166 {"name":"old"}
+n 400167 {"name":"bell"}
+n 400168 {"name":"design"}
+n 400169 {"name":"basket"}
+n 400170 {"name":"instance found","plural":"instances found"}
+n 400171 {"name":"superset of instances found"}
+n 400172 {"name":"intension of instance found"}
+n 400173 {"name":"flag"}
+n 400174 {"name":"opposite"}
+n 400175 {"name":"stating a same-as edge","plural":"acts of stating a same-as edge"}
+n 400176 {"name":"superset of acts of stating a same-as edge"}
+n 400177 {"name":"intension of stating a same-as edge"}
+n 400178 {"name":"meal"}
+n 400179 {"name":"leaf"}
+n 400180 {"name":"match"}
+n 400181 {"name":"will"}
+n 400182 {"name":"place"}
+n 400183 {"name":"mother"}
+n 400184 {"name":"spelled word","plural":"spelled words"}
+n 400185 {"name":"superset of spelled words"}
+n 400186 {"name":"intension of spelled word"}
+n 400187 {"name":"woman"}
+n 400188 {"name":"book"}
+n 400190 {"name":"leg"}
+n 400191 {"name":"yes"}
+n 400192 {"alias":"HAS_AS_ITS_UNLESS_EXCEPTED_LIFT","name":"has as its unless-excepted lift"}
+n 400193 {"name":"make"}
+n 400194 {"name":"transport"}
+n 400195 {"name":"silver"}
+n 400198 {"name":"with"}
+n 400199 {"name":"fruit"}
+n 400200 {"name":"open question","plural":"open questions"}
+n 400201 {"name":"superset of open questions"}
+n 400202 {"name":"intension of open question"}
+n 400203 {"name":"great"}
+n 400205 {"name":"stating the answer at a narrower situation","plural":"acts of stating the answer at a narrower situation"}
+n 400206 {"name":"superset of acts of stating the answer at a narrower situation"}
+n 400207 {"name":"intension of stating the answer at a narrower situation"}
+n 400208 {"name":"common"}
+n 400209 {"name":"usedBy"}
+n 400210 {"name":"size"}
+n 400211 {"name":"sticky"}
+n 400212 {"name":"number"}
+n 400213 {"name":"throat"}
+n 400214 {"name":"second"}
+n 400215 {"name":"free"}
+n 400217 {"name":"help"}
+n 400218 {"name":"dog"}
+n 400219 {"name":"organization"}
+n 400220 {"name":"steps in order found","plural":"steps in order found"}
+n 400221 {"name":"superset of steps in order found"}
+n 400222 {"name":"intension of steps in order found"}
+n 400223 {"name":"interest"}
+n 400224 {"name":"big"}
+n 400225 {"alias":"IS_THE_DOMAIN_OF","name":"is the domain of"}
+n 400226 {"name":"ear"}
+n 400227 {"name":"open"}
+n 400228 {"name":"receipt"}
+n 400229 {"name":"dead"}
+n 400230 {"name":"any"}
+n 400231 {"name":"fire"}
+n 400232 {"name":"here"}
+n 400233 {"name":"face"}
+n 400234 {"name":"development"}
+n 400235 {"name":"blow"}
+n 400236 {"name":"placing an instance with no claim","plural":"acts of placing an instance with no claim"}
+n 400237 {"name":"superset of acts of placing an instance with no claim"}
+n 400238 {"name":"intension of placing an instance with no claim"}
+n 400239 {"name":"but"}
+n 400240 {"name":"months"}
+n 400241 {"name":"regular"}
+n 400242 {"name":"rat"}
+n 400243 {"name":"sleep"}
+n 400244 {"name":"support"}
+n 400245 {"name":"quality"}
+n 400246 {"name":"chief"}
+n 400247 {"name":"stating a strict lift","plural":"acts of stating a strict lift"}
+n 400248 {"name":"superset of acts of stating a strict lift"}
+n 400249 {"name":"intension of stating a strict lift"}
+n 400250 {"name":"later"}
+n 400251 {"name":"unit"}
+n 400252 {"name":"story"}
+n 400253 {"name":"porter"}
+n 400254 {"alias":"HAS_AS_A_MEMBER","name":"has as a member"}
+n 400255 {"name":"event"}
+n 400256 {"name":"reading the sources","plural":"acts of reading the sources"}
+n 400257 {"name":"superset of acts of reading the sources"}
+n 400258 {"name":"intension of reading the sources"}
+n 400259 {"alias":"IS_USED_FOR","name":"is used for"}
+n 400260 {"name":"ever"}
+n 400261 {"name":"pot"}
+n 400263 {"name":"fact"}
+n 400264 {"name":"small"}
+n 400265 {"name":"teaching"}
+n 400266 {"name":"loud"}
+n 400267 {"name":"silk"}
+n 400268 {"name":"when"}
+n 400269 {"name":"bit"}
+n 400270 {"name":"against"}
+n 400271 {"name":"stitch"}
+n 400272 {"name":"poison"}
+n 400273 {"name":"male"}
+n 400274 {"name":"existence"}
+n 400275 {"name":"shake"}
+n 400276 {"name":"Lexicon"}
+n 400277 {"name":"money"}
+n 400278 {"name":"mind"}
+n 400279 {"name":"relationship types of the general layer"}
+n 400280 {"name":"linking the supersets alone","plural":"acts of linking the supersets alone"}
+n 400281 {"name":"superset of acts of linking the supersets alone"}
+n 400282 {"name":"intension of linking the supersets alone"}
+n 400283 {"name":"skirt"}
+n 400284 {"name":"sign"}
+n 400285 {"name":"separate"}
+n 400286 {"name":"thunder"}
+n 400287 {"name":"calendar"}
+n 400288 {"name":"roof"}
+n 400289 {"name":"first"}
+n 400290 {"name":"rough"}
+n 400291 {"name":"stating a strict lift of being an instance","plural":"acts of stating a strict lift of being an instance"}
+n 400292 {"name":"superset of acts of stating a strict lift of being an instance"}
+n 400293 {"name":"intension of stating a strict lift of being an instance"}
+n 400294 {"name":"mixed"}
+n 400295 {"name":"spade"}
+n 400299 {"name":"dropping the older version","plural":"acts of dropping the older version"}
+n 400300 {"name":"superset of acts of dropping the older version"}
+n 400301 {"name":"intension of dropping the older version"}
+n 400302 {"name":"keeping","plural":"cases of keeping"}
+n 400303 {"name":"superset of cases of keeping"}
+n 400304 {"name":"intension of keeping"}
+n 400305 {"name":"about"}
+n 400306 {"name":"simple"}
+n 400307 {"name":"up"}
+n 400308 {"name":"stating a lift unless excepted","plural":"acts of stating a lift unless excepted"}
+n 400309 {"name":"superset of acts of stating a lift unless excepted"}
+n 400310 {"name":"intension of stating a lift unless excepted"}
+n 400311 {"name":"sneeze"}
+n 400312 {"name":"happy"}
+n 400313 {"name":"paper"}
+n 400314 {"name":"comb"}
+n 400315 {"name":"room"}
+n 400316 {"name":"flower"}
+n 400317 {"name":"girl"}
+n 400318 {"name":"guide"}
+n 400319 {"name":"no"}
+n 400320 {"name":"tooth"}
+n 400321 {"name":"pull"}
+n 400322 {"name":"off"}
+n 400323 {"name":"history"}
+n 400324 {"name":"cause"}
+n 400325 {"name":"cry"}
+n 400326 {"name":"natural"}
+n 400327 {"name":"eats"}
+n 400328 {"alias":"PRECEDES","name":"precedes"}
+n 400329 {"name":"whistle"}
+n 400330 {"name":"unit"}
+n 400331 {"name":"stage"}
+n 400332 {"name":"stating an order as a rule between acts","plural":"acts of stating an order as a rule between acts"}
+n 400333 {"name":"superset of acts of stating an order as a rule between acts"}
+n 400334 {"name":"intension of stating an order as a rule between acts"}
+n 400335 {"name":"you"}
+n 400336 {"name":"circle"}
+n 400337 {"name":"false"}
+n 400338 {"name":"solid"}
+n 400339 {"name":"serious"}
+n 400340 {"name":"top"}
+n 400341 {"name":"white"}
+n 400342 {"name":"steel"}
+n 400343 {"name":"only"}
+n 400344 {"name":"hand"}
+n 400345 {"name":"thread"}
+n 400346 {"name":"gun"}
+n 400347 {"name":"long"}
+n 400348 {"name":"that"}
+n 400349 {"name":"acid"}
+n 400350 {"name":"pin"}
+n 400351 {"name":"month"}
+n 400352 {"name":"yellow"}
+n 400353 {"name":"front"}
+n 400354 {"name":"waste"}
+n 400355 {"name":"blue"}
+n 400356 {"name":"determiner","plural":"determiners"}
+n 400357 {"name":"superset of determiners"}
+n 400358 {"name":"intension of determiner"}
+n 400359 {"name":"delicate"}
+n 400360 {"name":"bad"}
+n 400361 {"name":"look"}
+n 400362 {"name":"feather"}
+n 400363 {"name":"old"}
+n 400364 {"alias":"CAN_FOLLOW","name":"can follow"}
+n 400365 {"name":"rain"}
+n 400366 {"name":"slow"}
+n 400367 {"name":"stiff"}
+n 400368 {"alias":"IS_DONE_TO","name":"is done to"}
+n 400369 {"name":"arm"}
+n 400370 {"name":"adjustment"}
+n 400371 {"name":"burst"}
+n 400372 {"name":"place"}
+n 400373 {"name":"opinion"}
+n 400374 {"name":"hour"}
+n 400375 {"name":"learning"}
+n 400376 {"name":"wine"}
+n 400377 {"name":"tired"}
+n 400378 {"name":"station"}
+n 400379 {"name":"way"}
+n 400380 {"name":"voice"}
+n 400381 {"alias":"PRESCRIBES","name":"prescribes"}
+n 400382 {"name":"knife"}
+n 400383 {"name":"cake"}
+n 400384 {"name":"important"}
+n 400385 {"name":"medical"}
+n 400386 {"name":"even"}
+n 400387 {"name":"language"}
+n 400388 {"name":"weather"}
+n 400389 {"name":"plane"}
+n 400390 {"alias":"HOLDS","name":"holds"}
+n 400391 {"name":"stating a rule only in words","plural":"acts of stating a rule only in words"}
+n 400392 {"name":"superset of acts of stating a rule only in words"}
+n 400393 {"name":"intension of stating a rule only in words"}
+n 400394 {"name":"nerve"}
+n 400395 {"name":"run"}
+n 400396 {"name":"undeclared relation among three or more things","plural":"undeclared relations among three or more things"}
+n 400397 {"name":"superset of undeclared relations among three or more things"}
+n 400398 {"name":"intension of undeclared relation among three or more things"}
+n 400399 {"name":"step 5 of building a graph from sources"}
+n 400400 {"name":"curtain"}
+n 400401 {"name":"colour"}
+n 400402 {"name":"seed"}
+n 400403 {"name":"carriage"}
+n 400404 {"name":"body","plural":"bodies"}
+n 400405 {"name":"superset of bodies"}
+n 400406 {"name":"intension of body"}
+n 400407 {"name":"pencil"}
+n 400408 {"name":"while"}
+n 400409 {"name":"member"}
+n 400410 {"name":"beautiful"}
+n 400411 {"name":"summer"}
+n 400412 {"name":"lock"}
+n 400413 {"name":"dry"}
+n 400414 {"name":"wool"}
+n 400415 {"name":"drop"}
+n 400416 {"name":"orange"}
+n 400417 {"name":"leather"}
+n 400418 {"name":"angry"}
+n 400419 {"name":"placing by a class thread","plural":"acts of placing by a class thread"}
+n 400420 {"name":"superset of acts of placing by a class thread"}
+n 400421 {"name":"intension of placing by a class thread"}
+n 400422 {"name":"laugh"}
+n 400423 {"alias":"CAN_BE_FOLLOWED_BY","name":"can be followed by"}
+n 400424 {"name":"slip"}
+n 400425 {"name":"step 3 of building a graph from sources"}
+n 400426 {"name":"selection"}
+n 400427 {"name":"egg"}
+n 400428 {"name":"brass"}
+n 400429 {"name":"power"}
+n 400430 {"name":"rail"}
+n 400431 {"name":"glove"}
+n 400432 {"name":"snow"}
+n 400433 {"name":"door"}
+n 400434 {"name":"above"}
+n 400435 {"alias":"HAS_AS_ITS_LIFT","name":"has as its lift"}
+n 400436 {"name":"knee"}
+n 400437 {"name":"farm"}
+n 400438 {"name":"tomorrow"}
+n 400439 {"name":"lexicon","plural":"lexicons"}
+n 400440 {"name":"superset of lexicons"}
+n 400441 {"name":"intension of lexicon"}
+n 400442 {"alias":"FORBIDS_UNLESS_EXCEPTED","name":"forbids unless excepted"}
+n 400443 {"name":"stating an in-context thing outright","plural":"acts of stating an in-context thing outright"}
+n 400444 {"name":"superset of acts of stating an in-context thing outright"}
+n 400445 {"name":"intension of stating an in-context thing outright"}
+n 400446 {"name":"band"}
+n 400447 {"name":"muscle"}
+n 400448 {"name":"daughter"}
+n 400453 {"name":"tray"}
+n 400454 {"name":"making a lexicon entry from a description","plural":"acts of making a lexicon entry from a description"}
+n 400455 {"name":"superset of acts of making a lexicon entry from a description"}
+n 400456 {"name":"intension of making a lexicon entry from a description"}
+n 400457 {"name":"step of a procedure","plural":"steps of a procedure"}
+n 400458 {"name":"superset of steps of a procedure"}
+n 400459 {"name":"intension of step of a procedure"}
+n 400460 {"name":"dropping one of two statements that conflict","plural":"acts of dropping one of two statements that conflict"}
+n 400461 {"name":"superset of acts of dropping one of two statements that conflict"}
+n 400462 {"name":"intension of dropping one of two statements that conflict"}
+n 400463 {"name":"hard"}
+n 400464 {"name":"trouble"}
+n 400465 {"name":"bottle"}
+n 400466 {"name":"want"}
+n 400467 {"name":"cup"}
+n 400468 {"name":"being located","plural":"cases of being located"}
+n 400469 {"name":"superset of cases of being located"}
+n 400470 {"name":"intension of being located"}
+n 400471 {"name":"base"}
+n 400472 {"name":"mass"}
+n 400473 {"name":"group"}
+n 400474 {"name":"calendar"}
+n 400475 {"name":"lift"}
+n 400476 {"name":"green"}
+n 400477 {"name":"count"}
+n 400478 {"name":"late"}
+n 400479 {"name":"ball"}
+n 400480 {"name":"when"}
+n 400481 {"name":"stating a rule unless excepted with its exceptions","plural":"acts of stating a rule unless excepted with its exceptions"}
+n 400482 {"name":"superset of acts of stating a rule unless excepted with its exceptions"}
+n 400483 {"name":"intension of stating a rule unless excepted with its exceptions"}
+n 400484 {"name":"judge"}
+n 400485 {"name":"act only a fixed role may do","plural":"acts only a fixed role may do"}
+n 400486 {"name":"superset of acts only a fixed role may do"}
+n 400487 {"name":"intension of act only a fixed role may do"}
+n 400488 {"name":"drain"}
+n 400489 {"name":"step"}
+n 400490 {"name":"stating who an act is only for","plural":"acts of stating who an act is only for"}
+n 400491 {"name":"superset of acts of stating who an act is only for"}
+n 400492 {"name":"intension of stating who an act is only for"}
+n 400493 {"name":"peace"}
+n 400494 {"name":"hook"}
+n 400495 {"name":"drawer"}
+n 400496 {"name":"stating something within its context","plural":"acts of stating something within its context"}
+n 400497 {"name":"superset of acts of stating something within its context"}
+n 400498 {"name":"intension of stating something within its context"}
+n 400499 {"name":"hospital"}
+n 400500 {"name":"tail"}
+n 400501 {"name":"cat"}
+n 400502 {"name":"window"}
+n 400503 {"name":"form"}
+n 400504 {"name":"song"}
+n 400505 {"name":"have"}
+n 400506 {"name":"rest"}
+n 400507 {"name":"verse"}
+n 400508 {"name":"trick"}
+n 400509 {"name":"theory"}
+n 400510 {"name":"attraction"}
+n 400511 {"name":"pleasure"}
+n 400512 {"name":"religion"}
+n 400513 {"name":"coat"}
+n 400514 {"name":"position"}
+n 400515 {"name":"bright"}
+n 400516 {"name":"suggestion"}
+n 400517 {"name":"happen"}
+n 400518 {"name":"system"}
+n 400519 {"name":"fork"}
+n 400520 {"name":"damage"}
+n 400521 {"name":"pocket"}
+n 400522 {"name":"vessel"}
+n 400523 {"name":"he"}
+n 400524 {"name":"cold"}
+n 400525 {"name":"awake"}
+n 400526 {"name":"grass"}
+n 400527 {"name":"putting who is acting in the situation","plural":"acts of putting who is acting in the situation"}
+n 400528 {"name":"superset of acts of putting who is acting in the situation"}
+n 400529 {"name":"intension of putting who is acting in the situation"}
+n 400530 {"name":"bulb"}
+n 400531 {"name":"placing the cases and asking for signs","plural":"acts of placing the cases and asking for signs"}
+n 400532 {"name":"superset of acts of placing the cases and asking for signs"}
+n 400533 {"name":"intension of placing the cases and asking for signs"}
+n 400534 {"alias":"IS_DONE_BY","name":"is done by"}
+n 400535 {"name":"interjection","plural":"interjections"}
+n 400536 {"name":"superset of interjections"}
+n 400537 {"name":"intension of interjection"}
+n 400538 {"name":"credit"}
+n 400539 {"name":"sort"}
+n 400540 {"name":"through"}
+n 400541 {"name":"experience"}
+n 400542 {"name":"to"}
+n 400543 {"name":"time in a group","plural":"times in a group"}
+n 400544 {"name":"superset of times in a group"}
+n 400545 {"name":"intension of time in a group"}
+n 400546 {"name":"or"}
+n 400547 {"alias":"IS_BROUGHT_ABOUT_BY","name":"is brought about by"}
+n 400548 {"name":"private"}
+n 400549 {"name":"straight"}
+n 400550 {"name":"light"}
+n 400551 {"name":"all"}
+n 400552 {"name":"pair of concepts with the same instances","plural":"pairs of concepts with the same instances"}
+n 400553 {"name":"superset of pairs of concepts with the same instances"}
+n 400554 {"name":"intension of pair of concepts with the same instances"}
+n 400555 {"alias":"HAS_AS_A_PART","name":"has as a part"}
+n 400556 {"name":"tall"}
+n 400557 {"name":"stating a rule with exceptions strictly","plural":"acts of stating a rule with exceptions strictly"}
+n 400558 {"name":"superset of acts of stating a rule with exceptions strictly"}
+n 400559 {"name":"intension of stating a rule with exceptions strictly"}
+n 400560 {"name":"smash"}
+n 400561 {"name":"sky"}
+n 400562 {"name":"preposition","plural":"prepositions"}
+n 400563 {"name":"superset of prepositions"}
+n 400564 {"name":"intension of preposition"}
+n 400565 {"name":"loss"}
+n 400566 {"name":"friend"}
+n 400568 {"name":"across"}
+n 400569 {"name":"smooth"}
+n 400570 {"name":"polish"}
+n 400571 {"name":"below"}
+n 400572 {"name":"send"}
+n 400573 {"name":"wall"}
+n 400574 {"name":"net"}
+n 400575 {"name":"branch"}
+n 400576 {"name":"berry"}
+n 400577 {"name":"conscious"}
+n 400578 {"name":"though"}
+n 400579 {"name":"far"}
+n 400580 {"name":"harbour"}
+n 400581 {"name":"conjunction","plural":"conjunctions"}
+n 400582 {"name":"superset of conjunctions"}
+n 400583 {"name":"intension of conjunction"}
+n 400584 {"name":"finding the relations","plural":"acts of finding the relations"}
+n 400585 {"name":"superset of acts of finding the relations"}
+n 400586 {"name":"intension of finding the relations"}
+n 400587 {"name":"every"}
+n 400588 {"name":"complete"}
+n 400589 {"name":"story","plural":"stories"}
+n 400590 {"name":"superset of stories"}
+n 400591 {"name":"intension of story"}
+n 400592 {"name":"note"}
+n 400593 {"name":"timeline","plural":"timelines"}
+n 400594 {"name":"superset of timelines"}
+n 400595 {"name":"intension of timeline"}
+n 400596 {"name":"crush"}
+n 400597 {"name":"round"}
+n 400598 {"name":"wood"}
+n 400599 {"name":"dog eats cat"}
+n 400600 {"name":"insect"}
+n 400601 {"name":"glass"}
+n 400602 {"name":"time"}
+n 400603 {"name":"fertile"}
+n 400604 {"name":"black"}
+n 400605 {"name":"office"}
+n 400606 {"name":"deep"}
+n 400607 {"name":"pump"}
+n 400608 {"name":"horn"}
+n 400609 {"name":"market"}
+n 400610 {"name":"end"}
+n 400611 {"name":"spoon"}
+n 400612 {"name":"umbrella"}
+n 400613 {"name":"scissors"}
+n 400614 {"name":"stating a procedure and its steps","plural":"acts of stating a procedure and its steps"}
+n 400615 {"name":"superset of acts of stating a procedure and its steps"}
+n 400616 {"name":"intension of stating a procedure and its steps"}
+n 400617 {"name":"humour"}
+n 400618 {"name":"condition"}
+n 400619 {"name":"over"}
+n 400620 {"name":"ink"}
+n 400621 {"alias":"IS_THE_RANGE_OF","name":"is the range of"}
+n 400622 {"name":"equal"}
+n 400624 {"alias":"IS_FOLLOWED_BY","name":"is followed by"}
+n 400625 {"name":"range"}
+n 400626 {"name":"knowledge"}
+n 400627 {"name":"brick"}
+n 400628 {"name":"food"}
+n 400629 {"name":"rate"}
+n 400630 {"name":"sea"}
+n 400631 {"name":"price"}
+n 400632 {"name":"competition"}
+n 400633 {"name":"years"}
+n 400634 {"name":"stick"}
+n 400635 {"name":"stating conditions complete","plural":"acts of stating conditions complete"}
+n 400636 {"name":"superset of acts of stating conditions complete"}
+n 400637 {"name":"intension of stating conditions complete"}
+n 400638 {"name":"feel"}
+n 400639 {"name":"forward"}
+n 400640 {"name":"where"}
+n 400641 {"name":"punishment"}
+n 400642 {"name":"profit"}
+n 400643 {"name":"at"}
+n 400644 {"name":"attack"}
+n 400645 {"name":"hate"}
+n 400646 {"name":"recording a revision","plural":"acts of recording a revision"}
+n 400647 {"name":"superset of acts of recording a revision"}
+n 400648 {"name":"intension of recording a revision"}
+n 400649 {"name":"calendar"}
+n 400650 {"name":"church"}
+n 400651 {"name":"elastic"}
+n 400652 {"alias":"IS_MADE_FROM","name":"is made from"}
+n 400653 {"name":"nation"}
+n 400654 {"name":"cushion"}
+n 400655 {"name":"motion"}
+n 400656 {"name":"red"}
+n 400657 {"name":"south"}
+n 400658 {"name":"stating that a rule doesn't hold","plural":"acts of stating that a rule doesn't hold"}
+n 400659 {"name":"superset of acts of stating that a rule doesn't hold"}
+n 400660 {"name":"intension of stating that a rule doesn't hold"}
+n 400661 {"name":"reason"}
+n 400662 {"name":"if"}
+n 400663 {"name":"days"}
+n 400664 {"name":"right"}
+n 400665 {"name":"rule with exceptions found","plural":"rules with exceptions found"}
+n 400666 {"name":"superset of rules with exceptions found"}
+n 400667 {"name":"intension of rule with exceptions found"}
+n 400668 {"name":"digestion"}
+n 400669 {"alias":"IS_A_KIND_OF","name":"is a kind of"}
+n 400670 {"name":"sponge"}
+n 400671 {"name":"street"}
+n 400672 {"name":"board"}
+n 400673 {"name":"amusement"}
+n 400674 {"name":"ring"}
+n 400675 {"name":"certain"}
+n 400676 {"name":"sudden"}
+n 400677 {"name":"night"}
+n 400678 {"name":"tax"}
+n 400679 {"name":"building a graph from sources"}
+n 400680 {"name":"little"}
+n 400681 {"name":"stating a condition node","plural":"acts of stating a condition node"}
+n 400682 {"name":"superset of acts of stating a condition node"}
+n 400683 {"name":"intension of stating a condition node"}
+n 400684 {"name":"keeping an example in words on the concept it illustrates","plural":"acts of keeping an example in words on the concept it illustrates"}
+n 400685 {"name":"superset of acts of keeping an example in words on the concept it illustrates"}
+n 400686 {"name":"intension of keeping an example in words on the concept it illustrates"}
+n 400687 {"name":"maybe"}
+n 400688 {"name":"relation that reads through nodes","plural":"relations that read through nodes"}
+n 400689 {"name":"superset of relations that read through nodes"}
+n 400690 {"name":"intension of relation that reads through nodes"}
+n 400691 {"name":"stating a same-as edge from equal instances alone","plural":"acts of stating a same-as edge from equal instances alone"}
+n 400692 {"name":"superset of acts of stating a same-as edge from equal instances alone"}
+n 400693 {"name":"intension of stating a same-as edge from equal instances alone"}
+n 400694 {"name":"rub"}
+n 400695 {"name":"some"}
+n 400696 {"name":"after"}
+n 400697 {"name":"pig"}
+n 400698 {"name":"writing"}
+n 400699 {"name":"nose"}
+n 400700 {"name":"automatic"}
+n 400701 {"name":"cut"}
+n 400702 {"name":"army"}
+n 400703 {"name":"part"}
+n 400704 {"name":"operation"}
+n 400705 {"name":"disease"}
+n 400706 {"alias":"HAS_AS_AN_ENTRY","name":"has as an entry"}
+n 400707 {"name":"war"}
+n 400708 {"name":"normal"}
+n 400709 {"name":"hearing"}
+n 400710 {"name":"house"}
+n 400711 {"name":"see"}
+n 400712 {"name":"not"}
+n 400713 {"name":"stocking"}
+n 400714 {"name":"brush"}
+n 400715 {"name":"attempt"}
+n 400716 {"name":"science"}
+n 400717 {"name":"crime"}
+n 400718 {"name":"pipe"}
+n 400719 {"name":"political"}
+n 400720 {"name":"every"}
+n 400721 {"name":"comfort"}
+n 400722 {"name":"thing","plural":"things"}
+n 400723 {"name":"superset of things"}
+n 400724 {"name":"intension of thing"}
+n 400725 {"name":"cotton"}
+n 400726 {"name":"work"}
+n 400727 {"name":"reaction"}
+n 400728 {"name":"say"}
+n 400729 {"name":"test"}
+n 400730 {"name":"stone"}
+n 400731 {"name":"inclusion true only of the instances","plural":"inclusions true only of the instances"}
+n 400732 {"name":"superset of inclusions true only of the instances"}
+n 400733 {"name":"intension of inclusion true only of the instances"}
+n 400734 {"name":"entries"}
+n 400735 {"name":"mouth"}
+n 400736 {"name":"island"}
+n 400737 {"name":"danger"}
+n 400738 {"name":"weave"}
+n 400739 {"name":"dependent"}
+n 400740 {"name":"know"}
+n 400741 {"name":"wound"}
+n 400742 {"name":"nut"}
+n 400743 {"name":"living"}
+n 400744 {"name":"thing"}
+n 400745 {"name":"road"}
+n 400746 {"name":"ice"}
+n 400747 {"name":"concept whose conditions are complete","plural":"concepts whose conditions are complete"}
+n 400748 {"name":"superset of concepts whose conditions are complete"}
+n 400749 {"name":"intension of concept whose conditions are complete"}
+n 400750 {"name":"angle"}
+n 400751 {"name":"monkey"}
+n 400752 {"name":"brake"}
+n 400753 {"name":"process"}
+n 400754 {"name":"canvas"}
+n 400755 {"name":"record"}
+n 400756 {"name":"business"}
+n 400757 {"name":"frame"}
+n 400758 {"name":"public"}
+n 400759 {"name":"belief","plural":"beliefs"}
+n 400760 {"name":"superset of beliefs"}
+n 400761 {"name":"intension of belief"}
+n 400762 {"name":"undeclared relation","plural":"undeclared relations"}
+n 400763 {"name":"superset of undeclared relations"}
+n 400764 {"name":"intension of undeclared relation"}
+n 400765 {"name":"wise"}
+n 400766 {"name":"step 6 of building a graph from sources"}
+n 400768 {"name":"because"}
+n 400769 {"name":"when"}
+n 400770 {"name":"protest"}
+n 400771 {"name":"rice"}
+n 400772 {"name":"brain"}
+n 400773 {"name":"revision","plural":"revisions"}
+n 400774 {"name":"superset of revisions"}
+n 400775 {"name":"intension of revision"}
+n 400776 {"name":"building"}
+n 400777 {"name":"kettle"}
+n 400778 {"name":"dark"}
+n 400779 {"name":"new"}
+n 400780 {"name":"stamp"}
+n 400781 {"name":"jump"}
+n 400782 {"name":"fish"}
+n 400783 {"name":"meeting"}
+n 400784 {"name":"owner"}
+n 400785 {"name":"sock"}
+n 400786 {"name":"addition"}
+n 400787 {"name":"watch"}
+n 400788 {"name":"mist"}
+n 400789 {"name":"smoke"}
+n 400790 {"name":"request"}
+n 400791 {"name":"present"}
+n 400792 {"name":"back"}
+n 400793 {"name":"possible"}
+n 400794 {"name":"dust"}
+n 400795 {"name":"put"}
+n 400796 {"name":"ill"}
+n 400797 {"name":"relation"}
+n 400798 {"name":"cruel"}
+n 400799 {"name":"flame"}
+n 400800 {"name":"judgement no check can settle","plural":"judgements no check can settle"}
+n 400801 {"name":"superset of judgements no check can settle"}
+n 400802 {"name":"intension of judgement no check can settle"}
+n 400803 {"name":"stretch"}
+n 400804 {"name":"quite"}
+n 400805 {"name":"chain"}
+n 400806 {"name":"crack"}
+n 400807 {"name":"square"}
+n 400808 {"name":"exception that only lifts a rule","plural":"exceptions that only lift rules"}
+n 400809 {"name":"superset of exceptions that only lift rules"}
+n 400810 {"name":"intension of exception that only lifts a rule"}
+n 400811 {"alias":"IS_A_CONDITION_OF","name":"is a condition of"}
+n 400812 {"name":"structure"}
+n 400813 {"name":"picture"}
+n 400814 {"name":"second"}
+n 400815 {"name":"a"}
+n 400816 {"name":"finish"}
+n 400817 {"name":"neck"}
+n 400818 {"name":"making two concept nodes and one lexicon entry","plural":"acts of making two concept nodes and one lexicon entry"}
+n 400819 {"name":"superset of acts of making two concept nodes and one lexicon entry"}
+n 400820 {"name":"intension of making two concept nodes and one lexicon entry"}
+n 400821 {"name":"destruction"}
+n 400822 {"name":"let"}
+n 400823 {"name":"offer"}
+n 400824 {"name":"words"}
+n 400825 {"name":"wrong"}
+n 400826 {"name":"something"}
+n 400827 {"name":"industry"}
+n 400828 {"name":"jelly"}
+n 400829 {"name":"sweet"}
+n 400830 {"name":"reading"}
+n 400831 {"name":"shame"}
+n 400832 {"name":"detail"}
+n 400833 {"name":"brother"}
+n 400834 {"name":"milk"}
+n 400835 {"name":"condition","plural":"conditions"}
+n 400836 {"name":"superset of conditions"}
+n 400837 {"name":"intension of condition"}
+n 400838 {"name":"music"}
+n 400839 {"name":"shoe"}
+n 400840 {"name":"material"}
+n 400841 {"name":"sex"}
+n 400842 {"name":"bed"}
+n 400843 {"name":"smile"}
+n 400844 {"name":"keep"}
+n 400845 {"name":"breath"}
+n 400846 {"name":"harmony"}
+n 400847 {"name":"agreement"}
+n 400848 {"name":"engine"}
+n 400849 {"name":"growth"}
+n 400850 {"alias":"IS_PART_OF","name":"is part of"}
+n 400852 {"name":"payment"}
+n 400853 {"name":"year"}
+n 400854 {"alias":"IS_PRECEDED_BY","name":"is preceded by"}
+n 400855 {"name":"earth"}
+n 400856 {"alias":"IS_ONLY_FOR","name":"is only for"}
+n 400857 {"name":"land"}
+n 400858 {"name":"screw"}
+n 400859 {"name":"short"}
+n 400860 {"name":"again"}
+n 400861 {"name":"statement","plural":"statements"}
+n 400862 {"name":"superset of statements"}
+n 400863 {"name":"intension of statement"}
+n 400864 {"name":"when"}
+n 400865 {"name":"camera"}
+n 400866 {"name":"clock"}
+n 400867 {"name":"do"}
+n 400868 {"name":"thought"}
+n 400869 {"name":"the"}
+n 400870 {"name":"knot"}
+n 400871 {"name":"cough"}
+n 400872 {"name":"word with two meanings","plural":"words with two meanings"}
+n 400873 {"name":"superset of words with two meanings"}
+n 400874 {"name":"intension of word with two meanings"}
+n 400875 {"name":"bird"}
+n 400876 {"name":"moon"}
+n 400877 {"name":"north"}
+n 400878 {"name":"amount"}
+n 400879 {"name":"violent"}
+n 400880 {"alias":"IS_LOCATED_IN","name":"is located in"}
+n 400881 {"name":"cook"}
+n 400882 {"name":"needle"}
+n 400883 {"name":"wide"}
+n 400884 {"name":"cow"}
+n 400885 {"name":"knownAs"}
+n 400886 {"name":"use"}
+n 400887 {"name":"keeper"}
+n 400888 {"name":"feeble"}
+n 400889 {"name":"die"}
+n 400890 {"name":"verb","plural":"verbs"}
+n 400891 {"name":"superset of verbs"}
+n 400892 {"name":"intension of verb"}
+n 400893 {"name":"thin"}
+n 400894 {"name":"fear"}
+n 400895 {"name":"together"}
+n 400896 {"alias":"COMES_AFTER","name":"comes after"}
+n 400897 {"name":"debt"}
+n 400898 {"name":"mine"}
+n 400899 {"alias":"UNDERGOES","name":"undergoes"}
+n 400900 {"name":"authority"}
+n 400901 {"name":"toe"}
+n 400902 {"name":"ticket"}
+n 400903 {"name":"ray"}
+n 400904 {"name":"wax"}
+n 400905 {"name":"slope"}
+n 400906 {"name":"by"}
+n 400907 {"name":"burn"}
+n 400908 {"name":"goat"}
+n 400909 {"name":"person"}
+n 400910 {"name":"view"}
+n 400911 {"name":"water"}
+n 400912 {"name":"hanging"}
+n 400913 {"name":"people"}
+n 400914 {"name":"grey"}
+n 400915 {"name":"saying","plural":"sayings"}
+n 400916 {"name":"superset of sayings"}
+n 400917 {"name":"intension of saying"}
+n 400918 {"name":"chemical"}
+n 400919 {"name":"swim"}
+n 400920 {"name":"declaring a relation node","plural":"acts of declaring a relation node"}
+n 400921 {"name":"superset of acts of declaring a relation node"}
+n 400922 {"name":"intension of declaring a relation node"}
+n 400923 {"name":"lexicon entry","plural":"lexicon entries"}
+n 400924 {"name":"superset of lexicon entries"}
+n 400925 {"name":"intension of lexicon entry"}
+n 400926 {"name":"thumb"}
+n 400927 {"name":"jewel"}
+n 400929 {"name":"cloud"}
+n 400930 {"name":"gold"}
+n 400931 {"name":"minute"}
+n 400932 {"name":"need"}
+n 400933 {"name":"relationship types from Tapestry from First Principles"}
+n 400935 {"name":"stem"}
+n 400936 {"name":"rule"}
+n 400937 {"name":"complex"}
+n 400938 {"name":"curve"}
+n 400939 {"name":"statement"}
+n 400940 {"name":"baby"}
+n 400941 {"name":"recurrence","plural":"recurrences"}
+n 400942 {"name":"superset of recurrences"}
+n 400943 {"name":"intension of recurrence"}
+n 400944 {"alias":"ADMITS","name":"admits"}
+n 400945 {"name":"noise"}
+n 400946 {"name":"fiction"}
+n 400947 {"alias":"PRESCRIBES_UNLESS_EXCEPTED","name":"prescribes unless excepted"}
+n 400948 {"name":"cheap"}
+n 400949 {"name":"skin"}
+n 400950 {"name":"hair"}
+n 400951 {"name":"stomach"}
+n 400952 {"name":"married"}
+n 400953 {"name":"level"}
+n 400954 {"name":"under"}
+n 400955 {"name":"think"}
+n 400956 {"alias":"IS_THE_UNLESS_EXCEPTED_LIFT_OF","name":"is the unless-excepted lift of"}
+n 400957 {"name":"special"}
+n 400958 {"name":"train"}
+n 400959 {"name":"company"}
+n 400960 {"name":"question"}
+n 400961 {"name":"body"}
+n 400962 {"name":"west"}
+n 400963 {"name":"one"}
+n 400964 {"name":"changeable fact found","plural":"changeable facts found"}
+n 400965 {"name":"superset of changeable facts found"}
+n 400966 {"name":"intension of changeable fact found"}
+n 400967 {"name":"steam"}
+n 400968 {"name":"between"}
+n 400969 {"name":"change"}
+n 400970 {"name":"than"}
+n 400971 {"name":"error"}
+n 400972 {"name":"two"}
+n 400973 {"name":"step 4 of building a graph from sources"}
+n 400974 {"name":"page"}
+n 400975 {"name":"stating a suggestion","plural":"acts of stating a suggestion"}
+n 400976 {"name":"superset of acts of stating a suggestion"}
+n 400977 {"name":"intension of stating a suggestion"}
+n 400978 {"name":"sheep"}
+n 400979 {"name":"feeling"}
+n 400980 {"name":"son"}
+n 400981 {"name":"respect"}
+n 400982 {"name":"committee"}
+n 400983 {"name":"dress"}
+n 400984 {"name":"supposition","plural":"suppositions"}
+n 400985 {"name":"superset of suppositions"}
+n 400986 {"name":"intension of supposition"}
+n 400987 {"name":"bite"}
+n 400988 {"name":"wet"}
+n 400989 {"name":"being an act"}
+n 400990 {"name":"birth"}
+n 400991 {"name":"wing"}
+n 400992 {"name":"same"}
+n 400993 {"name":"paint"}
+n 400994 {"alias":"IS_WHERE","name":"is where"}
+n 400995 {"name":"being a happening"}
+n 400996 {"name":"sharp"}
+n 400997 {"name":"trade"}
+n 400999 {"name":"very"}
+n 401000 {"name":"parallel"}
+n 401001 {"name":"time between","plural":"times between"}
+n 401002 {"name":"superset of times between"}
+n 401003 {"name":"intension of time between"}
+n 401004 {"name":"when"}
+n 401005 {"name":"down"}
+n 401006 {"name":"sound"}
+n 401007 {"name":"heart"}
+n 401008 {"name":"machine"}
+n 401009 {"name":"boy"}
+n 401010 {"name":"much"}
+n 401011 {"name":"edge"}
+n 401012 {"name":"earlier"}
+n 401013 {"name":"early"}
+n 401014 {"name":"country"}
+n 401015 {"name":"wave"}
+n 401016 {"name":"who"}
+n 401017 {"name":"apparatus"}
+n 401018 {"name":"cork"}
+n 401019 {"name":"example a source supposes","plural":"examples a source supposes"}
+n 401020 {"name":"superset of examples a source supposes"}
+n 401021 {"name":"intension of example a source supposes"}
+n 401022 {"name":"place","plural":"places"}
+n 401023 {"name":"superset of places"}
+n 401024 {"name":"intension of place"}
+n 401025 {"name":"electric"}
+n 401026 {"name":"copper"}
+n 401027 {"name":"shelf"}
+n 401028 {"name":"field"}
+n 401029 {"name":"key"}
+n 401030 {"name":"count"}
+n 401031 {"name":"finger"}
+n 401032 {"name":"soup"}
+n 401033 {"name":"lip"}
+n 401034 {"name":"bone"}
+n 401035 {"name":"cord"}
+n 401036 {"name":"finding the instances and their facts","plural":"acts of finding the instances and their facts"}
+n 401037 {"name":"superset of acts of finding the instances and their facts"}
+n 401038 {"name":"intension of finding the instances and their facts"}
+n 401039 {"name":"noun","plural":"nouns"}
+n 401040 {"name":"superset of nouns"}
+n 401041 {"name":"intension of noun"}
+n 401042 {"name":"bearer"}
+n 401043 {"name":"sign the user reads","plural":"signs the user reads"}
+n 401044 {"name":"superset of signs the user reads"}
+n 401045 {"name":"intension of sign the user reads"}
+n 401046 {"name":"scale"}
+n 401047 {"name":"discovery"}
+n 401048 {"name":"recording an open question","plural":"acts of recording an open question"}
+n 401049 {"name":"superset of acts of recording an open question"}
+n 401050 {"name":"intension of recording an open question"}
+n 401051 {"name":"boiling"}
+n 401052 {"name":"out"}
+n 401053 {"name":"cart"}
+n 401054 {"name":"thing"}
+n 401055 {"name":"morning"}
+n 401056 {"name":"foolish"}
+n 401057 {"name":"art"}
+n 401058 {"name":"river"}
+n 401059 {"name":"amount"}
+n 401060 {"name":"cover"}
+n 401061 {"name":"root"}
+n 401062 {"name":"comparison"}
+n 401063 {"name":"stating a rule","plural":"acts of stating a rule"}
+n 401064 {"name":"superset of acts of stating a rule"}
+n 401065 {"name":"intension of stating a rule"}
+n 401066 {"name":"flight"}
+n 401067 {"name":"instrument"}
+n 401068 {"name":"strange"}
+n 401069 {"name":"iron"}
+n 401070 {"name":"boot"}
+n 401071 {"name":"go"}
+n 401072 {"name":"till"}
+n 401073 {"name":"plant"}
+n 401074 {"name":"clear"}
+n 401075 {"name":"basin"}
+n 401076 {"name":"fat"}
+n 401077 {"name":"high"}
+n 401078 {"name":"prison"}
+n 401079 {"name":"finding the know-how","plural":"acts of finding the know-how"}
+n 401080 {"name":"superset of acts of finding the know-how"}
+n 401081 {"name":"intension of finding the know-how"}
+n 401082 {"name":"act","plural":"acts"}
+n 401083 {"name":"superset of acts"}
+n 401084 {"name":"intension of act"}
+n 401085 {"name":"left"}
+n 401086 {"name":"plate"}
+n 401087 {"name":"blade"}
+n 401089 {"name":"cheese"}
+n 401090 {"name":"declaring a frame","plural":"acts of declaring a frame"}
+n 401091 {"name":"superset of acts of declaring a frame"}
+n 401092 {"name":"intension of declaring a frame"}
+n 401093 {"name":"bridge"}
+n 401094 {"name":"broken"}
+n 401095 {"name":"fold"}
+n 401096 {"name":"for"}
+n 401097 {"alias":"IS_A_MEMBER_OF","name":"is a member of"}
+n 401098 {"name":"act"}
+n 401099 {"name":"expansion"}
+n 401100 {"name":"concept known from its cases","plural":"concepts known from their cases"}
+n 401101 {"name":"superset of concepts known from their cases"}
+n 401102 {"name":"intension of concept known from its cases"}
+n 401103 {"name":"desire"}
+n 401104 {"alias":"POINTS_TO_UNLESS_EXCEPTED","name":"points to unless excepted"}
+n 401105 {"name":"secret"}
+n 401106 {"alias":"POINTS_TO","name":"points to"}
+n 401107 {"name":"description used to point at something","plural":"descriptions used to point at something"}
+n 401108 {"name":"superset of descriptions used to point at something"}
+n 401109 {"name":"intension of description used to point at something"}
+n 401110 {"name":"please"}
+n 401111 {"name":"apple"}
+n 401112 {"name":"live"}
+n 401113 {"name":"table"}
+n 401114 {"name":"loose"}
+n 401115 {"name":"i"}
+n 401116 {"name":"wire"}
+n 401117 {"name":"changeable fact no frame fits","plural":"changeable facts no frame fits"}
+n 401118 {"name":"superset of changeable facts no frame fits"}
+n 401119 {"name":"intension of changeable fact no frame fits"}
+n 401120 {"name":"timeline"}
+n 401121 {"name":"may"}
+n 401122 {"name":"general"}
+n 401123 {"name":"regret"}
+n 401124 {"name":"salt"}
+n 401125 {"name":"news"}
+n 401126 {"name":"group"}
+n 401127 {"name":"keeping both statements and reporting the conflict","plural":"acts of keeping both statements and reporting the conflict"}
+n 401128 {"name":"superset of acts of keeping both statements and reporting the conflict"}
+n 401129 {"name":"intension of keeping both statements and reporting the conflict"}
+n 401130 {"alias":"BRINGS_ABOUT","name":"brings about"}
+n 401131 {"name":"tendency"}
+n 401132 {"name":"town"}
+n 401133 {"name":"chest"}
+n 401134 {"name":"probable"}
+n 401135 {"name":"prose"}
+n 401136 {"name":"shirt"}
+n 401137 {"name":"substance"}
+n 401138 {"name":"map"}
+n 401139 {"name":"love"}
+n 401140 {"name":"role"}
+n 401141 {"name":"foot"}
+n 401142 {"name":"rhythm"}
+n 401143 {"name":"family"}
+n 401144 {"name":"different"}
+n 401145 {"name":"there"}
+n 401146 {"name":"moment"}
+n 401147 {"name":"care"}
+n 401148 {"name":"hat"}
+n 401149 {"name":"dirty"}
+n 401150 {"name":"in"}
+n 401151 {"name":"list"}
+n 401152 {"name":"collecting the conflicts and open judgements","plural":"acts of collecting the conflicts and open judgements"}
+n 401153 {"name":"superset of acts of collecting the conflicts and open judgements"}
+n 401154 {"name":"intension of collecting the conflicts and open judgements"}
+n 401155 {"name":"full"}
+n 401156 {"name":"shut"}
+n 401157 {"name":"cloth"}
+n 401158 {"name":"seat"}
+n 401159 {"alias":"IS_USED_TO_MAKE","name":"is used to make"}
+n 401160 {"name":"sense"}
+n 401161 {"name":"yesterday"}
+n 401162 {"name":"what"}
+n 401163 {"name":"example"}
+n 401164 {"name":"stop"}
+n 401165 {"name":"ready"}
+n 401166 {"name":"powder"}
+n 401167 {"name":"animal"}
+n 401168 {"name":"observation"}
+n 401169 {"name":"fly"}
+n 401170 {"alias":"IS_THE_SAME_AS","name":"is the same as"}
+n 401171 {"name":"school"}
+n 401172 {"alias":"IS_A_USE_OF","name":"is a use of"}
+n 401173 {"name":"argument"}
+n 401174 {"name":"past"}
+n 401175 {"name":"as"}
+n 401176 {"name":"hear"}
+n 401177 {"name":"paste"}
+n 401178 {"name":"surprise"}
+n 401179 {"name":"revision found","plural":"revisions found"}
+n 401180 {"name":"superset of revisions found"}
+n 401181 {"name":"intension of revision found"}
+n 401182 {"name":"wheel"}
+n 401183 {"name":"advertisement"}
+n 401184 {"name":"among"}
+n 401185 {"name":"kiss"}
+n 401186 {"name":"poor"}
+n 401187 {"name":"clash of two rules","plural":"clashes of two rules"}
+n 401188 {"name":"superset of clashes of two rules"}
+n 401189 {"name":"intension of clash of two rules"}
+n 401190 {"name":"start"}
+n 401191 {"name":"exchange"}
+n 401192 {"name":"quantity","plural":"quantities"}
+n 401193 {"name":"superset of quantities"}
+n 401194 {"name":"intension of quantity"}
+n 401195 {"name":"hammer"}
+n 401196 {"name":"on"}
+n 401197 {"name":"when"}
+n 401198 {"name":"be"}
+n 401199 {"name":"invention"}
+n 401200 {"name":"side"}
+n 401201 {"name":"building an example as nodes outright","plural":"acts of building an example as nodes outright"}
+n 401202 {"name":"superset of acts of building an example as nodes outright"}
+n 401203 {"name":"intension of building an example as nodes outright"}
+n 401204 {"name":"arch"}
+n 401205 {"name":"reward"}
+n 401206 {"name":"answer"}
+n 401207 {"name":"box"}
+n 401208 {"name":"touch"}
+n 401209 {"name":"start"}
+n 401210 {"name":"drink"}
+n 401211 {"name":"like"}
+n 401212 {"name":"head"}
+n 401213 {"name":"give"}
+n 401214 {"name":"copy"}
+n 401215 {"name":"person","plural":"people"}
+n 401216 {"name":"superset of people"}
+n 401217 {"name":"intension of person"}
+n 401218 {"name":"space"}
+n 401219 {"name":"law"}
+n 401220 {"name":"bath"}
+n 401221 {"name":"move"}
+n 401222 {"name":"servant"}
+n 401223 {"name":"chin"}
+n 401224 {"name":"sugar"}
+n 401225 {"name":"distance"}
+n 401226 {"name":"quiet"}
+n 401227 {"name":"wind"}
+n 401228 {"name":"quick"}
+n 401229 {"name":"impulse"}
+n 401230 {"name":"being a thing"}
+n 401231 {"name":"trousers"}
+n 401232 {"name":"chalk"}
+n 401233 {"name":"context","plural":"contexts"}
+n 401234 {"name":"superset of contexts"}
+n 401235 {"name":"intension of context"}
+n 401236 {"name":"finding the concepts and their kinds","plural":"acts of finding the concepts and their kinds"}
+n 401237 {"name":"superset of acts of finding the concepts and their kinds"}
+n 401238 {"name":"intension of finding the concepts and their kinds"}
+n 401239 {"name":"narrow"}
+n 401240 {"name":"stating a frame instance with a period slot","plural":"acts of stating a frame instance with a period slot"}
+n 401241 {"name":"superset of acts of stating a frame instance with a period slot"}
+n 401242 {"name":"intension of stating a frame instance with a period slot"}
+n 401243 {"name":"inside"}
+n 401244 {"name":"frequent"}
+n 401245 {"name":"heat"}
+n 401246 {"name":"pain"}
+n 401247 {"name":"roll"}
+n 401248 {"name":"group","plural":"groups"}
+n 401249 {"name":"superset of groups"}
+n 401250 {"name":"intension of group"}
+n 401251 {"name":"procedure","plural":"procedures"}
+n 401252 {"name":"superset of procedures"}
+n 401253 {"name":"intension of procedure"}
+n 401254 {"name":"society"}
+n 401255 {"name":"division"}
+n 401256 {"name":"approval"}
+n 401257 {"name":"print"}
+n 401258 {"name":"of"}
+n 401259 {"name":"seem"}
+n 401260 {"name":"role","plural":"roles"}
+n 401261 {"name":"superset of roles"}
+n 401262 {"name":"intension of role"}
+n 401263 {"name":"future"}
+n 401264 {"name":"able"}
+n 401265 {"name":"good"}
+n 401266 {"name":"value"}
+n 401267 {"name":"part of speech","plural":"parts of speech"}
+n 401268 {"name":"superset of parts of speech"}
+n 401269 {"name":"intension of part of speech"}
+n 401270 {"name":"mountain"}
+n 401271 {"alias":"IS_AN_ENTRY_FOR","name":"is an entry for"}
+n 401272 {"name":"sail"}
+n 401273 {"name":"education"}
+n 401274 {"name":"self"}
+n 401275 {"name":"insurance"}
+n 401276 {"name":"potato"}
+n 401277 {"name":"hollow"}
+n 401278 {"name":"waiting"}
+n 401279 {"name":"sand"}
+n 401280 {"name":"account"}
+n 401281 {"alias":"DOES","name":"does"}
+n 401282 {"name":"generalisation with exceptions","plural":"generalisations with exceptions"}
+n 401283 {"name":"superset of generalisations with exceptions"}
+n 401284 {"name":"intension of generalisation with exceptions"}
+n 401285 {"name":"mark"}
+n 401286 {"name":"line"}
+n 401287 {"name":"fixed"}
+n 401288 {"name":"someone"}
+n 401289 {"name":"merging two nodes","plural":"acts of merging two nodes"}
+n 401290 {"name":"superset of acts of merging two nodes"}
+n 401291 {"name":"intension of merging two nodes"}
+n 401292 {"name":"who"}
+n 401293 {"name":"question"}
+n 401294 {"name":"question left open on purpose","plural":"questions left open on purpose"}
+n 401295 {"name":"superset of questions left open on purpose"}
+n 401296 {"name":"intension of question left open on purpose"}
+n 401297 {"alias":"IS_DERIVED_FROM","name":"is derived from"}
+n 401298 {"name":"soap"}
+n 401299 {"name":"boat"}
+n 401300 {"name":"kick"}
+n 401301 {"name":"sun"}
+n 401302 {"name":"strong"}
+n 401303 {"name":"from"}
+n 401304 {"name":"attention"}
+n 401305 {"name":"step 1 of building a graph from sources"}
+n 401306 {"name":"step 2 of building a graph from sources"}
+n 401307 {"name":"other"}
+n 401308 {"name":"expert"}
+n 401309 {"name":"this"}
+n 401310 {"name":"journey"}
+n 401311 {"name":"word"}
+n 401312 {"name":"bag"}
+n 401313 {"name":"get"}
+n 401314 {"name":"measure"}
+n 401315 {"name":"low"}
+n 401317 {"name":"can"}
+n 401318 {"name":"eye"}
+n 401319 {"name":"purpose"}
+n 401320 {"name":"young"}
+n 401321 {"name":"act whose doer depends on the thing","plural":"acts whose doer depends on the thing"}
+n 401322 {"name":"superset of acts whose doer depends on the thing"}
+n 401323 {"name":"intension of act whose doer depends on the thing"}
+n 401324 {"name":"ornament"}
+n 401325 {"name":"limit"}
+n 401326 {"name":"grip"}
+n 401327 {"name":"Second brain setup"}
+n 401328 {"name":"air"}
+n 401329 {"name":"manager"}
+n 401330 {"name":"letter"}
+n 401331 {"name":"disagreement between sources","plural":"disagreements between sources"}
+n 401332 {"name":"superset of disagreements between sources"}
+n 401333 {"name":"intension of disagreement between sources"}
+n 401334 {"name":"still"}
+n 401335 {"alias":"IS_THE_LIFT_OF","name":"is the lift of"}
+n 401336 {"name":"smell"}
+n 401337 {"name":"sad"}
+n 401338 {"name":"so"}
+n 401339 {"name":"grain"}
+n 401340 {"name":"bee"}
+n 401341 {"name":"collar"}
+n 401342 {"name":"idea"}
+n 401343 {"name":"period","plural":"periods"}
+n 401344 {"name":"superset of periods"}
+n 401345 {"name":"intension of period"}
+n 401346 {"name":"butter"}
+n 401347 {"name":"rule found","plural":"rules found"}
+n 401348 {"name":"superset of rules found"}
+n 401349 {"name":"intension of rule found"}
+n 401350 {"name":"snake"}
+n 401351 {"name":"true"}
+n 401352 {"name":"property"}
+n 401353 {"name":"come"}
+n 401354 {"name":"chance"}
+n 401355 {"name":"well"}
+n 401356 {"name":"lead"}
+n 401357 {"name":"bitter"}
+n 401358 {"name":"going by a name","plural":"cases of going by a name"}
+n 401359 {"name":"superset of cases of going by a name"}
+n 401360 {"name":"intension of going by a name"}
+n 401361 {"name":"physical"}
+n 401362 {"name":"rod"}
+n 401363 {"name":"generalisation true only of the instances","plural":"generalisations true only of the instances"}
+n 401364 {"name":"superset of generalisations true only of the instances"}
+n 401365 {"name":"intension of generalisation true only of the instances"}
+n 401366 {"name":"card"}
+n 401367 {"name":"calendar","plural":"calendars"}
+n 401368 {"name":"superset of calendars"}
+n 401369 {"name":"intension of calendar"}
+n 401370 {"name":"belief"}
+n 401371 {"name":"turn"}
+n 401372 {"name":"more"}
+n 401373 {"name":"warm"}
+n 401374 {"name":"fowl"}
+n 401375 {"name":"bread"}
+n 401376 {"name":"before"}
+n 401377 {"name":"distribution"}
+n 401378 {"name":"plough"}
+n 401379 {"name":"name"}
+n 401380 {"name":"pair of nodes for one thing","plural":"pairs of nodes for one thing"}
+n 401381 {"name":"superset of pairs of nodes for one thing"}
+n 401382 {"name":"intension of pair of nodes for one thing"}
+n 401383 {"name":"force"}
+n 401384 {"name":"death"}
+n 401385 {"name":"weight"}
+n 401386 {"name":"spring"}
+n 401387 {"name":"then"}
+n 401388 {"name":"degree"}
+n 401389 {"name":"hole"}
+n 401390 {"alias":"FORBIDS","name":"forbids"}
+n 401391 {"name":"recorded"}
+n 401392 {"name":"source"}
+n 401393 {"name":"Stem"}
+n 401394 {"alias":"IS_A_STEP_OF","name":"is a step of"}
+n 401395 {"name":"context"}
+n 401396 {"alias":"IS_MEANT_FOR","name":"is meant for"}
+n 401397 {"name":"relation"}
+n 401398 {"alias":"IS_SAID_TO","name":"is said to"}
+n 401399 {"name":"subject"}
+n 401400 {"name":"where"}
+n 401401 {"alias":"HAPPENS_DURING","name":"happens during"}
+n 401402 {"name":"object"}
+n 401403 {"alias":"IS_TAKEN_WHEN","name":"is taken when"}
+n 401404 {"name":"holds"}
+n 401405 {"name":"source","plural":"sources"}
+n 401406 {"name":"superset of sources"}
+n 401407 {"name":"intension of source"}
+n 401408 {"alias":"ASKS_FOR","name":"asks for"}
+n 401409 {"alias":"STARTS_WITH","name":"starts with"}
+n 401410 {"alias":"IS_AN_INSTANCE_OF","name":"is an instance of"}
+n 401411 {"alias":"IS_LEFT_OPEN_BY","name":"is left open by"}
+n 401412 {"alias":"IS_ABOUT","name":"is about"}
+n 401413 {"name":"claim","plural":"claims"}
+n 401414 {"name":"superset of claims"}
+n 401415 {"name":"intension of claim"}
+n 401416 {"alias":"IS_TAKEN_BY","name":"is taken by"}
+n 401417 {"name":"statement claim","plural":"statement claims"}
+n 401418 {"name":"superset of statement claims"}
+n 401419 {"name":"intension of statement claim"}
+n 401420 {"name":"thing"}
+n 401421 {"name":"states of a kind found","plural":"states of a kind found"}
+n 401422 {"name":"superset of states of a kind found"}
+n 401423 {"name":"intension of states of a kind found"}
+n 401424 {"name":"stating the change and setting the field from it","plural":"acts of stating the change and setting the field from it"}
+n 401425 {"name":"superset of acts of stating the change and setting the field from it"}
+n 401426 {"name":"intension of stating the change and setting the field from it"}
+n 401427 {"name":"terminal state","plural":"terminal states"}
+n 401428 {"name":"superset of terminal states"}
+n 401429 {"name":"intension of terminal state"}
+n 401430 {"alias":"IS_A_STATE_REACHED_UNLESS_EXCEPTED_BY","name":"is a state reached unless excepted by"}
+n 401431 {"name":"when"}
+n 401432 {"name":"state"}
+n 401433 {"alias":"CAN_CHANGE_FROM","name":"can change from"}
+n 401434 {"name":"state","plural":"states"}
+n 401435 {"name":"superset of states"}
+n 401436 {"name":"intension of state"}
+n 401437 {"alias":"LEADS_TO_THE_STATE","name":"leads to the state"}
+n 401438 {"alias":"IS_A_STATE_REACHED_BY","name":"is a state reached by"}
+n 401439 {"alias":"CAN_CHANGE_TO","name":"can change to"}
+n 401440 {"name":"being in a state","plural":"cases of being in a state"}
+n 401441 {"name":"superset of cases of being in a state"}
+n 401442 {"name":"intension of being in a state"}
+n 401443 {"alias":"LEADS_TO_THE_STATE_UNLESS_EXCEPTED","name":"leads to the state unless excepted"}
+n 401444 {"name":"changing a state field alone","plural":"acts of changing a state field alone"}
+n 401445 {"name":"superset of acts of changing a state field alone"}
+n 401446 {"name":"intension of changing a state field alone"}
+n 401447 {"name":"stating a list of states","plural":"acts of stating a list of states"}
+n 401448 {"name":"superset of acts of stating a list of states"}
+n 401449 {"name":"intension of stating a list of states"}
+n 401450 {"name":"present state kept in a field","plural":"cases of a present state kept in a field"}
+n 401451 {"name":"superset of cases of a present state kept in a field"}
+n 401452 {"name":"intension of present state kept in a field"}
+n 401453 {"name":"location"}
+n 401454 {"name":"fingerprint"}
+n 401455 {"name":"saying that it was set and that no note says it took place","plural":"acts of saying that it was set and that no note says it took place"}
+n 401456 {"name":"superset of acts of saying that it was set and that no note says it took place"}
+n 401457 {"name":"intension of saying that it was set and that no note says it took place"}
+n 401458 {"name":"repeated happening found","plural":"repeated happenings found"}
+n 401459 {"name":"superset of repeated happenings found"}
+n 401460 {"name":"intension of repeated happening found"}
+n 401461 {"name":"answering from a graph"}
+n 401462 {"name":"stating a claim","plural":"acts of stating a claim"}
+n 401463 {"name":"superset of acts of stating a claim"}
+n 401464 {"name":"intension of stating a claim"}
+n 401465 {"name":"answer about a happening that is only set","plural":"answers about happenings that are only set"}
+n 401466 {"name":"superset of answers about happenings that are only set"}
+n 401467 {"name":"intension of answer about a happening that is only set"}
+n 401468 {"name":"answering from the agent's own knowledge","plural":"acts of answering from the agent's own knowledge"}
+n 401469 {"name":"superset of acts of answering from the agent's own knowledge"}
+n 401470 {"name":"intension of answering from the agent's own knowledge"}
+n 401471 {"name":"reading the whole list","plural":"acts of reading the whole list"}
+n 401472 {"name":"superset of acts of reading the whole list"}
+n 401473 {"name":"intension of reading the whole list"}
+n 401474 {"alias":"IS_RECORDED_FROM","name":"is recorded from"}
+n 401475 {"name":"filling in what no source says","plural":"acts of filling in what no source says"}
+n 401476 {"name":"superset of acts of filling in what no source says"}
+n 401477 {"name":"intension of filling in what no source says"}
+n 401478 {"name":"plain fact found","plural":"plain facts found"}
+n 401479 {"name":"superset of plain facts found"}
+n 401480 {"name":"intension of plain fact found"}
+n 401481 {"name":"nothing found for a question","plural":"cases of nothing found for a question"}
+n 401482 {"name":"superset of cases of nothing found for a question"}
+n 401483 {"name":"intension of nothing found for a question"}
+n 401484 {"name":"group found","plural":"groups found"}
+n 401485 {"name":"superset of groups found"}
+n 401486 {"name":"intension of group found"}
+n 401487 {"name":"giving each side and who says it","plural":"acts of giving each side and who says it"}
+n 401488 {"name":"superset of acts of giving each side and who says it"}
+n 401489 {"name":"intension of giving each side and who says it"}
+n 401490 {"name":"answering from the source's words","plural":"acts of answering from the source's words"}
+n 401491 {"name":"superset of acts of answering from the source's words"}
+n 401492 {"name":"intension of answering from the source's words"}
+n 401493 {"name":"step 4 of answering from a graph"}
+n 401494 {"name":"stating a happening and when it was","plural":"acts of stating a happening and when it was"}
+n 401495 {"name":"superset of acts of stating a happening and when it was"}
+n 401496 {"name":"intension of stating a happening and when it was"}
+n 401497 {"name":"answer that sources disagree on","plural":"answers that sources disagree on"}
+n 401498 {"name":"superset of answers that sources disagree on"}
+n 401499 {"name":"intension of answer that sources disagree on"}
+n 401500 {"name":"taking the cases that hold now","plural":"acts of taking the cases that hold now"}
+n 401501 {"name":"superset of acts of taking the cases that hold now"}
+n 401502 {"name":"intension of taking the cases that hold now"}
+n 401503 {"name":"saying that the graph doesn't say","plural":"acts of saying that the graph doesn't say"}
+n 401504 {"name":"superset of acts of saying that the graph doesn't say"}
+n 401505 {"name":"intension of saying that the graph doesn't say"}
+n 401506 {"name":"report found","plural":"reports found"}
+n 401507 {"name":"superset of reports found"}
+n 401508 {"name":"intension of report found"}
+n 401509 {"name":"source at hand that says otherwise","plural":"sources at hand that say otherwise"}
+n 401510 {"name":"superset of sources at hand that say otherwise"}
+n 401511 {"name":"intension of source at hand that says otherwise"}
+n 401512 {"name":"starts"}
+n 401513 {"name":"limit found","plural":"limits found"}
+n 401514 {"name":"superset of limits found"}
+n 401515 {"name":"intension of limit found"}
+n 401516 {"name":"gathering the rules that reach a situation","plural":"acts of gathering the rules that reach a situation"}
+n 401517 {"name":"superset of acts of gathering the rules that reach a situation"}
+n 401518 {"name":"intension of gathering the rules that reach a situation"}
+n 401519 {"name":"replacing what a source said before","plural":"acts of replacing what a source said before"}
+n 401520 {"name":"superset of acts of replacing what a source said before"}
+n 401521 {"name":"intension of replacing what a source said before"}
+n 401522 {"name":"making a concept of the things that have a trait","plural":"acts of making a concept of the things that have a trait"}
+n 401523 {"name":"superset of acts of making a concept of the things that have a trait"}
+n 401524 {"name":"intension of making a concept of the things that have a trait"}
+n 401525 {"name":"using a word that only a builder knows","plural":"acts of using a word that only a builder knows"}
+n 401526 {"name":"superset of acts of using a word that only a builder knows"}
+n 401527 {"name":"intension of using a word that only a builder knows"}
+n 401528 {"name":"stating a claim that says no","plural":"acts of stating a claim that says no"}
+n 401529 {"name":"superset of acts of stating a claim that says no"}
+n 401530 {"name":"intension of stating a claim that says no"}
+n 401531 {"name":"claims that every source now agrees on","plural":"cases of claims that every source now agrees on"}
+n 401532 {"name":"superset of cases of claims that every source now agrees on"}
+n 401533 {"name":"intension of claims that every source now agrees on"}
+n 401534 {"name":"denial found","plural":"denials found"}
+n 401535 {"name":"superset of denials found"}
+n 401536 {"name":"intension of denial found"}
+n 401537 {"name":"question about what to do","plural":"questions about what to do"}
+n 401538 {"name":"superset of questions about what to do"}
+n 401539 {"name":"intension of question about what to do"}
+n 401540 {"name":"stating together what the lines say","plural":"acts of stating together what the lines say"}
+n 401541 {"name":"superset of acts of stating together what the lines say"}
+n 401542 {"name":"intension of stating together what the lines say"}
+n 401543 {"name":"fact only some sources say","plural":"facts only some sources say"}
+n 401544 {"name":"superset of facts only some sources say"}
+n 401545 {"name":"intension of fact only some sources say"}
+n 401546 {"name":"reporting a conflict that isn't there","plural":"acts of reporting a conflict that isn't there"}
+n 401547 {"name":"superset of acts of reporting a conflict that isn't there"}
+n 401548 {"name":"intension of reporting a conflict that isn't there"}
+n 401549 {"name":"answering with the source","plural":"acts of answering with the source"}
+n 401550 {"name":"superset of acts of answering with the source"}
+n 401551 {"name":"intension of answering with the source"}
+n 401552 {"name":"keeping what someone said as their view","plural":"acts of keeping what someone said as their view"}
+n 401553 {"name":"superset of acts of keeping what someone said as their view"}
+n 401554 {"name":"intension of keeping what someone said as their view"}
+n 401555 {"name":"trait found","plural":"traits found"}
+n 401556 {"name":"superset of traits found"}
+n 401557 {"name":"intension of trait found"}
+n 401558 {"name":"stating a group and who is in it","plural":"acts of stating a group and who is in it"}
+n 401559 {"name":"superset of acts of stating a group and who is in it"}
+n 401560 {"name":"intension of stating a group and who is in it"}
+n 401561 {"name":"stating what a thing is recorded from","plural":"acts of stating what a thing is recorded from"}
+n 401562 {"name":"superset of acts of stating what a thing is recorded from"}
+n 401563 {"name":"intension of stating what a thing is recorded from"}
+n 401564 {"name":"source changed on a fact that can change","plural":"cases of a source changed on a fact that can change"}
+n 401565 {"name":"superset of cases of a source changed on a fact that can change"}
+n 401566 {"name":"intension of source changed on a fact that can change"}
+n 401567 {"name":"stating one condition that holds both","plural":"acts of stating one condition that holds both"}
+n 401568 {"name":"superset of acts of stating one condition that holds both"}
+n 401569 {"name":"intension of stating one condition that holds both"}
+n 401570 {"name":"either of two conditions found","plural":"cases of either of two conditions found"}
+n 401571 {"name":"superset of cases of either of two conditions found"}
+n 401572 {"name":"intension of either of two conditions found"}
+n 401573 {"name":"writing down what the source does say","plural":"acts of writing down what the source does say"}
+n 401574 {"name":"superset of acts of writing down what the source does say"}
+n 401575 {"name":"intension of writing down what the source does say"}
+n 401576 {"name":"part missing that a record must have","plural":"parts missing that a record must have"}
+n 401577 {"name":"superset of parts missing that a record must have"}
+n 401578 {"name":"intension of part missing that a record must have"}
+n 401579 {"name":"detail no source gives","plural":"details no source gives"}
+n 401580 {"name":"superset of details no source gives"}
+n 401581 {"name":"intension of detail no source gives"}
+n 401582 {"name":"lines that fit together","plural":"lines that fit together"}
+n 401583 {"name":"superset of lines that fit together"}
+n 401584 {"name":"intension of lines that fit together"}
+n 401585 {"name":"taking something set as done","plural":"acts of taking something set as done"}
+n 401586 {"name":"superset of acts of taking something set as done"}
+n 401587 {"name":"intension of taking something set as done"}
+n 401588 {"name":"answer that holds only in a context","plural":"answers that hold only in a context"}
+n 401589 {"name":"superset of answers that hold only in a context"}
+n 401590 {"name":"intension of answer that holds only in a context"}
+n 401591 {"name":"question about how something is done","plural":"questions about how something is done"}
+n 401592 {"name":"superset of questions about how something is done"}
+n 401593 {"name":"intension of question about how something is done"}
+n 401594 {"name":"question about how things are now","plural":"questions about how things are now"}
+n 401595 {"name":"superset of questions about how things are now"}
+n 401596 {"name":"intension of question about how things are now"}
+n 401597 {"name":"something to say to the user","plural":"things to say to the user"}
+n 401598 {"name":"superset of things to say to the user"}
+n 401599 {"name":"intension of something to say to the user"}
+n 401600 {"name":"closing the old case and stating a new one","plural":"acts of closing the old case and stating a new one"}
+n 401601 {"name":"superset of acts of closing the old case and stating a new one"}
+n 401602 {"name":"intension of closing the old case and stating a new one"}
+n 401603 {"name":"stating a recurrence","plural":"acts of stating a recurrence"}
+n 401604 {"name":"superset of acts of stating a recurrence"}
+n 401605 {"name":"intension of stating a recurrence"}
+n 401606 {"name":"step 2 of answering from a graph"}
+n 401607 {"name":"source changed on any other fact","plural":"cases of a source changed on any other fact"}
+n 401608 {"name":"superset of cases of a source changed on any other fact"}
+n 401609 {"name":"intension of source changed on any other fact"}
+n 401610 {"name":"saying what an answer holds in","plural":"acts of saying what an answer holds in"}
+n 401611 {"name":"superset of acts of saying what an answer holds in"}
+n 401612 {"name":"intension of saying what an answer holds in"}
+n 401613 {"name":"step 3 of answering from a graph"}
+n 401614 {"name":"reading all that bears on an entry","plural":"acts of reading all that bears on an entry"}
+n 401615 {"name":"superset of acts of reading all that bears on an entry"}
+n 401616 {"name":"intension of reading all that bears on an entry"}
+n 401617 {"name":"answer still missing after a second search","plural":"answers still missing after a second search"}
+n 401618 {"name":"superset of answers still missing after a second search"}
+n 401619 {"name":"intension of answer still missing after a second search"}
+n 401620 {"name":"naming the one who said it as the source","plural":"acts of naming the one who said it as the source"}
+n 401621 {"name":"superset of acts of naming the one who said it as the source"}
+n 401622 {"name":"intension of naming the one who said it as the source"}
+n 401623 {"name":"taking in what a later source says","plural":"acts of taking in what a later source says"}
+n 401624 {"name":"superset of acts of taking in what a later source says"}
+n 401625 {"name":"intension of taking in what a later source says"}
+n 401626 {"name":"naming an amount with its limit","plural":"acts of naming an amount with its limit"}
+n 401627 {"name":"superset of acts of naming an amount with its limit"}
+n 401628 {"name":"intension of naming an amount with its limit"}
+n 401629 {"name":"single happening found","plural":"single happenings found"}
+n 401630 {"name":"superset of single happenings found"}
+n 401631 {"name":"intension of single happening found"}
+n 401632 {"name":"name found","plural":"names found"}
+n 401633 {"name":"superset of names found"}
+n 401634 {"name":"intension of name found"}
+n 401635 {"name":"checking how a claim holds","plural":"acts of checking how a claim holds"}
+n 401636 {"name":"superset of acts of checking how a claim holds"}
+n 401637 {"name":"intension of checking how a claim holds"}
+n 401638 {"name":"happening that is set","plural":"happenings that are set"}
+n 401639 {"name":"superset of happenings that are set"}
+n 401640 {"name":"intension of happening that is set"}
+n 401641 {"name":"later source on a thing","plural":"later sources on a thing"}
+n 401642 {"name":"superset of later sources on a thing"}
+n 401643 {"name":"intension of later source on a thing"}
+n 401644 {"name":"choosing a side in a disagreement","plural":"acts of choosing a side in a disagreement"}
+n 401645 {"name":"superset of acts of choosing a side in a disagreement"}
+n 401646 {"name":"intension of choosing a side in a disagreement"}
+n 401647 {"name":"joining claims that disagree","plural":"acts of joining claims that disagree"}
+n 401648 {"name":"superset of acts of joining claims that disagree"}
+n 401649 {"name":"intension of joining claims that disagree"}
+n 401650 {"name":"finding what a question is about","plural":"acts of finding what a question is about"}
+n 401651 {"name":"superset of acts of finding what a question is about"}
+n 401652 {"name":"intension of finding what a question is about"}
+n 401653 {"name":"stating what a happening is set for","plural":"acts of stating what a happening is set for"}
+n 401654 {"name":"superset of acts of stating what a happening is set for"}
+n 401655 {"name":"intension of stating what a happening is set for"}
+n 401656 {"name":"recording the user's ruling","plural":"acts of recording the user's ruling"}
+n 401657 {"name":"superset of acts of recording the user's ruling"}
+n 401658 {"name":"intension of recording the user's ruling"}
+n 401659 {"name":"question about how many or which","plural":"questions about how many or which"}
+n 401660 {"name":"superset of questions about how many or which"}
+n 401661 {"name":"intension of question about how many or which"}
+n 401662 {"alias":"IS_SET_FOR","name":"is set for"}
+n 401663 {"name":"stating what a name is for","plural":"acts of stating what a name is for"}
+n 401664 {"name":"superset of acts of stating what a name is for"}
+n 401665 {"name":"intension of stating what a name is for"}
+n 401666 {"alias":"DISAGREES_WITH","name":"disagrees with"}
+n 401667 {"name":"stating a fact plainly","plural":"acts of stating a fact plainly"}
+n 401668 {"name":"superset of acts of stating a fact plainly"}
+n 401669 {"name":"intension of stating a fact plainly"}
+n 401670 {"alias":"IS_A_SOURCE_FOR","name":"is a source for"}
+n 401671 {"name":"searching again in other words","plural":"acts of searching again in other words"}
+n 401672 {"name":"superset of acts of searching again in other words"}
+n 401673 {"name":"intension of searching again in other words"}
+n 401674 {"name":"putting a plain fact in place of its claims","plural":"acts of putting a plain fact in place of its claims"}
+n 401675 {"name":"superset of acts of putting a plain fact in place of its claims"}
+n 401676 {"name":"intension of putting a plain fact in place of its claims"}
+n 401677 {"name":"step 1 of answering from a graph"}
+n 401678 {"name":"ruling by the user","plural":"rulings by the user"}
+n 401679 {"name":"superset of rulings by the user"}
+n 401680 {"name":"intension of ruling by the user"}
+n 401681 {"name":"putting a fact in a name or a description","plural":"acts of putting a fact in a name or a description"}
+n 401682 {"name":"superset of acts of putting a fact in a name or a description"}
+n 401683 {"name":"intension of putting a fact in a name or a description"}
+n 401684 {"name":"finishes"}
+n 401685 {"name":"giving the steps in order","plural":"acts of giving the steps in order"}
+n 401686 {"name":"superset of acts of giving the steps in order"}
+n 401687 {"name":"intension of giving the steps in order"}
+n 401688 {"name":"when"}
+n 401689 {"alias":"CAN_COME_UP_IN","name":"can come up in"}
+n 401690 {"name":"keeping someone's words as a saying","plural":"acts of keeping someone's words as a saying"}
+n 401691 {"name":"superset of acts of keeping someone's words as a saying"}
+n 401692 {"name":"intension of keeping someone's words as a saying"}
+n 401693 {"name":"keeping what a narration turns on","plural":"acts of keeping what a narration turns on"}
+n 401694 {"name":"superset of acts of keeping what a narration turns on"}
+n 401695 {"name":"intension of keeping what a narration turns on"}
+n 401696 {"name":"narration found","plural":"narrations found"}
+n 401697 {"name":"superset of narrations found"}
+n 401698 {"name":"intension of narration found"}
+n 401699 {"alias":"IS_ONLY_IN","name":"is only in"}
+n 401700 {"name":"exact words found","plural":"cases of exact words found"}
+n 401701 {"name":"superset of cases of exact words found"}
+n 401702 {"name":"intension of exact words found"}
+t 99008 99004 400030
+t 99008 99004 400033
+t 99008 99004 400038
+t 99008 99004 400053
+t 99008 99004 400060
+t 99008 99004 400068
+t 99008 99004 400079
+t 99008 99004 400087
+t 99008 99004 400093
+t 99008 99004 400102
+t 99008 99004 400111
+t 99008 99004 400115
+t 99008 99004 400129
+t 99008 99004 400135
+t 99008 99004 400142
+t 99008 99004 400145
+t 99008 99004 400157
+t 99008 99004 400170
+t 99008 99004 400175
+t 99008 99004 400184
+t 99008 99004 400200
+t 99008 99004 400205
+t 99008 99004 400220
+t 99008 99004 400236
+t 99008 99004 400247
+t 99008 99004 400256
+t 99008 99004 400280
+t 99008 99004 400291
+t 99008 99004 400299
+t 99008 99004 400302
+t 99008 99004 400308
+t 99008 99004 400332
+t 99008 99004 400356
+t 99008 99004 400391
+t 99008 99004 400396
+t 99008 99004 400404
+t 99008 99004 400419
+t 99008 99004 400439
+t 99008 99004 400443
+t 99008 99004 400454
+t 99008 99004 400457
+t 99008 99004 400460
+t 99008 99004 400468
+t 99008 99004 400481
+t 99008 99004 400485
+t 99008 99004 400490
+t 99008 99004 400496
+t 99008 99004 400527
+t 99008 99004 400531
+t 99008 99004 400535
+t 99008 99004 400543
+t 99008 99004 400552
+t 99008 99004 400557
+t 99008 99004 400562
+t 99008 99004 400581
+t 99008 99004 400584
+t 99008 99004 400589
+t 99008 99004 400593
+t 99008 99004 400614
+t 99008 99004 400635
+t 99008 99004 400646
+t 99008 99004 400658
+t 99008 99004 400665
+t 99008 99004 400681
+t 99008 99004 400684
+t 99008 99004 400688
+t 99008 99004 400691
+t 99008 99004 400722
+t 99008 99004 400731
+t 99008 99004 400747
+t 99008 99004 400759
+t 99008 99004 400762
+t 99008 99004 400773
+t 99008 99004 400800
+t 99008 99004 400808
+t 99008 99004 400818
+t 99008 99004 400835
+t 99008 99004 400861
+t 99008 99004 400872
+t 99008 99004 400890
+t 99008 99004 400915
+t 99008 99004 400920
+t 99008 99004 400923
+t 99008 99004 400941
+t 99008 99004 400964
+t 99008 99004 400975
+t 99008 99004 400984
+t 99008 99004 401001
+t 99008 99004 401019
+t 99008 99004 401022
+t 99008 99004 401036
+t 99008 99004 401039
+t 99008 99004 401043
+t 99008 99004 401048
+t 99008 99004 401063
+t 99008 99004 401079
+t 99008 99004 401082
+t 99008 99004 401090
+t 99008 99004 401100
+t 99008 99004 401107
+t 99008 99004 401117
+t 99008 99004 401127
+t 99008 99004 401152
+t 99008 99004 401179
+t 99008 99004 401187
+t 99008 99004 401192
+t 99008 99004 401201
+t 99008 99004 401215
+t 99008 99004 401233
+t 99008 99004 401236
+t 99008 99004 401240
+t 99008 99004 401248
+t 99008 99004 401251
+t 99008 99004 401260
+t 99008 99004 401267
+t 99008 99004 401282
+t 99008 99004 401289
+t 99008 99004 401294
+t 99008 99004 401321
+t 99008 99004 401331
+t 99008 99004 401343
+t 99008 99004 401347
+t 99008 99004 401358
+t 99008 99004 401363
+t 99008 99004 401367
+t 99008 99004 401380
+t 99008 99004 401405
+t 99008 99004 401413
+t 99008 99004 401417
+t 99008 99004 401421
+t 99008 99004 401424
+t 99008 99004 401427
+t 99008 99004 401434
+t 99008 99004 401440
+t 99008 99004 401444
+t 99008 99004 401447
+t 99008 99004 401450
+t 99008 99004 401455
+t 99008 99004 401458
+t 99008 99004 401462
+t 99008 99004 401465
+t 99008 99004 401468
+t 99008 99004 401471
+t 99008 99004 401475
+t 99008 99004 401478
+t 99008 99004 401481
+t 99008 99004 401484
+t 99008 99004 401487
+t 99008 99004 401490
+t 99008 99004 401494
+t 99008 99004 401497
+t 99008 99004 401500
+t 99008 99004 401503
+t 99008 99004 401506
+t 99008 99004 401509
+t 99008 99004 401513
+t 99008 99004 401516
+t 99008 99004 401519
+t 99008 99004 401522
+t 99008 99004 401525
+t 99008 99004 401528
+t 99008 99004 401531
+t 99008 99004 401534
+t 99008 99004 401537
+t 99008 99004 401540
+t 99008 99004 401543
+t 99008 99004 401546
+t 99008 99004 401549
+t 99008 99004 401552
+t 99008 99004 401555
+t 99008 99004 401558
+t 99008 99004 401561
+t 99008 99004 401564
+t 99008 99004 401567
+t 99008 99004 401570
+t 99008 99004 401573
+t 99008 99004 401576
+t 99008 99004 401579
+t 99008 99004 401582
+t 99008 99004 401585
+t 99008 99004 401588
+t 99008 99004 401591
+t 99008 99004 401594
+t 99008 99004 401597
+t 99008 99004 401600
+t 99008 99004 401603
+t 99008 99004 401607
+t 99008 99004 401610
+t 99008 99004 401614
+t 99008 99004 401617
+t 99008 99004 401620
+t 99008 99004 401623
+t 99008 99004 401626
+t 99008 99004 401629
+t 99008 99004 401632
+t 99008 99004 401635
+t 99008 99004 401638
+t 99008 99004 401641
+t 99008 99004 401644
+t 99008 99004 401647
+t 99008 99004 401650
+t 99008 99004 401653
+t 99008 99004 401656
+t 99008 99004 401659
+t 99008 99004 401663
+t 99008 99004 401667
+t 99008 99004 401671
+t 99008 99004 401674
+t 99008 99004 401678
+t 99008 99004 401681
+t 99008 99004 401685
+t 99008 99004 401690
+t 99008 99004 401693
+t 99008 99004 401696
+t 99008 99004 401700
+t 99008 400225 400036
+t 99008 400225 400856
+t 99008 400225 400944
+t 99008 400225 401172
+t 99008 400225 401443
+t 99008 400225 401689
+t 99008 400621 400036
+t 99008 400621 400259
+t 99008 400621 400856
+t 99008 400621 401396
+t 99008 400621 401403
+t 99008 400621 401408
+t 99008 400621 401410
+t 99008 400621 401416
+t 99008 400621 401430
+t 99009 99007 400279
+t 99009 99007 400933
+t 99009 99032 400797
+t 99009 99032 401397
+t 99009 400225 400192
+t 99009 400225 400435
+t 99009 400225 400956
+t 99009 400225 401335
+t 99009 400621 400192
+t 99009 400621 400435
+t 99009 400621 400956
+t 99009 400621 401335
+t 99010 99004 400031
+t 99010 99004 400034
+t 99010 99004 400039
+t 99010 99004 400054
+t 99010 99004 400061
+t 99010 99004 400069
+t 99010 99004 400080
+t 99010 99004 400088
+t 99010 99004 400094
+t 99010 99004 400103
+t 99010 99004 400112
+t 99010 99004 400116
+t 99010 99004 400130
+t 99010 99004 400136
+t 99010 99004 400143
+t 99010 99004 400146
+t 99010 99004 400158
+t 99010 99004 400171
+t 99010 99004 400176
+t 99010 99004 400185
+t 99010 99004 400201
+t 99010 99004 400206
+t 99010 99004 400221
+t 99010 99004 400237
+t 99010 99004 400248
+t 99010 99004 400257
+t 99010 99004 400281
+t 99010 99004 400292
+t 99010 99004 400300
+t 99010 99004 400303
+t 99010 99004 400309
+t 99010 99004 400333
+t 99010 99004 400357
+t 99010 99004 400392
+t 99010 99004 400397
+t 99010 99004 400405
+t 99010 99004 400420
+t 99010 99004 400440
+t 99010 99004 400444
+t 99010 99004 400455
+t 99010 99004 400458
+t 99010 99004 400461
+t 99010 99004 400469
+t 99010 99004 400482
+t 99010 99004 400486
+t 99010 99004 400491
+t 99010 99004 400497
+t 99010 99004 400528
+t 99010 99004 400532
+t 99010 99004 400536
+t 99010 99004 400544
+t 99010 99004 400553
+t 99010 99004 400558
+t 99010 99004 400563
+t 99010 99004 400582
+t 99010 99004 400585
+t 99010 99004 400590
+t 99010 99004 400594
+t 99010 99004 400615
+t 99010 99004 400636
+t 99010 99004 400647
+t 99010 99004 400659
+t 99010 99004 400666
+t 99010 99004 400682
+t 99010 99004 400685
+t 99010 99004 400689
+t 99010 99004 400692
+t 99010 99004 400723
+t 99010 99004 400732
+t 99010 99004 400748
+t 99010 99004 400760
+t 99010 99004 400763
+t 99010 99004 400774
+t 99010 99004 400801
+t 99010 99004 400809
+t 99010 99004 400819
+t 99010 99004 400836
+t 99010 99004 400862
+t 99010 99004 400873
+t 99010 99004 400891
+t 99010 99004 400916
+t 99010 99004 400921
+t 99010 99004 400924
+t 99010 99004 400942
+t 99010 99004 400965
+t 99010 99004 400976
+t 99010 99004 400985
+t 99010 99004 401002
+t 99010 99004 401020
+t 99010 99004 401023
+t 99010 99004 401037
+t 99010 99004 401040
+t 99010 99004 401044
+t 99010 99004 401049
+t 99010 99004 401064
+t 99010 99004 401080
+t 99010 99004 401083
+t 99010 99004 401091
+t 99010 99004 401101
+t 99010 99004 401108
+t 99010 99004 401118
+t 99010 99004 401128
+t 99010 99004 401153
+t 99010 99004 401180
+t 99010 99004 401188
+t 99010 99004 401193
+t 99010 99004 401202
+t 99010 99004 401216
+t 99010 99004 401234
+t 99010 99004 401237
+t 99010 99004 401241
+t 99010 99004 401249
+t 99010 99004 401252
+t 99010 99004 401261
+t 99010 99004 401268
+t 99010 99004 401283
+t 99010 99004 401290
+t 99010 99004 401295
+t 99010 99004 401322
+t 99010 99004 401332
+t 99010 99004 401344
+t 99010 99004 401348
+t 99010 99004 401359
+t 99010 99004 401364
+t 99010 99004 401368
+t 99010 99004 401381
+t 99010 99004 401406
+t 99010 99004 401414
+t 99010 99004 401418
+t 99010 99004 401422
+t 99010 99004 401425
+t 99010 99004 401428
+t 99010 99004 401435
+t 99010 99004 401441
+t 99010 99004 401445
+t 99010 99004 401448
+t 99010 99004 401451
+t 99010 99004 401456
+t 99010 99004 401459
+t 99010 99004 401463
+t 99010 99004 401466
+t 99010 99004 401469
+t 99010 99004 401472
+t 99010 99004 401476
+t 99010 99004 401479
+t 99010 99004 401482
+t 99010 99004 401485
+t 99010 99004 401488
+t 99010 99004 401491
+t 99010 99004 401495
+t 99010 99004 401498
+t 99010 99004 401501
+t 99010 99004 401504
+t 99010 99004 401507
+t 99010 99004 401510
+t 99010 99004 401514
+t 99010 99004 401517
+t 99010 99004 401520
+t 99010 99004 401523
+t 99010 99004 401526
+t 99010 99004 401529
+t 99010 99004 401532
+t 99010 99004 401535
+t 99010 99004 401538
+t 99010 99004 401541
+t 99010 99004 401544
+t 99010 99004 401547
+t 99010 99004 401550
+t 99010 99004 401553
+t 99010 99004 401556
+t 99010 99004 401559
+t 99010 99004 401562
+t 99010 99004 401565
+t 99010 99004 401568
+t 99010 99004 401571
+t 99010 99004 401574
+t 99010 99004 401577
+t 99010 99004 401580
+t 99010 99004 401583
+t 99010 99004 401586
+t 99010 99004 401589
+t 99010 99004 401592
+t 99010 99004 401595
+t 99010 99004 401598
+t 99010 99004 401601
+t 99010 99004 401604
+t 99010 99004 401608
+t 99010 99004 401611
+t 99010 99004 401615
+t 99010 99004 401618
+t 99010 99004 401621
+t 99010 99004 401624
+t 99010 99004 401627
+t 99010 99004 401630
+t 99010 99004 401633
+t 99010 99004 401636
+t 99010 99004 401639
+t 99010 99004 401642
+t 99010 99004 401645
+t 99010 99004 401648
+t 99010 99004 401651
+t 99010 99004 401654
+t 99010 99004 401657
+t 99010 99004 401660
+t 99010 99004 401664
+t 99010 99004 401668
+t 99010 99004 401672
+t 99010 99004 401675
+t 99010 99004 401679
+t 99010 99004 401682
+t 99010 99004 401686
+t 99010 99004 401691
+t 99010 99004 401694
+t 99010 99004 401697
+t 99010 99004 401701
+t 99011 99004 400032
+t 99011 99004 400035
+t 99011 99004 400040
+t 99011 99004 400055
+t 99011 99004 400062
+t 99011 99004 400070
+t 99011 99004 400081
+t 99011 99004 400089
+t 99011 99004 400095
+t 99011 99004 400104
+t 99011 99004 400113
+t 99011 99004 400117
+t 99011 99004 400131
+t 99011 99004 400137
+t 99011 99004 400144
+t 99011 99004 400147
+t 99011 99004 400159
+t 99011 99004 400172
+t 99011 99004 400177
+t 99011 99004 400186
+t 99011 99004 400202
+t 99011 99004 400207
+t 99011 99004 400222
+t 99011 99004 400238
+t 99011 99004 400249
+t 99011 99004 400258
+t 99011 99004 400282
+t 99011 99004 400293
+t 99011 99004 400301
+t 99011 99004 400304
+t 99011 99004 400310
+t 99011 99004 400334
+t 99011 99004 400358
+t 99011 99004 400393
+t 99011 99004 400398
+t 99011 99004 400406
+t 99011 99004 400421
+t 99011 99004 400441
+t 99011 99004 400445
+t 99011 99004 400456
+t 99011 99004 400459
+t 99011 99004 400462
+t 99011 99004 400470
+t 99011 99004 400483
+t 99011 99004 400487
+t 99011 99004 400492
+t 99011 99004 400498
+t 99011 99004 400529
+t 99011 99004 400533
+t 99011 99004 400537
+t 99011 99004 400545
+t 99011 99004 400554
+t 99011 99004 400559
+t 99011 99004 400564
+t 99011 99004 400583
+t 99011 99004 400586
+t 99011 99004 400591
+t 99011 99004 400595
+t 99011 99004 400616
+t 99011 99004 400637
+t 99011 99004 400648
+t 99011 99004 400660
+t 99011 99004 400667
+t 99011 99004 400683
+t 99011 99004 400686
+t 99011 99004 400690
+t 99011 99004 400693
+t 99011 99004 400724
+t 99011 99004 400733
+t 99011 99004 400749
+t 99011 99004 400761
+t 99011 99004 400764
+t 99011 99004 400775
+t 99011 99004 400802
+t 99011 99004 400810
+t 99011 99004 400820
+t 99011 99004 400837
+t 99011 99004 400863
+t 99011 99004 400874
+t 99011 99004 400892
+t 99011 99004 400917
+t 99011 99004 400922
+t 99011 99004 400925
+t 99011 99004 400943
+t 99011 99004 400966
+t 99011 99004 400977
+t 99011 99004 400986
+t 99011 99004 401003
+t 99011 99004 401021
+t 99011 99004 401024
+t 99011 99004 401038
+t 99011 99004 401041
+t 99011 99004 401045
+t 99011 99004 401050
+t 99011 99004 401065
+t 99011 99004 401081
+t 99011 99004 401084
+t 99011 99004 401092
+t 99011 99004 401102
+t 99011 99004 401109
+t 99011 99004 401119
+t 99011 99004 401129
+t 99011 99004 401154
+t 99011 99004 401181
+t 99011 99004 401189
+t 99011 99004 401194
+t 99011 99004 401203
+t 99011 99004 401217
+t 99011 99004 401235
+t 99011 99004 401238
+t 99011 99004 401242
+t 99011 99004 401250
+t 99011 99004 401253
+t 99011 99004 401262
+t 99011 99004 401269
+t 99011 99004 401284
+t 99011 99004 401291
+t 99011 99004 401296
+t 99011 99004 401323
+t 99011 99004 401333
+t 99011 99004 401345
+t 99011 99004 401349
+t 99011 99004 401360
+t 99011 99004 401365
+t 99011 99004 401369
+t 99011 99004 401382
+t 99011 99004 401407
+t 99011 99004 401415
+t 99011 99004 401419
+t 99011 99004 401423
+t 99011 99004 401426
+t 99011 99004 401429
+t 99011 99004 401436
+t 99011 99004 401442
+t 99011 99004 401446
+t 99011 99004 401449
+t 99011 99004 401452
+t 99011 99004 401457
+t 99011 99004 401460
+t 99011 99004 401464
+t 99011 99004 401467
+t 99011 99004 401470
+t 99011 99004 401473
+t 99011 99004 401477
+t 99011 99004 401480
+t 99011 99004 401483
+t 99011 99004 401486
+t 99011 99004 401489
+t 99011 99004 401492
+t 99011 99004 401496
+t 99011 99004 401499
+t 99011 99004 401502
+t 99011 99004 401505
+t 99011 99004 401508
+t 99011 99004 401511
+t 99011 99004 401515
+t 99011 99004 401518
+t 99011 99004 401521
+t 99011 99004 401524
+t 99011 99004 401527
+t 99011 99004 401530
+t 99011 99004 401533
+t 99011 99004 401536
+t 99011 99004 401539
+t 99011 99004 401542
+t 99011 99004 401545
+t 99011 99004 401548
+t 99011 99004 401551
+t 99011 99004 401554
+t 99011 99004 401557
+t 99011 99004 401560
+t 99011 99004 401563
+t 99011 99004 401566
+t 99011 99004 401569
+t 99011 99004 401572
+t 99011 99004 401575
+t 99011 99004 401578
+t 99011 99004 401581
+t 99011 99004 401584
+t 99011 99004 401587
+t 99011 99004 401590
+t 99011 99004 401593
+t 99011 99004 401596
+t 99011 99004 401599
+t 99011 99004 401602
+t 99011 99004 401605
+t 99011 99004 401609
+t 99011 99004 401612
+t 99011 99004 401616
+t 99011 99004 401619
+t 99011 99004 401622
+t 99011 99004 401625
+t 99011 99004 401628
+t 99011 99004 401631
+t 99011 99004 401634
+t 99011 99004 401637
+t 99011 99004 401640
+t 99011 99004 401643
+t 99011 99004 401646
+t 99011 99004 401649
+t 99011 99004 401652
+t 99011 99004 401655
+t 99011 99004 401658
+t 99011 99004 401661
+t 99011 99004 401665
+t 99011 99004 401669
+t 99011 99004 401673
+t 99011 99004 401676
+t 99011 99004 401680
+t 99011 99004 401683
+t 99011 99004 401687
+t 99011 99004 401692
+t 99011 99004 401695
+t 99011 99004 401698
+t 99011 99004 401702
+t 99017 99004 400279
+t 99017 99004 400933
+t 99020 99007 400031
+t 99020 99007 400034
+t 99020 99007 400039
+t 99020 99007 400054
+t 99020 99007 400061
+t 99020 99007 400069
+t 99020 99007 400080
+t 99020 99007 400088
+t 99020 99007 400094
+t 99020 99007 400103
+t 99020 99007 400112
+t 99020 99007 400116
+t 99020 99007 400130
+t 99020 99007 400136
+t 99020 99007 400143
+t 99020 99007 400146
+t 99020 99007 400158
+t 99020 99007 400171
+t 99020 99007 400176
+t 99020 99007 400185
+t 99020 99007 400201
+t 99020 99007 400206
+t 99020 99007 400221
+t 99020 99007 400237
+t 99020 99007 400248
+t 99020 99007 400257
+t 99020 99007 400281
+t 99020 99007 400292
+t 99020 99007 400300
+t 99020 99007 400303
+t 99020 99007 400309
+t 99020 99007 400333
+t 99020 99007 400357
+t 99020 99007 400392
+t 99020 99007 400397
+t 99020 99007 400405
+t 99020 99007 400420
+t 99020 99007 400440
+t 99020 99007 400444
+t 99020 99007 400455
+t 99020 99007 400458
+t 99020 99007 400461
+t 99020 99007 400469
+t 99020 99007 400482
+t 99020 99007 400486
+t 99020 99007 400491
+t 99020 99007 400497
+t 99020 99007 400528
+t 99020 99007 400532
+t 99020 99007 400536
+t 99020 99007 400544
+t 99020 99007 400553
+t 99020 99007 400558
+t 99020 99007 400563
+t 99020 99007 400582
+t 99020 99007 400585
+t 99020 99007 400590
+t 99020 99007 400594
+t 99020 99007 400615
+t 99020 99007 400636
+t 99020 99007 400647
+t 99020 99007 400659
+t 99020 99007 400666
+t 99020 99007 400682
+t 99020 99007 400685
+t 99020 99007 400689
+t 99020 99007 400692
+t 99020 99007 400723
+t 99020 99007 400732
+t 99020 99007 400748
+t 99020 99007 400760
+t 99020 99007 400763
+t 99020 99007 400774
+t 99020 99007 400801
+t 99020 99007 400809
+t 99020 99007 400819
+t 99020 99007 400836
+t 99020 99007 400862
+t 99020 99007 400873
+t 99020 99007 400891
+t 99020 99007 400916
+t 99020 99007 400921
+t 99020 99007 400924
+t 99020 99007 400942
+t 99020 99007 400965
+t 99020 99007 400976
+t 99020 99007 400985
+t 99020 99007 401002
+t 99020 99007 401020
+t 99020 99007 401023
+t 99020 99007 401037
+t 99020 99007 401040
+t 99020 99007 401044
+t 99020 99007 401049
+t 99020 99007 401064
+t 99020 99007 401080
+t 99020 99007 401083
+t 99020 99007 401091
+t 99020 99007 401101
+t 99020 99007 401108
+t 99020 99007 401118
+t 99020 99007 401128
+t 99020 99007 401153
+t 99020 99007 401180
+t 99020 99007 401188
+t 99020 99007 401193
+t 99020 99007 401202
+t 99020 99007 401216
+t 99020 99007 401234
+t 99020 99007 401237
+t 99020 99007 401241
+t 99020 99007 401249
+t 99020 99007 401252
+t 99020 99007 401261
+t 99020 99007 401268
+t 99020 99007 401283
+t 99020 99007 401290
+t 99020 99007 401295
+t 99020 99007 401322
+t 99020 99007 401332
+t 99020 99007 401344
+t 99020 99007 401348
+t 99020 99007 401359
+t 99020 99007 401364
+t 99020 99007 401368
+t 99020 99007 401381
+t 99020 99007 401406
+t 99020 99007 401414
+t 99020 99007 401418
+t 99020 99007 401422
+t 99020 99007 401425
+t 99020 99007 401428
+t 99020 99007 401435
+t 99020 99007 401441
+t 99020 99007 401445
+t 99020 99007 401448
+t 99020 99007 401451
+t 99020 99007 401456
+t 99020 99007 401459
+t 99020 99007 401463
+t 99020 99007 401466
+t 99020 99007 401469
+t 99020 99007 401472
+t 99020 99007 401476
+t 99020 99007 401479
+t 99020 99007 401482
+t 99020 99007 401485
+t 99020 99007 401488
+t 99020 99007 401491
+t 99020 99007 401495
+t 99020 99007 401498
+t 99020 99007 401501
+t 99020 99007 401504
+t 99020 99007 401507
+t 99020 99007 401510
+t 99020 99007 401514
+t 99020 99007 401517
+t 99020 99007 401520
+t 99020 99007 401523
+t 99020 99007 401526
+t 99020 99007 401529
+t 99020 99007 401532
+t 99020 99007 401535
+t 99020 99007 401538
+t 99020 99007 401541
+t 99020 99007 401544
+t 99020 99007 401547
+t 99020 99007 401550
+t 99020 99007 401553
+t 99020 99007 401556
+t 99020 99007 401559
+t 99020 99007 401562
+t 99020 99007 401565
+t 99020 99007 401568
+t 99020 99007 401571
+t 99020 99007 401574
+t 99020 99007 401577
+t 99020 99007 401580
+t 99020 99007 401583
+t 99020 99007 401586
+t 99020 99007 401589
+t 99020 99007 401592
+t 99020 99007 401595
+t 99020 99007 401598
+t 99020 99007 401601
+t 99020 99007 401604
+t 99020 99007 401608
+t 99020 99007 401611
+t 99020 99007 401615
+t 99020 99007 401618
+t 99020 99007 401621
+t 99020 99007 401624
+t 99020 99007 401627
+t 99020 99007 401630
+t 99020 99007 401633
+t 99020 99007 401636
+t 99020 99007 401639
+t 99020 99007 401642
+t 99020 99007 401645
+t 99020 99007 401648
+t 99020 99007 401651
+t 99020 99007 401654
+t 99020 99007 401657
+t 99020 99007 401660
+t 99020 99007 401664
+t 99020 99007 401668
+t 99020 99007 401672
+t 99020 99007 401675
+t 99020 99007 401679
+t 99020 99007 401682
+t 99020 99007 401686
+t 99020 99007 401691
+t 99020 99007 401694
+t 99020 99007 401697
+t 99020 99007 401701
+t 99023 99004 400086
+t 99023 99004 400156
+t 99023 99004 400163
+t 99023 99004 400166
+t 99023 99004 400182
+t 99023 99004 400209
+t 99023 99004 400214
+t 99023 99004 400250
+t 99023 99004 400251
+t 99023 99004 400268
+t 99023 99004 400287
+t 99023 99004 400409
+t 99023 99004 400474
+t 99023 99004 400477
+t 99023 99004 400480
+t 99023 99004 400587
+t 99023 99004 400649
+t 99023 99004 400734
+t 99023 99004 400744
+t 99023 99004 400769
+t 99023 99004 400797
+t 99023 99004 400816
+t 99023 99004 400824
+t 99023 99004 400864
+t 99023 99004 400885
+t 99023 99004 400887
+t 99023 99004 400960
+t 99023 99004 401004
+t 99023 99004 401012
+t 99023 99004 401030
+t 99023 99004 401042
+t 99023 99004 401054
+t 99023 99004 401059
+t 99023 99004 401120
+t 99023 99004 401126
+t 99023 99004 401140
+t 99023 99004 401162
+t 99023 99004 401190
+t 99023 99004 401292
+t 99023 99004 401391
+t 99023 99004 401392
+t 99023 99004 401395
+t 99023 99004 401397
+t 99023 99004 401399
+t 99023 99004 401400
+t 99023 99004 401402
+t 99023 99004 401404
+t 99023 99004 401420
+t 99023 99004 401431
+t 99023 99004 401432
+t 99023 99004 401453
+t 99023 99004 401454
+t 99023 99004 401512
+t 99023 99004 401684
+t 99023 99004 401688
+t 99029 99004 400032
+t 99029 99004 400035
+t 99029 99004 400040
+t 99029 99004 400055
+t 99029 99004 400062
+t 99029 99004 400070
+t 99029 99004 400081
+t 99029 99004 400089
+t 99029 99004 400095
+t 99029 99004 400104
+t 99029 99004 400113
+t 99029 99004 400117
+t 99029 99004 400131
+t 99029 99004 400137
+t 99029 99004 400144
+t 99029 99004 400147
+t 99029 99004 400159
+t 99029 99004 400172
+t 99029 99004 400177
+t 99029 99004 400186
+t 99029 99004 400202
+t 99029 99004 400207
+t 99029 99004 400222
+t 99029 99004 400238
+t 99029 99004 400249
+t 99029 99004 400258
+t 99029 99004 400282
+t 99029 99004 400293
+t 99029 99004 400301
+t 99029 99004 400304
+t 99029 99004 400310
+t 99029 99004 400334
+t 99029 99004 400358
+t 99029 99004 400393
+t 99029 99004 400398
+t 99029 99004 400406
+t 99029 99004 400421
+t 99029 99004 400441
+t 99029 99004 400445
+t 99029 99004 400456
+t 99029 99004 400459
+t 99029 99004 400462
+t 99029 99004 400470
+t 99029 99004 400483
+t 99029 99004 400487
+t 99029 99004 400492
+t 99029 99004 400498
+t 99029 99004 400529
+t 99029 99004 400533
+t 99029 99004 400537
+t 99029 99004 400545
+t 99029 99004 400554
+t 99029 99004 400559
+t 99029 99004 400564
+t 99029 99004 400583
+t 99029 99004 400586
+t 99029 99004 400591
+t 99029 99004 400595
+t 99029 99004 400616
+t 99029 99004 400637
+t 99029 99004 400648
+t 99029 99004 400660
+t 99029 99004 400667
+t 99029 99004 400683
+t 99029 99004 400686
+t 99029 99004 400690
+t 99029 99004 400693
+t 99029 99004 400724
+t 99029 99004 400733
+t 99029 99004 400749
+t 99029 99004 400761
+t 99029 99004 400764
+t 99029 99004 400775
+t 99029 99004 400802
+t 99029 99004 400810
+t 99029 99004 400820
+t 99029 99004 400837
+t 99029 99004 400863
+t 99029 99004 400874
+t 99029 99004 400892
+t 99029 99004 400917
+t 99029 99004 400922
+t 99029 99004 400925
+t 99029 99004 400943
+t 99029 99004 400966
+t 99029 99004 400977
+t 99029 99004 400986
+t 99029 99004 401003
+t 99029 99004 401021
+t 99029 99004 401024
+t 99029 99004 401038
+t 99029 99004 401041
+t 99029 99004 401045
+t 99029 99004 401050
+t 99029 99004 401065
+t 99029 99004 401081
+t 99029 99004 401084
+t 99029 99004 401092
+t 99029 99004 401102
+t 99029 99004 401109
+t 99029 99004 401119
+t 99029 99004 401129
+t 99029 99004 401154
+t 99029 99004 401181
+t 99029 99004 401189
+t 99029 99004 401194
+t 99029 99004 401203
+t 99029 99004 401217
+t 99029 99004 401235
+t 99029 99004 401238
+t 99029 99004 401242
+t 99029 99004 401250
+t 99029 99004 401253
+t 99029 99004 401262
+t 99029 99004 401269
+t 99029 99004 401284
+t 99029 99004 401291
+t 99029 99004 401296
+t 99029 99004 401323
+t 99029 99004 401333
+t 99029 99004 401345
+t 99029 99004 401349
+t 99029 99004 401360
+t 99029 99004 401365
+t 99029 99004 401369
+t 99029 99004 401382
+t 99029 99004 401407
+t 99029 99004 401415
+t 99029 99004 401419
+t 99029 99004 401423
+t 99029 99004 401426
+t 99029 99004 401429
+t 99029 99004 401436
+t 99029 99004 401442
+t 99029 99004 401446
+t 99029 99004 401449
+t 99029 99004 401452
+t 99029 99004 401457
+t 99029 99004 401460
+t 99029 99004 401464
+t 99029 99004 401467
+t 99029 99004 401470
+t 99029 99004 401473
+t 99029 99004 401477
+t 99029 99004 401480
+t 99029 99004 401483
+t 99029 99004 401486
+t 99029 99004 401489
+t 99029 99004 401492
+t 99029 99004 401496
+t 99029 99004 401499
+t 99029 99004 401502
+t 99029 99004 401505
+t 99029 99004 401508
+t 99029 99004 401511
+t 99029 99004 401515
+t 99029 99004 401518
+t 99029 99004 401521
+t 99029 99004 401524
+t 99029 99004 401527
+t 99029 99004 401530
+t 99029 99004 401533
+t 99029 99004 401536
+t 99029 99004 401539
+t 99029 99004 401542
+t 99029 99004 401545
+t 99029 99004 401548
+t 99029 99004 401551
+t 99029 99004 401554
+t 99029 99004 401557
+t 99029 99004 401560
+t 99029 99004 401563
+t 99029 99004 401566
+t 99029 99004 401569
+t 99029 99004 401572
+t 99029 99004 401575
+t 99029 99004 401578
+t 99029 99004 401581
+t 99029 99004 401584
+t 99029 99004 401587
+t 99029 99004 401590
+t 99029 99004 401593
+t 99029 99004 401596
+t 99029 99004 401599
+t 99029 99004 401602
+t 99029 99004 401605
+t 99029 99004 401609
+t 99029 99004 401612
+t 99029 99004 401616
+t 99029 99004 401619
+t 99029 99004 401622
+t 99029 99004 401625
+t 99029 99004 401628
+t 99029 99004 401631
+t 99029 99004 401634
+t 99029 99004 401637
+t 99029 99004 401640
+t 99029 99004 401643
+t 99029 99004 401646
+t 99029 99004 401649
+t 99029 99004 401652
+t 99029 99004 401655
+t 99029 99004 401658
+t 99029 99004 401661
+t 99029 99004 401665
+t 99029 99004 401669
+t 99029 99004 401673
+t 99029 99004 401676
+t 99029 99004 401680
+t 99029 99004 401683
+t 99029 99004 401687
+t 99029 99004 401692
+t 99029 99004 401695
+t 99029 99004 401698
+t 99029 99004 401702
+t 100022 99004 400276
+t 100022 99004 401327
+t 400006 400811 400087
+t 400006 400811 400589
+t 400006 400811 400759
+t 400006 400811 400984
+t 400030 99005 400031
+t 400032 99006 400030
+t 400033 99005 400034
+t 400033 401390 400635
+t 400033 401689 401306
+t 400035 99006 400033
+t 400036 400077 400856
+t 400038 99005 400039
+t 400040 99006 400038
+t 400053 99005 400054
+t 400053 100029 401082
+t 400054 99007 401083
+t 400054 400225 400547
+t 400054 400225 400624
+t 400054 400225 400896
+t 400054 400225 401130
+t 400054 400225 401401
+t 400054 400225 401662
+t 400054 400621 400547
+t 400054 400621 400624
+t 400054 400621 400896
+t 400054 400621 401130
+t 400055 99006 400053
+t 400056 400423 401306
+t 400056 401394 400679
+t 400056 401408 400102
+t 400060 99005 400061
+t 400062 99006 400060
+t 400068 99005 400069
+t 400069 99004 400335
+t 400069 99004 400523
+t 400069 99004 401016
+t 400069 99004 401115
+t 400070 99006 400068
+t 400079 99005 400080
+t 400079 400381 400681
+t 400079 401689 401306
+t 400081 99006 400079
+t 400086 100003 400040
+t 400087 99005 400088
+t 400089 99006 400087
+t 400093 99005 400094
+t 400095 99006 400093
+t 400102 99005 400103
+t 400104 99006 400102
+t 400111 99005 400112
+t 400113 99006 400111
+t 400115 99005 400116
+t 400115 400381 400060
+t 400115 401390 400291
+t 400115 401689 401306
+t 400117 99006 400115
+t 400129 99005 400130
+t 400130 99004 400004
+t 400130 99004 400044
+t 400130 99004 400071
+t 400130 99004 400072
+t 400130 99004 400075
+t 400130 99004 400097
+t 400130 99004 400098
+t 400130 99004 400232
+t 400130 99004 400260
+t 400130 99004 400307
+t 400130 99004 400343
+t 400130 99004 400386
+t 400130 99004 400438
+t 400130 99004 400579
+t 400130 99004 400639
+t 400130 99004 400640
+t 400130 99004 400687
+t 400130 99004 400696
+t 400130 99004 400712
+t 400130 99004 400804
+t 400130 99004 400860
+t 400130 99004 400895
+t 400130 99004 400999
+t 400130 99004 401005
+t 400130 99004 401052
+t 400130 99004 401145
+t 400130 99004 401161
+t 400130 99004 401197
+t 400130 99004 401334
+t 400130 99004 401338
+t 400130 99004 401355
+t 400130 99004 401372
+t 400130 99004 401376
+t 400130 99004 401387
+t 400131 99006 400129
+t 400135 99005 400136
+t 400135 400381 400681
+t 400135 400947 400635
+t 400135 401689 401306
+t 400137 99006 400135
+t 400139 400077 400390
+t 400140 400077 401297
+t 400142 99005 400143
+t 400144 99006 400142
+t 400145 99005 400146
+t 400146 99004 400001
+t 400146 99004 400009
+t 400146 99004 400024
+t 400146 99004 400028
+t 400146 99004 400047
+t 400146 99004 400050
+t 400146 99004 400051
+t 400146 99004 400052
+t 400146 99004 400073
+t 400146 99004 400074
+t 400146 99004 400078
+t 400146 99004 400091
+t 400146 99004 400101
+t 400146 99004 400107
+t 400146 99004 400122
+t 400146 99004 400134
+t 400146 99004 400149
+t 400146 99004 400174
+t 400146 99004 400203
+t 400146 99004 400208
+t 400146 99004 400211
+t 400146 99004 400215
+t 400146 99004 400224
+t 400146 99004 400227
+t 400146 99004 400229
+t 400146 99004 400241
+t 400146 99004 400246
+t 400146 99004 400264
+t 400146 99004 400266
+t 400146 99004 400273
+t 400146 99004 400285
+t 400146 99004 400289
+t 400146 99004 400290
+t 400146 99004 400294
+t 400146 99004 400306
+t 400146 99004 400312
+t 400146 99004 400326
+t 400146 99004 400337
+t 400146 99004 400338
+t 400146 99004 400339
+t 400146 99004 400341
+t 400146 99004 400347
+t 400146 99004 400349
+t 400146 99004 400352
+t 400146 99004 400355
+t 400146 99004 400359
+t 400146 99004 400360
+t 400146 99004 400363
+t 400146 99004 400366
+t 400146 99004 400367
+t 400146 99004 400377
+t 400146 99004 400384
+t 400146 99004 400385
+t 400146 99004 400410
+t 400146 99004 400413
+t 400146 99004 400418
+t 400146 99004 400463
+t 400146 99004 400476
+t 400146 99004 400478
+t 400146 99004 400515
+t 400146 99004 400524
+t 400146 99004 400525
+t 400146 99004 400548
+t 400146 99004 400549
+t 400146 99004 400556
+t 400146 99004 400569
+t 400146 99004 400577
+t 400146 99004 400588
+t 400146 99004 400597
+t 400146 99004 400603
+t 400146 99004 400604
+t 400146 99004 400606
+t 400146 99004 400622
+t 400146 99004 400651
+t 400146 99004 400656
+t 400146 99004 400664
+t 400146 99004 400675
+t 400146 99004 400676
+t 400146 99004 400700
+t 400146 99004 400701
+t 400146 99004 400708
+t 400146 99004 400719
+t 400146 99004 400739
+t 400146 99004 400743
+t 400146 99004 400758
+t 400146 99004 400765
+t 400146 99004 400778
+t 400146 99004 400779
+t 400146 99004 400791
+t 400146 99004 400793
+t 400146 99004 400796
+t 400146 99004 400798
+t 400146 99004 400814
+t 400146 99004 400825
+t 400146 99004 400829
+t 400146 99004 400840
+t 400146 99004 400859
+t 400146 99004 400879
+t 400146 99004 400883
+t 400146 99004 400888
+t 400146 99004 400893
+t 400146 99004 400912
+t 400146 99004 400914
+t 400146 99004 400918
+t 400146 99004 400937
+t 400146 99004 400948
+t 400146 99004 400952
+t 400146 99004 400957
+t 400146 99004 400988
+t 400146 99004 400992
+t 400146 99004 400996
+t 400146 99004 401000
+t 400146 99004 401013
+t 400146 99004 401025
+t 400146 99004 401051
+t 400146 99004 401056
+t 400146 99004 401068
+t 400146 99004 401074
+t 400146 99004 401076
+t 400146 99004 401077
+t 400146 99004 401085
+t 400146 99004 401094
+t 400146 99004 401105
+t 400146 99004 401114
+t 400146 99004 401122
+t 400146 99004 401134
+t 400146 99004 401144
+t 400146 99004 401149
+t 400146 99004 401155
+t 400146 99004 401156
+t 400146 99004 401165
+t 400146 99004 401174
+t 400146 99004 401186
+t 400146 99004 401226
+t 400146 99004 401228
+t 400146 99004 401239
+t 400146 99004 401244
+t 400146 99004 401263
+t 400146 99004 401264
+t 400146 99004 401265
+t 400146 99004 401277
+t 400146 99004 401278
+t 400146 99004 401287
+t 400146 99004 401302
+t 400146 99004 401315
+t 400146 99004 401320
+t 400146 99004 401337
+t 400146 99004 401351
+t 400146 99004 401357
+t 400146 99004 401361
+t 400146 99004 401373
+t 400147 99006 400145
+t 400156 100003 400304
+t 400157 99005 400158
+t 400157 400381 400496
+t 400157 401390 400443
+t 400157 401390 401681
+t 400157 401689 400399
+t 400157 401689 400425
+t 400157 401689 400973
+t 400157 401689 401306
+t 400159 99006 400157
+t 400163 100003 400775
+t 400166 100003 400775
+t 400170 99005 400171
+t 400170 400381 400419
+t 400170 400381 401561
+t 400170 401390 400236
+t 400170 401390 401681
+t 400170 401689 400973
+t 400172 99006 400170
+t 400175 99005 400176
+t 400177 99006 400175
+t 400182 100003 400470
+t 400184 99005 400185
+t 400185 99032 400885
+t 400186 99006 400184
+t 400192 400077 400956
+t 400200 99005 400201
+t 400201 400225 401411
+t 400201 400225 401412
+t 400202 99006 400200
+t 400205 99005 400206
+t 400207 99006 400205
+t 400209 100003 401360
+t 400214 100003 400837
+t 400220 99005 400221
+t 400220 400381 400614
+t 400220 401390 400332
+t 400220 401689 400399
+t 400222 99006 400220
+t 400236 99005 400237
+t 400238 99006 400236
+t 400247 99005 400248
+t 400249 99006 400247
+t 400250 100003 401003
+t 400251 100003 401194
+t 400254 400077 401097
+t 400256 99005 400257
+t 400258 99006 400256
+t 400259 400077 401172
+t 400268 100003 400943
+t 400279 99004 400036
+t 400279 99004 400139
+t 400279 99004 400140
+t 400279 99004 400192
+t 400279 99004 400254
+t 400279 99004 400259
+t 400279 99004 400328
+t 400279 99004 400364
+t 400279 99004 400368
+t 400279 99004 400390
+t 400279 99004 400423
+t 400279 99004 400435
+t 400279 99004 400534
+t 400279 99004 400547
+t 400279 99004 400555
+t 400279 99004 400624
+t 400279 99004 400652
+t 400279 99004 400706
+t 400279 99004 400850
+t 400279 99004 400854
+t 400279 99004 400856
+t 400279 99004 400880
+t 400279 99004 400896
+t 400279 99004 400899
+t 400279 99004 400944
+t 400279 99004 400956
+t 400279 99004 400994
+t 400279 99004 401097
+t 400279 99004 401130
+t 400279 99004 401159
+t 400279 99004 401172
+t 400279 99004 401271
+t 400279 99004 401281
+t 400279 99004 401297
+t 400279 99004 401335
+t 400279 99004 401394
+t 400279 99004 401396
+t 400279 99004 401398
+t 400279 99004 401401
+t 400279 99004 401403
+t 400279 99004 401408
+t 400279 99004 401409
+t 400279 99004 401410
+t 400279 99004 401411
+t 400279 99004 401412
+t 400279 99004 401416
+t 400279 99004 401430
+t 400279 99004 401433
+t 400279 99004 401437
+t 400279 99004 401438
+t 400279 99004 401439
+t 400279 99004 401443
+t 400279 99004 401474
+t 400279 99004 401662
+t 400279 99004 401666
+t 400279 99004 401670
+t 400279 99004 401689
+t 400279 99004 401699
+t 400280 99005 400281
+t 400282 99006 400280
+t 400287 100003 400943
+t 400291 99005 400292
+t 400293 99006 400291
+t 400299 99005 400300
+t 400301 99006 400299
+t 400302 99005 400303
+t 400304 99006 400302
+t 400308 99005 400309
+t 400310 99006 400308
+t 400328 400077 400854
+t 400332 99005 400333
+t 400334 99006 400332
+t 400356 99005 400357
+t 400357 99004 400020
+t 400357 99004 400230
+t 400357 99004 400319
+t 400357 99004 400348
+t 400357 99004 400551
+t 400357 99004 400680
+t 400357 99004 400695
+t 400357 99004 400720
+t 400357 99004 400815
+t 400357 99004 400869
+t 400357 99004 400963
+t 400357 99004 400972
+t 400357 99004 401010
+t 400357 99004 401307
+t 400357 99004 401309
+t 400358 99006 400356
+t 400364 400077 400423
+t 400368 400077 400899
+t 400390 400077 400139
+t 400391 99005 400392
+t 400393 99006 400391
+t 400396 99005 400397
+t 400396 400381 401090
+t 400396 401689 400425
+t 400398 99006 400396
+t 400399 400423 400766
+t 400399 401394 400679
+t 400399 401408 401079
+t 400404 99005 400405
+t 400406 99006 400404
+t 400409 100003 400545
+t 400419 99005 400420
+t 400421 99006 400419
+t 400423 400077 400364
+t 400425 400423 400973
+t 400425 401394 400679
+t 400425 401408 400584
+t 400435 400077 401335
+t 400439 99005 400440
+t 400441 99006 400439
+t 400443 99005 400444
+t 400445 99006 400443
+t 400454 99005 400455
+t 400456 99006 400454
+t 400457 99005 400458
+t 400458 99004 400056
+t 400458 99004 400399
+t 400458 99004 400425
+t 400458 99004 400766
+t 400458 99004 400973
+t 400458 99004 401305
+t 400458 99004 401306
+t 400458 99004 401493
+t 400458 99004 401606
+t 400458 99004 401613
+t 400458 99004 401677
+t 400458 400225 400364
+t 400458 400225 400423
+t 400458 400225 401394
+t 400458 400225 401403
+t 400458 400225 401408
+t 400458 400225 401416
+t 400458 400621 400364
+t 400458 400621 400423
+t 400458 400621 401409
+t 400458 400621 401689
+t 400459 99006 400457
+t 400460 99005 400461
+t 400462 99006 400460
+t 400468 99005 400469
+t 400470 99006 400468
+t 400474 100003 400040
+t 400477 100003 400040
+t 400480 100003 400545
+t 400481 99005 400482
+t 400483 99006 400481
+t 400485 99005 400486
+t 400485 400381 400490
+t 400485 401689 400399
+t 400487 99006 400485
+t 400490 99005 400491
+t 400492 99006 400490
+t 400496 99005 400497
+t 400498 99006 400496
+t 400527 99005 400528
+t 400529 99006 400527
+t 400531 99005 400532
+t 400533 99006 400531
+t 400534 400077 401281
+t 400535 99005 400536
+t 400536 99004 400191
+t 400536 99004 401110
+t 400537 99006 400535
+t 400543 99005 400544
+t 400545 99006 400543
+t 400547 400077 401130
+t 400552 99005 400553
+t 400552 400381 400102
+t 400552 401390 400691
+t 400552 401689 400056
+t 400552 401689 400766
+t 400552 401689 400973
+t 400552 401689 401306
+t 400554 99006 400552
+t 400555 400077 400850
+t 400557 99005 400558
+t 400559 99006 400557
+t 400562 99005 400563
+t 400563 99004 400198
+t 400563 99004 400270
+t 400563 99004 400305
+t 400563 99004 400322
+t 400563 99004 400434
+t 400563 99004 400540
+t 400563 99004 400542
+t 400563 99004 400568
+t 400563 99004 400571
+t 400563 99004 400619
+t 400563 99004 400643
+t 400563 99004 400906
+t 400563 99004 400954
+t 400563 99004 400968
+t 400563 99004 400970
+t 400563 99004 401072
+t 400563 99004 401096
+t 400563 99004 401150
+t 400563 99004 401175
+t 400563 99004 401184
+t 400563 99004 401196
+t 400563 99004 401211
+t 400563 99004 401243
+t 400563 99004 401258
+t 400563 99004 401303
+t 400564 99006 400562
+t 400581 99005 400582
+t 400582 99004 400046
+t 400582 99004 400239
+t 400582 99004 400408
+t 400582 99004 400546
+t 400582 99004 400578
+t 400582 99004 400662
+t 400582 99004 400768
+t 400582 99004 400970
+t 400582 99004 401096
+t 400582 99004 401175
+t 400583 99006 400581
+t 400584 99005 400585
+t 400586 99006 400584
+t 400587 100003 400943
+t 400589 99005 400590
+t 400591 99006 400589
+t 400593 99005 400594
+t 400594 99032 401120
+t 400595 99006 400593
+t 400614 99005 400615
+t 400616 99006 400614
+t 400624 400077 400896
+t 400635 99005 400636
+t 400637 99006 400635
+t 400646 99005 400647
+t 400648 99006 400646
+t 400649 100003 401003
+t 400652 400077 401159
+t 400658 99005 400659
+t 400660 99006 400658
+t 400665 99005 400666
+t 400665 400381 400481
+t 400665 401390 400557
+t 400665 401390 401546
+t 400665 401689 400399
+t 400665 401689 400766
+t 400667 99006 400665
+t 400679 401409 401305
+t 400681 99005 400682
+t 400683 99006 400681
+t 400684 99005 400685
+t 400686 99006 400684
+t 400688 99005 400689
+t 400689 99004 400036
+t 400689 99004 400139
+t 400689 99004 400140
+t 400689 99004 400192
+t 400689 99004 400254
+t 400689 99004 400259
+t 400689 99004 400328
+t 400689 99004 400364
+t 400689 99004 400368
+t 400689 99004 400390
+t 400689 99004 400423
+t 400689 99004 400435
+t 400689 99004 400534
+t 400689 99004 400547
+t 400689 99004 400555
+t 400689 99004 400624
+t 400689 99004 400652
+t 400689 99004 400850
+t 400689 99004 400854
+t 400689 99004 400856
+t 400689 99004 400880
+t 400689 99004 400896
+t 400689 99004 400899
+t 400689 99004 400944
+t 400689 99004 400956
+t 400689 99004 400994
+t 400689 99004 401097
+t 400689 99004 401130
+t 400689 99004 401159
+t 400689 99004 401172
+t 400689 99004 401281
+t 400689 99004 401297
+t 400689 99004 401335
+t 400689 99004 401394
+t 400689 99004 401396
+t 400689 99004 401398
+t 400689 99004 401401
+t 400689 99004 401403
+t 400689 99004 401408
+t 400689 99004 401409
+t 400689 99004 401410
+t 400689 99004 401411
+t 400689 99004 401412
+t 400689 99004 401416
+t 400689 99004 401430
+t 400689 99004 401433
+t 400689 99004 401437
+t 400689 99004 401438
+t 400689 99004 401439
+t 400689 99004 401443
+t 400689 99004 401662
+t 400689 99004 401666
+t 400689 99004 401689
+t 400689 99004 401699
+t 400690 99006 400688
+t 400691 99005 400692
+t 400693 99006 400691
+t 400706 400077 401271
+t 400722 99005 400723
+t 400722 100029 400030
+t 400722 100029 400033
+t 400722 100029 400053
+t 400722 100029 400079
+t 400722 100029 400115
+t 400722 100029 400135
+t 400722 100029 400142
+t 400722 100029 400157
+t 400722 100029 400170
+t 400722 100029 400184
+t 400722 100029 400200
+t 400722 100029 400220
+t 400722 100029 400396
+t 400722 100029 400404
+t 400722 100029 400457
+t 400722 100029 400485
+t 400722 100029 400552
+t 400722 100029 400593
+t 400722 100029 400665
+t 400722 100029 400731
+t 400722 100029 400762
+t 400722 100029 400800
+t 400722 100029 400808
+t 400722 100029 400872
+t 400722 100029 400964
+t 400722 100029 401019
+t 400722 100029 401022
+t 400722 100029 401043
+t 400722 100029 401100
+t 400722 100029 401107
+t 400722 100029 401117
+t 400722 100029 401179
+t 400722 100029 401187
+t 400722 100029 401192
+t 400722 100029 401215
+t 400722 100029 401233
+t 400722 100029 401248
+t 400722 100029 401251
+t 400722 100029 401260
+t 400722 100029 401282
+t 400722 100029 401294
+t 400722 100029 401321
+t 400722 100029 401331
+t 400722 100029 401343
+t 400722 100029 401347
+t 400722 100029 401363
+t 400722 100029 401367
+t 400722 100029 401380
+t 400722 100029 401405
+t 400722 100029 401413
+t 400722 100029 401421
+t 400722 100029 401434
+t 400722 100029 401450
+t 400722 100029 401458
+t 400722 100029 401465
+t 400722 100029 401478
+t 400722 100029 401481
+t 400722 100029 401484
+t 400722 100029 401497
+t 400722 100029 401506
+t 400722 100029 401509
+t 400722 100029 401513
+t 400722 100029 401531
+t 400722 100029 401534
+t 400722 100029 401537
+t 400722 100029 401543
+t 400722 100029 401555
+t 400722 100029 401564
+t 400722 100029 401570
+t 400722 100029 401576
+t 400722 100029 401579
+t 400722 100029 401582
+t 400722 100029 401588
+t 400722 100029 401591
+t 400722 100029 401594
+t 400722 100029 401597
+t 400722 100029 401607
+t 400722 100029 401617
+t 400722 100029 401629
+t 400722 100029 401632
+t 400722 100029 401638
+t 400722 100029 401641
+t 400722 100029 401659
+t 400722 100029 401678
+t 400722 100029 401696
+t 400722 100029 401700
+t 400723 99007 400031
+t 400723 99007 400034
+t 400723 99007 400054
+t 400723 99007 400080
+t 400723 99007 400116
+t 400723 99007 400136
+t 400723 99007 400143
+t 400723 99007 400158
+t 400723 99007 400171
+t 400723 99007 400185
+t 400723 99007 400201
+t 400723 99007 400221
+t 400723 99007 400397
+t 400723 99007 400405
+t 400723 99007 400458
+t 400723 99007 400486
+t 400723 99007 400553
+t 400723 99007 400594
+t 400723 99007 400666
+t 400723 99007 400732
+t 400723 99007 400763
+t 400723 99007 400801
+t 400723 99007 400809
+t 400723 99007 400873
+t 400723 99007 400965
+t 400723 99007 401020
+t 400723 99007 401023
+t 400723 99007 401044
+t 400723 99007 401101
+t 400723 99007 401108
+t 400723 99007 401118
+t 400723 99007 401180
+t 400723 99007 401188
+t 400723 99007 401193
+t 400723 99007 401216
+t 400723 99007 401234
+t 400723 99007 401249
+t 400723 99007 401252
+t 400723 99007 401261
+t 400723 99007 401283
+t 400723 99007 401295
+t 400723 99007 401322
+t 400723 99007 401332
+t 400723 99007 401344
+t 400723 99007 401348
+t 400723 99007 401364
+t 400723 99007 401368
+t 400723 99007 401381
+t 400723 99007 401406
+t 400723 99007 401414
+t 400723 99007 401422
+t 400723 99007 401435
+t 400723 99007 401451
+t 400723 99007 401459
+t 400723 99007 401466
+t 400723 99007 401479
+t 400723 99007 401482
+t 400723 99007 401485
+t 400723 99007 401498
+t 400723 99007 401507
+t 400723 99007 401510
+t 400723 99007 401514
+t 400723 99007 401532
+t 400723 99007 401535
+t 400723 99007 401538
+t 400723 99007 401544
+t 400723 99007 401556
+t 400723 99007 401565
+t 400723 99007 401571
+t 400723 99007 401577
+t 400723 99007 401580
+t 400723 99007 401583
+t 400723 99007 401589
+t 400723 99007 401592
+t 400723 99007 401595
+t 400723 99007 401598
+t 400723 99007 401608
+t 400723 99007 401618
+t 400723 99007 401630
+t 400723 99007 401633
+t 400723 99007 401639
+t 400723 99007 401642
+t 400723 99007 401660
+t 400723 99007 401679
+t 400723 99007 401697
+t 400723 99007 401701
+t 400723 99032 400744
+t 400723 99032 401042
+t 400723 99032 401054
+t 400723 99032 401420
+t 400723 400225 400140
+t 400723 400225 400259
+t 400723 400225 400555
+t 400723 400225 400652
+t 400723 400225 400850
+t 400723 400225 400880
+t 400723 400225 400899
+t 400723 400225 401159
+t 400723 400225 401297
+t 400723 400225 401410
+t 400723 400225 401437
+t 400723 400225 401699
+t 400723 400621 400140
+t 400723 400621 400368
+t 400723 400621 400555
+t 400723 400621 400652
+t 400723 400621 400850
+t 400723 400621 400944
+t 400723 400621 400994
+t 400723 400621 401159
+t 400723 400621 401172
+t 400723 400621 401297
+t 400723 400621 401438
+t 400724 99006 400722
+t 400731 99005 400732
+t 400731 400381 400280
+t 400731 401390 400291
+t 400731 401689 401306
+t 400733 99006 400731
+t 400734 100003 400863
+t 400744 100003 400470
+t 400747 99005 400748
+t 400749 99006 400747
+t 400759 99005 400760
+t 400761 99006 400759
+t 400762 99005 400763
+t 400762 400381 400920
+t 400762 401689 400425
+t 400764 99006 400762
+t 400766 400423 400056
+t 400766 401394 400679
+t 400766 401408 401152
+t 400769 100003 400775
+t 400773 99005 400774
+t 400775 99006 400773
+t 400797 100003 400837
+t 400800 99005 400801
+t 400800 400381 400102
+t 400800 401689 400056
+t 400800 401689 400766
+t 400802 99006 400800
+t 400808 99005 400809
+t 400808 400381 400658
+t 400808 401689 400399
+t 400810 99006 400808
+t 400816 100003 401345
+t 400818 99005 400819
+t 400820 99006 400818
+t 400824 100003 400917
+t 400835 99005 400836
+t 400836 99004 400006
+t 400836 99004 400989
+t 400836 99004 400995
+t 400836 99004 401230
+t 400837 99006 400835
+t 400850 400077 400555
+t 400854 400077 400328
+t 400856 400077 400036
+t 400861 99005 400862
+t 400862 99004 400599
+t 400863 99006 400861
+t 400864 100003 400470
+t 400872 99005 400873
+t 400872 400381 400818
+t 400872 401689 400973
+t 400872 401689 401306
+t 400874 99006 400872
+t 400880 400077 400994
+t 400885 100003 401360
+t 400887 100003 400304
+t 400890 99005 400891
+t 400891 99004 400100
+t 400891 99004 400181
+t 400891 99004 400193
+t 400891 99004 400327
+t 400891 99004 400466
+t 400891 99004 400505
+t 400891 99004 400517
+t 400891 99004 400572
+t 400891 99004 400638
+t 400891 99004 400711
+t 400891 99004 400726
+t 400891 99004 400728
+t 400891 99004 400738
+t 400891 99004 400740
+t 400891 99004 400795
+t 400891 99004 400822
+t 400891 99004 400844
+t 400891 99004 400867
+t 400891 99004 400889
+t 400891 99004 400955
+t 400891 99004 401071
+t 400891 99004 401112
+t 400891 99004 401121
+t 400891 99004 401176
+t 400891 99004 401198
+t 400891 99004 401208
+t 400891 99004 401213
+t 400891 99004 401221
+t 400891 99004 401259
+t 400891 99004 401313
+t 400891 99004 401317
+t 400891 99004 401353
+t 400892 99006 400890
+t 400896 400077 400624
+t 400899 400077 400368
+t 400915 99005 400916
+t 400916 400225 401398
+t 400917 99006 400915
+t 400920 99005 400921
+t 400922 99006 400920
+t 400923 99005 400924
+t 400923 100029 400068
+t 400923 100029 400129
+t 400923 100029 400145
+t 400923 100029 400356
+t 400923 100029 400535
+t 400923 100029 400562
+t 400923 100029 400581
+t 400923 100029 400890
+t 400923 100029 401039
+t 400924 99007 400069
+t 400924 99007 400130
+t 400924 99007 400146
+t 400924 99007 400357
+t 400924 99007 400536
+t 400924 99007 400563
+t 400924 99007 400582
+t 400924 99007 400891
+t 400924 99007 401040
+t 400924 99032 400734
+t 400924 400225 401271
+t 400924 400621 400706
+t 400925 99006 400923
+t 400933 99004 400077
+t 400933 99004 400225
+t 400933 99004 400381
+t 400933 99004 400442
+t 400933 99004 400621
+t 400933 99004 400669
+t 400933 99004 400811
+t 400933 99004 400947
+t 400933 99004 401104
+t 400933 99004 401106
+t 400933 99004 401170
+t 400933 99004 401390
+t 400941 99005 400942
+t 400943 99006 400941
+t 400944 400077 401410
+t 400956 400077 400192
+t 400960 100003 400202
+t 400964 99005 400965
+t 400964 400947 401240
+t 400964 401390 401681
+t 400964 401689 400973
+t 400966 99006 400964
+t 400973 400423 400399
+t 400973 401394 400679
+t 400973 401408 401036
+t 400975 99005 400976
+t 400977 99006 400975
+t 400984 99005 400985
+t 400986 99006 400984
+t 400989 400811 400060
+t 400989 400811 400093
+t 400989 400811 400102
+t 400989 400811 400111
+t 400989 400811 400175
+t 400989 400811 400205
+t 400989 400811 400236
+t 400989 400811 400247
+t 400989 400811 400256
+t 400989 400811 400280
+t 400989 400811 400291
+t 400989 400811 400299
+t 400989 400811 400308
+t 400989 400811 400332
+t 400989 400811 400391
+t 400989 400811 400419
+t 400989 400811 400443
+t 400989 400811 400454
+t 400989 400811 400460
+t 400989 400811 400481
+t 400989 400811 400490
+t 400989 400811 400496
+t 400989 400811 400527
+t 400989 400811 400531
+t 400989 400811 400557
+t 400989 400811 400584
+t 400989 400811 400614
+t 400989 400811 400635
+t 400989 400811 400646
+t 400989 400811 400658
+t 400989 400811 400681
+t 400989 400811 400684
+t 400989 400811 400691
+t 400989 400811 400818
+t 400989 400811 400915
+t 400989 400811 400920
+t 400989 400811 400975
+t 400989 400811 401036
+t 400989 400811 401048
+t 400989 400811 401063
+t 400989 400811 401079
+t 400989 400811 401090
+t 400989 400811 401127
+t 400989 400811 401152
+t 400989 400811 401201
+t 400989 400811 401236
+t 400989 400811 401240
+t 400989 400811 401289
+t 400989 400811 401424
+t 400989 400811 401444
+t 400989 400811 401447
+t 400989 400811 401455
+t 400989 400811 401462
+t 400989 400811 401468
+t 400989 400811 401471
+t 400989 400811 401475
+t 400989 400811 401487
+t 400989 400811 401490
+t 400989 400811 401494
+t 400989 400811 401500
+t 400989 400811 401503
+t 400989 400811 401516
+t 400989 400811 401519
+t 400989 400811 401522
+t 400989 400811 401525
+t 400989 400811 401528
+t 400989 400811 401540
+t 400989 400811 401546
+t 400989 400811 401549
+t 400989 400811 401552
+t 400989 400811 401558
+t 400989 400811 401561
+t 400989 400811 401567
+t 400989 400811 401573
+t 400989 400811 401585
+t 400989 400811 401600
+t 400989 400811 401603
+t 400989 400811 401610
+t 400989 400811 401614
+t 400989 400811 401620
+t 400989 400811 401623
+t 400989 400811 401626
+t 400989 400811 401635
+t 400989 400811 401644
+t 400989 400811 401647
+t 400989 400811 401650
+t 400989 400811 401653
+t 400989 400811 401656
+t 400989 400811 401663
+t 400989 400811 401667
+t 400989 400811 401671
+t 400989 400811 401674
+t 400989 400811 401681
+t 400989 400811 401685
+t 400989 400811 401690
+t 400989 400811 401693
+t 400994 400077 400880
+t 400995 400811 401082
+t 401001 99005 401002
+t 401003 99006 401001
+t 401004 100003 401360
+t 401012 100003 401003
+t 401019 99005 401020
+t 401019 400442 401201
+t 401019 400947 400684
+t 401019 401689 400973
+t 401019 401689 401306
+t 401021 99006 401019
+t 401022 99005 401023
+t 401023 99032 400182
+t 401023 400225 400994
+t 401023 400621 400880
+t 401024 99006 401022
+t 401030 100003 401003
+t 401036 99005 401037
+t 401038 99006 401036
+t 401039 99005 401040
+t 401040 99004 400000
+t 401040 99004 400002
+t 401040 99004 400003
+t 401040 99004 400005
+t 401040 99004 400007
+t 401040 99004 400008
+t 401040 99004 400010
+t 401040 99004 400011
+t 401040 99004 400012
+t 401040 99004 400014
+t 401040 99004 400015
+t 401040 99004 400016
+t 401040 99004 400017
+t 401040 99004 400018
+t 401040 99004 400019
+t 401040 99004 400021
+t 401040 99004 400022
+t 401040 99004 400025
+t 401040 99004 400026
+t 401040 99004 400027
+t 401040 99004 400029
+t 401040 99004 400037
+t 401040 99004 400041
+t 401040 99004 400042
+t 401040 99004 400043
+t 401040 99004 400048
+t 401040 99004 400049
+t 401040 99004 400051
+t 401040 99004 400057
+t 401040 99004 400058
+t 401040 99004 400059
+t 401040 99004 400063
+t 401040 99004 400064
+t 401040 99004 400065
+t 401040 99004 400076
+t 401040 99004 400082
+t 401040 99004 400083
+t 401040 99004 400084
+t 401040 99004 400085
+t 401040 99004 400090
+t 401040 99004 400092
+t 401040 99004 400096
+t 401040 99004 400099
+t 401040 99004 400106
+t 401040 99004 400108
+t 401040 99004 400109
+t 401040 99004 400110
+t 401040 99004 400114
+t 401040 99004 400118
+t 401040 99004 400119
+t 401040 99004 400120
+t 401040 99004 400121
+t 401040 99004 400123
+t 401040 99004 400125
+t 401040 99004 400126
+t 401040 99004 400127
+t 401040 99004 400128
+t 401040 99004 400132
+t 401040 99004 400133
+t 401040 99004 400138
+t 401040 99004 400141
+t 401040 99004 400148
+t 401040 99004 400150
+t 401040 99004 400151
+t 401040 99004 400152
+t 401040 99004 400153
+t 401040 99004 400154
+t 401040 99004 400155
+t 401040 99004 400161
+t 401040 99004 400162
+t 401040 99004 400165
+t 401040 99004 400167
+t 401040 99004 400168
+t 401040 99004 400169
+t 401040 99004 400173
+t 401040 99004 400178
+t 401040 99004 400179
+t 401040 99004 400180
+t 401040 99004 400183
+t 401040 99004 400187
+t 401040 99004 400188
+t 401040 99004 400190
+t 401040 99004 400194
+t 401040 99004 400195
+t 401040 99004 400199
+t 401040 99004 400210
+t 401040 99004 400212
+t 401040 99004 400213
+t 401040 99004 400217
+t 401040 99004 400218
+t 401040 99004 400219
+t 401040 99004 400223
+t 401040 99004 400226
+t 401040 99004 400228
+t 401040 99004 400231
+t 401040 99004 400233
+t 401040 99004 400234
+t 401040 99004 400235
+t 401040 99004 400242
+t 401040 99004 400243
+t 401040 99004 400244
+t 401040 99004 400245
+t 401040 99004 400252
+t 401040 99004 400253
+t 401040 99004 400255
+t 401040 99004 400261
+t 401040 99004 400263
+t 401040 99004 400265
+t 401040 99004 400267
+t 401040 99004 400269
+t 401040 99004 400271
+t 401040 99004 400272
+t 401040 99004 400274
+t 401040 99004 400275
+t 401040 99004 400277
+t 401040 99004 400278
+t 401040 99004 400283
+t 401040 99004 400284
+t 401040 99004 400286
+t 401040 99004 400288
+t 401040 99004 400295
+t 401040 99004 400311
+t 401040 99004 400313
+t 401040 99004 400314
+t 401040 99004 400315
+t 401040 99004 400316
+t 401040 99004 400317
+t 401040 99004 400318
+t 401040 99004 400320
+t 401040 99004 400321
+t 401040 99004 400323
+t 401040 99004 400324
+t 401040 99004 400325
+t 401040 99004 400329
+t 401040 99004 400330
+t 401040 99004 400331
+t 401040 99004 400336
+t 401040 99004 400340
+t 401040 99004 400342
+t 401040 99004 400344
+t 401040 99004 400345
+t 401040 99004 400346
+t 401040 99004 400350
+t 401040 99004 400351
+t 401040 99004 400353
+t 401040 99004 400354
+t 401040 99004 400361
+t 401040 99004 400362
+t 401040 99004 400365
+t 401040 99004 400369
+t 401040 99004 400370
+t 401040 99004 400371
+t 401040 99004 400372
+t 401040 99004 400373
+t 401040 99004 400374
+t 401040 99004 400375
+t 401040 99004 400376
+t 401040 99004 400378
+t 401040 99004 400379
+t 401040 99004 400380
+t 401040 99004 400382
+t 401040 99004 400383
+t 401040 99004 400387
+t 401040 99004 400388
+t 401040 99004 400389
+t 401040 99004 400394
+t 401040 99004 400395
+t 401040 99004 400400
+t 401040 99004 400401
+t 401040 99004 400402
+t 401040 99004 400403
+t 401040 99004 400407
+t 401040 99004 400411
+t 401040 99004 400412
+t 401040 99004 400414
+t 401040 99004 400415
+t 401040 99004 400416
+t 401040 99004 400417
+t 401040 99004 400422
+t 401040 99004 400424
+t 401040 99004 400426
+t 401040 99004 400427
+t 401040 99004 400428
+t 401040 99004 400429
+t 401040 99004 400430
+t 401040 99004 400431
+t 401040 99004 400432
+t 401040 99004 400433
+t 401040 99004 400436
+t 401040 99004 400437
+t 401040 99004 400446
+t 401040 99004 400447
+t 401040 99004 400448
+t 401040 99004 400453
+t 401040 99004 400464
+t 401040 99004 400465
+t 401040 99004 400467
+t 401040 99004 400471
+t 401040 99004 400472
+t 401040 99004 400473
+t 401040 99004 400475
+t 401040 99004 400479
+t 401040 99004 400484
+t 401040 99004 400488
+t 401040 99004 400489
+t 401040 99004 400493
+t 401040 99004 400494
+t 401040 99004 400495
+t 401040 99004 400499
+t 401040 99004 400500
+t 401040 99004 400501
+t 401040 99004 400502
+t 401040 99004 400503
+t 401040 99004 400504
+t 401040 99004 400506
+t 401040 99004 400507
+t 401040 99004 400508
+t 401040 99004 400509
+t 401040 99004 400510
+t 401040 99004 400511
+t 401040 99004 400512
+t 401040 99004 400513
+t 401040 99004 400514
+t 401040 99004 400516
+t 401040 99004 400518
+t 401040 99004 400519
+t 401040 99004 400520
+t 401040 99004 400521
+t 401040 99004 400522
+t 401040 99004 400526
+t 401040 99004 400530
+t 401040 99004 400538
+t 401040 99004 400539
+t 401040 99004 400541
+t 401040 99004 400550
+t 401040 99004 400560
+t 401040 99004 400561
+t 401040 99004 400565
+t 401040 99004 400566
+t 401040 99004 400570
+t 401040 99004 400573
+t 401040 99004 400574
+t 401040 99004 400575
+t 401040 99004 400576
+t 401040 99004 400580
+t 401040 99004 400592
+t 401040 99004 400596
+t 401040 99004 400598
+t 401040 99004 400600
+t 401040 99004 400601
+t 401040 99004 400602
+t 401040 99004 400605
+t 401040 99004 400607
+t 401040 99004 400608
+t 401040 99004 400609
+t 401040 99004 400610
+t 401040 99004 400611
+t 401040 99004 400612
+t 401040 99004 400613
+t 401040 99004 400617
+t 401040 99004 400618
+t 401040 99004 400620
+t 401040 99004 400625
+t 401040 99004 400626
+t 401040 99004 400627
+t 401040 99004 400628
+t 401040 99004 400629
+t 401040 99004 400630
+t 401040 99004 400631
+t 401040 99004 400632
+t 401040 99004 400634
+t 401040 99004 400641
+t 401040 99004 400642
+t 401040 99004 400644
+t 401040 99004 400645
+t 401040 99004 400650
+t 401040 99004 400653
+t 401040 99004 400654
+t 401040 99004 400655
+t 401040 99004 400657
+t 401040 99004 400661
+t 401040 99004 400668
+t 401040 99004 400670
+t 401040 99004 400671
+t 401040 99004 400672
+t 401040 99004 400673
+t 401040 99004 400674
+t 401040 99004 400677
+t 401040 99004 400678
+t 401040 99004 400694
+t 401040 99004 400697
+t 401040 99004 400698
+t 401040 99004 400699
+t 401040 99004 400702
+t 401040 99004 400703
+t 401040 99004 400704
+t 401040 99004 400705
+t 401040 99004 400707
+t 401040 99004 400709
+t 401040 99004 400710
+t 401040 99004 400713
+t 401040 99004 400714
+t 401040 99004 400715
+t 401040 99004 400716
+t 401040 99004 400717
+t 401040 99004 400718
+t 401040 99004 400721
+t 401040 99004 400725
+t 401040 99004 400726
+t 401040 99004 400727
+t 401040 99004 400729
+t 401040 99004 400730
+t 401040 99004 400735
+t 401040 99004 400736
+t 401040 99004 400737
+t 401040 99004 400741
+t 401040 99004 400742
+t 401040 99004 400745
+t 401040 99004 400746
+t 401040 99004 400750
+t 401040 99004 400751
+t 401040 99004 400752
+t 401040 99004 400753
+t 401040 99004 400754
+t 401040 99004 400755
+t 401040 99004 400756
+t 401040 99004 400757
+t 401040 99004 400770
+t 401040 99004 400771
+t 401040 99004 400772
+t 401040 99004 400776
+t 401040 99004 400777
+t 401040 99004 400780
+t 401040 99004 400781
+t 401040 99004 400782
+t 401040 99004 400783
+t 401040 99004 400784
+t 401040 99004 400785
+t 401040 99004 400786
+t 401040 99004 400787
+t 401040 99004 400788
+t 401040 99004 400789
+t 401040 99004 400790
+t 401040 99004 400792
+t 401040 99004 400794
+t 401040 99004 400799
+t 401040 99004 400803
+t 401040 99004 400805
+t 401040 99004 400806
+t 401040 99004 400807
+t 401040 99004 400812
+t 401040 99004 400813
+t 401040 99004 400817
+t 401040 99004 400821
+t 401040 99004 400823
+t 401040 99004 400826
+t 401040 99004 400827
+t 401040 99004 400828
+t 401040 99004 400830
+t 401040 99004 400831
+t 401040 99004 400832
+t 401040 99004 400833
+t 401040 99004 400834
+t 401040 99004 400838
+t 401040 99004 400839
+t 401040 99004 400841
+t 401040 99004 400842
+t 401040 99004 400843
+t 401040 99004 400845
+t 401040 99004 400846
+t 401040 99004 400847
+t 401040 99004 400848
+t 401040 99004 400849
+t 401040 99004 400852
+t 401040 99004 400853
+t 401040 99004 400855
+t 401040 99004 400857
+t 401040 99004 400858
+t 401040 99004 400865
+t 401040 99004 400866
+t 401040 99004 400868
+t 401040 99004 400870
+t 401040 99004 400871
+t 401040 99004 400875
+t 401040 99004 400876
+t 401040 99004 400877
+t 401040 99004 400878
+t 401040 99004 400881
+t 401040 99004 400882
+t 401040 99004 400884
+t 401040 99004 400886
+t 401040 99004 400894
+t 401040 99004 400897
+t 401040 99004 400898
+t 401040 99004 400900
+t 401040 99004 400901
+t 401040 99004 400902
+t 401040 99004 400903
+t 401040 99004 400904
+t 401040 99004 400905
+t 401040 99004 400907
+t 401040 99004 400908
+t 401040 99004 400909
+t 401040 99004 400910
+t 401040 99004 400911
+t 401040 99004 400913
+t 401040 99004 400919
+t 401040 99004 400926
+t 401040 99004 400927
+t 401040 99004 400929
+t 401040 99004 400930
+t 401040 99004 400931
+t 401040 99004 400932
+t 401040 99004 400935
+t 401040 99004 400936
+t 401040 99004 400938
+t 401040 99004 400939
+t 401040 99004 400940
+t 401040 99004 400945
+t 401040 99004 400946
+t 401040 99004 400949
+t 401040 99004 400950
+t 401040 99004 400951
+t 401040 99004 400953
+t 401040 99004 400958
+t 401040 99004 400959
+t 401040 99004 400961
+t 401040 99004 400962
+t 401040 99004 400967
+t 401040 99004 400969
+t 401040 99004 400971
+t 401040 99004 400974
+t 401040 99004 400978
+t 401040 99004 400979
+t 401040 99004 400980
+t 401040 99004 400981
+t 401040 99004 400982
+t 401040 99004 400983
+t 401040 99004 400987
+t 401040 99004 400990
+t 401040 99004 400991
+t 401040 99004 400993
+t 401040 99004 400997
+t 401040 99004 401006
+t 401040 99004 401007
+t 401040 99004 401008
+t 401040 99004 401009
+t 401040 99004 401011
+t 401040 99004 401014
+t 401040 99004 401015
+t 401040 99004 401017
+t 401040 99004 401018
+t 401040 99004 401026
+t 401040 99004 401027
+t 401040 99004 401028
+t 401040 99004 401029
+t 401040 99004 401031
+t 401040 99004 401032
+t 401040 99004 401033
+t 401040 99004 401034
+t 401040 99004 401035
+t 401040 99004 401046
+t 401040 99004 401047
+t 401040 99004 401053
+t 401040 99004 401055
+t 401040 99004 401057
+t 401040 99004 401058
+t 401040 99004 401060
+t 401040 99004 401061
+t 401040 99004 401062
+t 401040 99004 401066
+t 401040 99004 401067
+t 401040 99004 401069
+t 401040 99004 401070
+t 401040 99004 401073
+t 401040 99004 401075
+t 401040 99004 401078
+t 401040 99004 401086
+t 401040 99004 401087
+t 401040 99004 401089
+t 401040 99004 401093
+t 401040 99004 401095
+t 401040 99004 401098
+t 401040 99004 401099
+t 401040 99004 401103
+t 401040 99004 401111
+t 401040 99004 401113
+t 401040 99004 401116
+t 401040 99004 401123
+t 401040 99004 401124
+t 401040 99004 401125
+t 401040 99004 401131
+t 401040 99004 401132
+t 401040 99004 401133
+t 401040 99004 401135
+t 401040 99004 401136
+t 401040 99004 401137
+t 401040 99004 401138
+t 401040 99004 401139
+t 401040 99004 401141
+t 401040 99004 401142
+t 401040 99004 401143
+t 401040 99004 401146
+t 401040 99004 401147
+t 401040 99004 401148
+t 401040 99004 401151
+t 401040 99004 401157
+t 401040 99004 401158
+t 401040 99004 401160
+t 401040 99004 401163
+t 401040 99004 401164
+t 401040 99004 401166
+t 401040 99004 401167
+t 401040 99004 401168
+t 401040 99004 401169
+t 401040 99004 401171
+t 401040 99004 401173
+t 401040 99004 401177
+t 401040 99004 401178
+t 401040 99004 401182
+t 401040 99004 401183
+t 401040 99004 401185
+t 401040 99004 401191
+t 401040 99004 401195
+t 401040 99004 401199
+t 401040 99004 401200
+t 401040 99004 401204
+t 401040 99004 401205
+t 401040 99004 401206
+t 401040 99004 401207
+t 401040 99004 401209
+t 401040 99004 401210
+t 401040 99004 401212
+t 401040 99004 401214
+t 401040 99004 401218
+t 401040 99004 401219
+t 401040 99004 401220
+t 401040 99004 401222
+t 401040 99004 401223
+t 401040 99004 401224
+t 401040 99004 401225
+t 401040 99004 401227
+t 401040 99004 401229
+t 401040 99004 401231
+t 401040 99004 401232
+t 401040 99004 401245
+t 401040 99004 401246
+t 401040 99004 401247
+t 401040 99004 401254
+t 401040 99004 401255
+t 401040 99004 401256
+t 401040 99004 401257
+t 401040 99004 401266
+t 401040 99004 401270
+t 401040 99004 401272
+t 401040 99004 401273
+t 401040 99004 401274
+t 401040 99004 401275
+t 401040 99004 401276
+t 401040 99004 401279
+t 401040 99004 401280
+t 401040 99004 401285
+t 401040 99004 401286
+t 401040 99004 401288
+t 401040 99004 401293
+t 401040 99004 401298
+t 401040 99004 401299
+t 401040 99004 401300
+t 401040 99004 401301
+t 401040 99004 401304
+t 401040 99004 401308
+t 401040 99004 401310
+t 401040 99004 401311
+t 401040 99004 401312
+t 401040 99004 401314
+t 401040 99004 401318
+t 401040 99004 401319
+t 401040 99004 401324
+t 401040 99004 401325
+t 401040 99004 401326
+t 401040 99004 401328
+t 401040 99004 401329
+t 401040 99004 401330
+t 401040 99004 401336
+t 401040 99004 401339
+t 401040 99004 401340
+t 401040 99004 401341
+t 401040 99004 401342
+t 401040 99004 401346
+t 401040 99004 401350
+t 401040 99004 401352
+t 401040 99004 401354
+t 401040 99004 401356
+t 401040 99004 401362
+t 401040 99004 401366
+t 401040 99004 401370
+t 401040 99004 401371
+t 401040 99004 401374
+t 401040 99004 401375
+t 401040 99004 401377
+t 401040 99004 401378
+t 401040 99004 401379
+t 401040 99004 401383
+t 401040 99004 401384
+t 401040 99004 401385
+t 401040 99004 401386
+t 401040 99004 401388
+t 401040 99004 401389
+t 401041 99006 401039
+t 401042 100003 401360
+t 401043 99005 401044
+t 401043 400381 400975
+t 401043 401390 400093
+t 401043 401689 400399
+t 401045 99006 401043
+t 401048 99005 401049
+t 401050 99006 401048
+t 401054 100003 400304
+t 401059 100003 401194
+t 401063 99005 401064
+t 401065 99006 401063
+t 401079 99005 401080
+t 401081 99006 401079
+t 401082 99005 401083
+t 401082 100029 400060
+t 401082 100029 400093
+t 401082 100029 400102
+t 401082 100029 400111
+t 401082 100029 400175
+t 401082 100029 400205
+t 401082 100029 400236
+t 401082 100029 400247
+t 401082 100029 400256
+t 401082 100029 400280
+t 401082 100029 400291
+t 401082 100029 400299
+t 401082 100029 400308
+t 401082 100029 400332
+t 401082 100029 400391
+t 401082 100029 400419
+t 401082 100029 400443
+t 401082 100029 400454
+t 401082 100029 400460
+t 401082 100029 400481
+t 401082 100029 400490
+t 401082 100029 400496
+t 401082 100029 400527
+t 401082 100029 400531
+t 401082 100029 400557
+t 401082 100029 400584
+t 401082 100029 400614
+t 401082 100029 400635
+t 401082 100029 400646
+t 401082 100029 400658
+t 401082 100029 400681
+t 401082 100029 400684
+t 401082 100029 400691
+t 401082 100029 400818
+t 401082 100029 400915
+t 401082 100029 400920
+t 401082 100029 400975
+t 401082 100029 401036
+t 401082 100029 401048
+t 401082 100029 401063
+t 401082 100029 401079
+t 401082 100029 401090
+t 401082 100029 401127
+t 401082 100029 401152
+t 401082 100029 401201
+t 401082 100029 401236
+t 401082 100029 401240
+t 401082 100029 401289
+t 401082 100029 401424
+t 401082 100029 401444
+t 401082 100029 401447
+t 401082 100029 401455
+t 401082 100029 401462
+t 401082 100029 401468
+t 401082 100029 401471
+t 401082 100029 401475
+t 401082 100029 401487
+t 401082 100029 401490
+t 401082 100029 401494
+t 401082 100029 401500
+t 401082 100029 401503
+t 401082 100029 401516
+t 401082 100029 401519
+t 401082 100029 401522
+t 401082 100029 401525
+t 401082 100029 401528
+t 401082 100029 401540
+t 401082 100029 401546
+t 401082 100029 401549
+t 401082 100029 401552
+t 401082 100029 401558
+t 401082 100029 401561
+t 401082 100029 401567
+t 401082 100029 401573
+t 401082 100029 401585
+t 401082 100029 401600
+t 401082 100029 401603
+t 401082 100029 401610
+t 401082 100029 401614
+t 401082 100029 401620
+t 401082 100029 401623
+t 401082 100029 401626
+t 401082 100029 401635
+t 401082 100029 401644
+t 401082 100029 401647
+t 401082 100029 401650
+t 401082 100029 401653
+t 401082 100029 401656
+t 401082 100029 401663
+t 401082 100029 401667
+t 401082 100029 401671
+t 401082 100029 401674
+t 401082 100029 401681
+t 401082 100029 401685
+t 401082 100029 401690
+t 401082 100029 401693
+t 401083 99007 400061
+t 401083 99007 400094
+t 401083 99007 400103
+t 401083 99007 400112
+t 401083 99007 400176
+t 401083 99007 400206
+t 401083 99007 400237
+t 401083 99007 400248
+t 401083 99007 400257
+t 401083 99007 400281
+t 401083 99007 400292
+t 401083 99007 400300
+t 401083 99007 400309
+t 401083 99007 400333
+t 401083 99007 400392
+t 401083 99007 400420
+t 401083 99007 400444
+t 401083 99007 400455
+t 401083 99007 400461
+t 401083 99007 400482
+t 401083 99007 400491
+t 401083 99007 400497
+t 401083 99007 400528
+t 401083 99007 400532
+t 401083 99007 400558
+t 401083 99007 400585
+t 401083 99007 400615
+t 401083 99007 400636
+t 401083 99007 400647
+t 401083 99007 400659
+t 401083 99007 400682
+t 401083 99007 400685
+t 401083 99007 400692
+t 401083 99007 400819
+t 401083 99007 400916
+t 401083 99007 400921
+t 401083 99007 400976
+t 401083 99007 401037
+t 401083 99007 401049
+t 401083 99007 401064
+t 401083 99007 401080
+t 401083 99007 401091
+t 401083 99007 401128
+t 401083 99007 401153
+t 401083 99007 401202
+t 401083 99007 401237
+t 401083 99007 401241
+t 401083 99007 401290
+t 401083 99007 401425
+t 401083 99007 401445
+t 401083 99007 401448
+t 401083 99007 401456
+t 401083 99007 401463
+t 401083 99007 401469
+t 401083 99007 401472
+t 401083 99007 401476
+t 401083 99007 401488
+t 401083 99007 401491
+t 401083 99007 401495
+t 401083 99007 401501
+t 401083 99007 401504
+t 401083 99007 401517
+t 401083 99007 401520
+t 401083 99007 401523
+t 401083 99007 401526
+t 401083 99007 401529
+t 401083 99007 401541
+t 401083 99007 401547
+t 401083 99007 401550
+t 401083 99007 401553
+t 401083 99007 401559
+t 401083 99007 401562
+t 401083 99007 401568
+t 401083 99007 401574
+t 401083 99007 401586
+t 401083 99007 401601
+t 401083 99007 401604
+t 401083 99007 401611
+t 401083 99007 401615
+t 401083 99007 401621
+t 401083 99007 401624
+t 401083 99007 401627
+t 401083 99007 401636
+t 401083 99007 401645
+t 401083 99007 401648
+t 401083 99007 401651
+t 401083 99007 401654
+t 401083 99007 401657
+t 401083 99007 401664
+t 401083 99007 401668
+t 401083 99007 401672
+t 401083 99007 401675
+t 401083 99007 401682
+t 401083 99007 401686
+t 401083 99007 401691
+t 401083 99007 401694
+t 401083 400225 400368
+t 401083 400225 400534
+t 401083 400621 400899
+t 401083 400621 401281
+t 401084 99006 401082
+t 401090 99005 401091
+t 401092 99006 401090
+t 401097 400077 400254
+t 401100 99005 401101
+t 401100 400947 400531
+t 401100 401390 400635
+t 401100 401689 400056
+t 401100 401689 400973
+t 401100 401689 401306
+t 401102 99006 401100
+t 401107 99005 401108
+t 401107 400442 400454
+t 401107 400947 400111
+t 401107 401689 400973
+t 401109 99006 401107
+t 401117 99005 401118
+t 401117 400947 401090
+t 401117 401689 400425
+t 401117 401689 400973
+t 401119 99006 401117
+t 401120 100003 401345
+t 401126 100003 400545
+t 401127 99005 401128
+t 401129 99006 401127
+t 401130 400077 400547
+t 401140 100003 400545
+t 401152 99005 401153
+t 401154 99006 401152
+t 401159 400077 400652
+t 401162 100003 400943
+t 401170 400077 401170
+t 401172 400077 400259
+t 401179 99005 401180
+t 401179 400442 400299
+t 401179 400947 400646
+t 401179 401689 400399
+t 401179 401689 400973
+t 401181 99006 401179
+t 401187 99005 401188
+t 401187 400381 400102
+t 401187 400947 400205
+t 401187 400947 401127
+t 401187 401689 400056
+t 401187 401689 400399
+t 401187 401689 400766
+t 401189 99006 401187
+t 401190 100003 401345
+t 401192 99005 401193
+t 401194 99006 401192
+t 401201 99005 401202
+t 401203 99006 401201
+t 401215 99005 401216
+t 401216 99032 400409
+t 401216 400225 401097
+t 401216 400621 400254
+t 401217 99006 401215
+t 401230 400811 400030
+t 401230 400811 400033
+t 401230 400811 400038
+t 401230 400811 400053
+t 401230 400811 400079
+t 401230 400811 400115
+t 401230 400811 400135
+t 401230 400811 400142
+t 401230 400811 400157
+t 401230 400811 400170
+t 401230 400811 400184
+t 401230 400811 400200
+t 401230 400811 400220
+t 401230 400811 400396
+t 401230 400811 400404
+t 401230 400811 400457
+t 401230 400811 400485
+t 401230 400811 400552
+t 401230 400811 400593
+t 401230 400811 400665
+t 401230 400811 400731
+t 401230 400811 400762
+t 401230 400811 400800
+t 401230 400811 400808
+t 401230 400811 400872
+t 401230 400811 400964
+t 401230 400811 401001
+t 401230 400811 401019
+t 401230 400811 401022
+t 401230 400811 401043
+t 401230 400811 401100
+t 401230 400811 401107
+t 401230 400811 401117
+t 401230 400811 401179
+t 401230 400811 401187
+t 401230 400811 401192
+t 401230 400811 401215
+t 401230 400811 401233
+t 401230 400811 401248
+t 401230 400811 401251
+t 401230 400811 401260
+t 401230 400811 401282
+t 401230 400811 401294
+t 401230 400811 401321
+t 401230 400811 401331
+t 401230 400811 401343
+t 401230 400811 401347
+t 401230 400811 401363
+t 401230 400811 401367
+t 401230 400811 401380
+t 401230 400811 401421
+t 401230 400811 401434
+t 401230 400811 401450
+t 401230 400811 401458
+t 401230 400811 401465
+t 401230 400811 401478
+t 401230 400811 401481
+t 401230 400811 401484
+t 401230 400811 401497
+t 401230 400811 401506
+t 401230 400811 401509
+t 401230 400811 401513
+t 401230 400811 401531
+t 401230 400811 401534
+t 401230 400811 401537
+t 401230 400811 401543
+t 401230 400811 401555
+t 401230 400811 401564
+t 401230 400811 401570
+t 401230 400811 401576
+t 401230 400811 401579
+t 401230 400811 401582
+t 401230 400811 401588
+t 401230 400811 401591
+t 401230 400811 401594
+t 401230 400811 401597
+t 401230 400811 401607
+t 401230 400811 401617
+t 401230 400811 401629
+t 401230 400811 401632
+t 401230 400811 401638
+t 401230 400811 401641
+t 401230 400811 401659
+t 401230 400811 401678
+t 401230 400811 401696
+t 401230 400811 401700
+t 401233 99005 401234
+t 401233 100029 400087
+t 401233 100029 400589
+t 401233 100029 400759
+t 401233 100029 400984
+t 401234 99007 400088
+t 401234 99007 400590
+t 401234 99007 400760
+t 401234 99007 400985
+t 401234 99032 401395
+t 401234 400225 400139
+t 401234 400621 400390
+t 401234 400621 401699
+t 401235 99006 401233
+t 401236 99005 401237
+t 401238 99006 401236
+t 401240 99005 401241
+t 401242 99006 401240
+t 401248 99005 401249
+t 401249 99032 401126
+t 401249 400225 400254
+t 401249 400621 401097
+t 401250 99006 401248
+t 401251 99005 401252
+t 401252 99004 400679
+t 401252 99004 401461
+t 401252 400225 401396
+t 401252 400225 401409
+t 401252 400621 401394
+t 401253 99006 401251
+t 401260 99005 401261
+t 401261 99032 401140
+t 401262 99006 401260
+t 401267 99005 401268
+t 401268 99004 400068
+t 401268 99004 400129
+t 401268 99004 400145
+t 401268 99004 400356
+t 401268 99004 400535
+t 401268 99004 400562
+t 401268 99004 400581
+t 401268 99004 400890
+t 401268 99004 401039
+t 401269 99006 401267
+t 401271 400077 400706
+t 401281 400077 400534
+t 401282 99005 401283
+t 401282 400381 400308
+t 401282 401689 400425
+t 401282 401689 400973
+t 401284 99006 401282
+t 401289 99005 401290
+t 401291 99006 401289
+t 401292 100003 400775
+t 401294 99005 401295
+t 401294 400442 400102
+t 401294 400947 401048
+t 401294 401689 400056
+t 401294 401689 400766
+t 401296 99006 401294
+t 401297 400077 400140
+t 401305 400423 401306
+t 401305 401394 400679
+t 401305 401408 400256
+t 401306 400423 400425
+t 401306 401394 400679
+t 401306 401408 401236
+t 401321 99005 401322
+t 401321 400381 400527
+t 401321 401689 400399
+t 401323 99006 401321
+t 401331 99005 401332
+t 401331 400381 401462
+t 401331 400381 401647
+t 401331 400442 400460
+t 401331 400947 401127
+t 401331 401390 401667
+t 401331 401390 401681
+t 401331 401689 400399
+t 401331 401689 400766
+t 401331 401689 400973
+t 401333 99006 401331
+t 401335 400077 400435
+t 401343 99005 401344
+t 401344 99032 400086
+t 401344 99032 400156
+t 401344 99032 400250
+t 401344 99032 400268
+t 401344 99032 400480
+t 401344 99032 400769
+t 401344 99032 400864
+t 401344 99032 401004
+t 401344 99032 401012
+t 401344 99032 401431
+t 401344 99032 401688
+t 401344 400225 400328
+t 401344 400225 400854
+t 401344 400621 400328
+t 401344 400621 400854
+t 401344 400621 401401
+t 401344 400621 401662
+t 401345 99006 401343
+t 401347 99005 401348
+t 401347 100029 400665
+t 401347 400381 401063
+t 401347 401390 400391
+t 401347 401689 400399
+t 401348 99007 400666
+t 401349 99006 401347
+t 401358 99005 401359
+t 401360 99006 401358
+t 401363 99005 401364
+t 401363 400381 400247
+t 401363 401689 400425
+t 401363 401689 400973
+t 401365 99006 401363
+t 401367 99005 401368
+t 401368 99004 400067
+t 401368 99004 400240
+t 401368 99004 400633
+t 401368 99004 400663
+t 401368 99032 400287
+t 401368 99032 400474
+t 401368 99032 400649
+t 401369 99006 401367
+t 401380 99005 401381
+t 401380 400381 400175
+t 401380 400442 401289
+t 401380 401689 400973
+t 401380 401689 401306
+t 401382 99006 401380
+t 401391 100003 401415
+t 401392 100003 401415
+t 401395 100003 401415
+t 401397 100003 401419
+t 401399 100003 401419
+t 401400 100003 401415
+t 401402 100003 401419
+t 401404 100003 401415
+t 401405 99005 401406
+t 401406 99004 401393
+t 401406 99032 401392
+t 401406 400225 401670
+t 401406 400621 401474
+t 401407 99006 401405
+t 401410 400077 400944
+t 401413 99005 401414
+t 401413 100029 400038
+t 401413 100029 400302
+t 401413 100029 400468
+t 401413 100029 400543
+t 401413 100029 400773
+t 401413 100029 400941
+t 401413 100029 401001
+t 401413 100029 401358
+t 401413 100029 401417
+t 401413 100029 401440
+t 401414 99007 400039
+t 401414 99007 400303
+t 401414 99007 400469
+t 401414 99007 400544
+t 401414 99007 400774
+t 401414 99007 400942
+t 401414 99007 401002
+t 401414 99007 401359
+t 401414 99007 401418
+t 401414 99007 401441
+t 401414 400225 401666
+t 401414 400621 401666
+t 401415 99006 401413
+t 401417 99005 401418
+t 401419 99006 401417
+t 401420 100003 401442
+t 401421 99005 401422
+t 401421 400381 401447
+t 401421 401689 400399
+t 401421 401689 400973
+t 401421 401689 401306
+t 401423 99006 401421
+t 401424 99005 401425
+t 401426 99006 401424
+t 401427 99005 401428
+t 401429 99006 401427
+t 401430 400077 401443
+t 401431 100003 401442
+t 401432 100003 401442
+t 401433 400077 401439
+t 401434 99005 401435
+t 401434 100029 401427
+t 401435 99007 401428
+t 401435 99032 401432
+t 401435 400225 401430
+t 401435 400225 401433
+t 401435 400225 401438
+t 401435 400225 401439
+t 401435 400621 401433
+t 401435 400621 401437
+t 401435 400621 401439
+t 401435 400621 401443
+t 401436 99006 401434
+t 401437 400077 401438
+t 401438 400077 401437
+t 401439 400077 401433
+t 401440 99005 401441
+t 401442 99006 401440
+t 401443 400077 401430
+t 401443 400956 401437
+t 401444 99005 401445
+t 401446 99006 401444
+t 401447 99005 401448
+t 401449 99006 401447
+t 401450 99005 401451
+t 401450 400381 401424
+t 401450 401390 401444
+t 401450 401689 400973
+t 401452 99006 401450
+t 401453 100003 401407
+t 401454 100003 401415
+t 401455 99005 401456
+t 401457 99006 401455
+t 401458 99005 401459
+t 401458 400381 401603
+t 401458 401390 401681
+t 401458 401689 400973
+t 401460 99006 401458
+t 401461 401409 401677
+t 401462 99005 401463
+t 401464 99006 401462
+t 401465 99005 401466
+t 401465 400381 401455
+t 401465 401390 401585
+t 401465 401689 401493
+t 401465 401689 401613
+t 401467 99006 401465
+t 401468 99005 401469
+t 401470 99006 401468
+t 401471 99005 401472
+t 401473 99006 401471
+t 401474 400077 401670
+t 401475 99005 401476
+t 401477 99006 401475
+t 401478 99005 401479
+t 401478 400381 401561
+t 401478 400381 401667
+t 401478 401390 401681
+t 401478 401689 400973
+t 401480 99006 401478
+t 401481 99005 401482
+t 401481 400381 401671
+t 401481 401689 401677
+t 401483 99006 401481
+t 401484 99005 401485
+t 401484 400381 401558
+t 401484 401689 400973
+t 401486 99006 401484
+t 401487 99005 401488
+t 401489 99006 401487
+t 401490 99005 401491
+t 401492 99006 401490
+t 401493 401394 401461
+t 401493 401408 401549
+t 401494 99005 401495
+t 401496 99006 401494
+t 401497 99005 401498
+t 401497 400381 401487
+t 401497 401390 401644
+t 401497 401689 401493
+t 401497 401689 401613
+t 401499 99006 401497
+t 401500 99005 401501
+t 401502 99006 401500
+t 401503 99005 401504
+t 401505 99006 401503
+t 401506 99005 401507
+t 401506 400381 401552
+t 401506 401390 401620
+t 401506 401390 401681
+t 401506 401689 400973
+t 401508 99006 401506
+t 401509 99005 401510
+t 401509 400381 401490
+t 401509 401689 401493
+t 401509 401689 401613
+t 401511 99006 401509
+t 401512 100003 401345
+t 401513 99005 401514
+t 401513 400381 401626
+t 401513 401689 400399
+t 401513 401689 400973
+t 401515 99006 401513
+t 401516 99005 401517
+t 401518 99006 401516
+t 401519 99005 401520
+t 401521 99006 401519
+t 401522 99005 401523
+t 401524 99006 401522
+t 401525 99005 401526
+t 401527 99006 401525
+t 401528 99005 401529
+t 401530 99006 401528
+t 401531 99005 401532
+t 401531 400381 401674
+t 401531 401689 400766
+t 401531 401689 400973
+t 401531 401689 401305
+t 401533 99006 401531
+t 401534 99005 401535
+t 401534 400381 401528
+t 401534 401689 400973
+t 401536 99006 401534
+t 401537 99005 401538
+t 401537 400381 401516
+t 401537 401689 401606
+t 401539 99006 401537
+t 401540 99005 401541
+t 401542 99006 401540
+t 401543 99005 401544
+t 401543 400381 401462
+t 401543 401390 401667
+t 401543 401689 400973
+t 401545 99006 401543
+t 401546 99005 401547
+t 401548 99006 401546
+t 401549 99005 401550
+t 401551 99006 401549
+t 401552 99005 401553
+t 401554 99006 401552
+t 401555 99005 401556
+t 401555 400381 401522
+t 401555 401689 400973
+t 401557 99006 401555
+t 401558 99005 401559
+t 401560 99006 401558
+t 401561 99005 401562
+t 401563 99006 401561
+t 401564 99005 401565
+t 401564 400381 401600
+t 401564 401390 401519
+t 401564 401689 401305
+t 401566 99006 401564
+t 401567 99005 401568
+t 401569 99006 401567
+t 401570 99005 401571
+t 401570 400381 401567
+t 401570 401689 401306
+t 401572 99006 401570
+t 401573 99005 401574
+t 401575 99006 401573
+t 401576 99005 401577
+t 401576 400381 401573
+t 401576 401689 400973
+t 401578 99006 401576
+t 401579 99005 401580
+t 401579 401390 401475
+t 401579 401689 400399
+t 401579 401689 400425
+t 401579 401689 400973
+t 401579 401689 401305
+t 401579 401689 401306
+t 401581 99006 401579
+t 401582 99005 401583
+t 401582 400381 401540
+t 401582 401390 401546
+t 401582 401689 400399
+t 401582 401689 400766
+t 401582 401689 400973
+t 401584 99006 401582
+t 401585 99005 401586
+t 401587 99006 401585
+t 401588 99005 401589
+t 401588 400381 401610
+t 401588 401689 401493
+t 401588 401689 401613
+t 401590 99006 401588
+t 401591 99005 401592
+t 401591 400381 401685
+t 401591 401689 401493
+t 401591 401689 401606
+t 401593 99006 401591
+t 401594 99005 401595
+t 401594 400381 401500
+t 401594 401689 401606
+t 401594 401689 401613
+t 401596 99006 401594
+t 401597 99005 401598
+t 401597 401390 401525
+t 401597 401689 400056
+t 401597 401689 401493
+t 401599 99006 401597
+t 401600 99005 401601
+t 401602 99006 401600
+t 401603 99005 401604
+t 401605 99006 401603
+t 401606 400423 401613
+t 401606 401394 401461
+t 401606 401408 401614
+t 401607 99005 401608
+t 401607 400381 401519
+t 401607 401689 401305
+t 401609 99006 401607
+t 401610 99005 401611
+t 401612 99006 401610
+t 401613 400423 401493
+t 401613 401394 401461
+t 401613 401408 401635
+t 401614 99005 401615
+t 401616 99006 401614
+t 401617 99005 401618
+t 401617 400381 401503
+t 401617 401390 401468
+t 401617 401689 401493
+t 401617 401689 401677
+t 401619 99006 401617
+t 401620 99005 401621
+t 401622 99006 401620
+t 401623 99005 401624
+t 401625 99006 401623
+t 401626 99005 401627
+t 401628 99006 401626
+t 401629 99005 401630
+t 401629 400381 401494
+t 401629 401390 401681
+t 401629 401689 400973
+t 401631 99006 401629
+t 401632 99005 401633
+t 401632 400381 401663
+t 401632 401689 400973
+t 401632 401689 401306
+t 401634 99006 401632
+t 401635 99005 401636
+t 401637 99006 401635
+t 401638 99005 401639
+t 401638 400381 401653
+t 401638 401390 401585
+t 401638 401390 401681
+t 401638 401689 400973
+t 401640 99006 401638
+t 401641 99005 401642
+t 401641 400381 401623
+t 401641 401689 400973
+t 401643 99006 401641
+t 401644 99005 401645
+t 401646 99006 401644
+t 401647 99005 401648
+t 401649 99006 401647
+t 401650 99005 401651
+t 401652 99006 401650
+t 401653 99005 401654
+t 401655 99006 401653
+t 401656 99005 401657
+t 401658 99006 401656
+t 401659 99005 401660
+t 401659 400381 401471
+t 401659 401689 401606
+t 401661 99006 401659
+t 401663 99005 401664
+t 401665 99006 401663
+t 401666 400077 401666
+t 401667 99005 401668
+t 401669 99006 401667
+t 401670 400077 401474
+t 401671 99005 401672
+t 401673 99006 401671
+t 401674 99005 401675
+t 401676 99006 401674
+t 401677 400423 401606
+t 401677 401394 401461
+t 401677 401408 401650
+t 401678 99005 401679
+t 401678 400381 401656
+t 401678 401390 400460
+t 401678 401689 400056
+t 401678 401689 400973
+t 401680 99006 401678
+t 401681 99005 401682
+t 401683 99006 401681
+t 401684 100003 401345
+t 401685 99005 401686
+t 401687 99006 401685
+t 401688 100003 401407
+t 401690 99005 401691
+t 401692 99006 401690
+t 401693 99005 401694
+t 401695 99006 401693
+t 401696 99005 401697
+t 401696 400381 401693
+t 401696 401689 400973
+t 401698 99006 401696
+t 401700 99005 401701
+t 401700 400381 401690
+t 401700 401689 400973
+t 401702 99006 401700
+r 400236
+r 400237
+r 400238
+r 400816
+r 401190
+r 400201 400225 401412
+r 400722 100029 400665
+r 400723 99007 400666
+r 401216 99032 400409
+r 401216 400225 401097
+r 401216 400621 400254
+r 401230 400811 400038
+r 401230 400811 401001
