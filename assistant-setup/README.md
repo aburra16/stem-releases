@@ -21,16 +21,16 @@ In order, it:
 
 1. Gets the assistant's two pages ready. If `method.md` isn't in this folder, the script writes it. That needs one small package and the few it depends on, which the script installs beside this folder the first time.
 2. Fetches the `tapestry` command's code at one fixed commit, about 2 MB, and installs the command from it.
-3. Makes a key for the assistant. It isn't your key, and it stays on this machine.
-4. Prints that key and the address of your brain's Connect page, then waits.
+3. Makes a key for the assistant, or uses the one this machine already has for this brain. It isn't your key. It stays on this machine, outside the assistant's folder.
+4. Tells you who can read a brain that runs on a server, prints the key to add and the address of your brain's Connect page, then waits.
 5. After you add the key and press Enter, signs in, runs the brain's own check, and looks up the brain's method. If the brain doesn't hold the method this kit is for, it stops and says so.
 6. Fills `~/tapestry-assistant`, the folder you open in Claude Code.
 
-If it stops because the key isn't an admin yet, add the key and run the same line with `--no-wait` on the end. Running it again keeps the key and the folder.
+If it stops because the key isn't an admin yet, add the key and run the same line with `--no-wait` on the end. Running it again keeps the key and the folder. If you used `--new-key`, leave it off the second time, or you get one more key.
 
 ## Then
 
-1. Put three or four notes into `~/tapestry-assistant/notes`. The people who run the server can read a hosted brain, so pick notes you'd show them.
+1. Put three or four notes into `~/tapestry-assistant/notes`. If your brain runs on a server, the people who run that server can read what is stored on it, so use notes you'd be fine with them seeing.
 2. In Claude Code, start a session on `~/tapestry-assistant`. Allow the `tapestry` command when it asks.
 3. Say "Build a graph in my brain from the notes in the notes folder." Afterwards, ask it things the notes answer, and one thing they don't.
 
@@ -44,7 +44,9 @@ The folder is built for Claude Code and tried with it. One other assistant has b
 
 Opening the folder in another assistant connects that assistant to your brain. It can read and change the whole brain through `./tapestry`, and what it reads goes to the company that runs that assistant.
 
-The assistant's key is an admin's key, so whoever reads it can read your whole brain. Claude Code is set to refuse to open the folder that holds the key. When that was tried on a made-up key, Claude Code refused with its file tools and with plain shell commands, and a small program that opened the file got through. Another assistant has only the line in `CLAUDE.md` that asks it not to open that folder. If your brain holds anything private, use Claude Code.
+The assistant's key is an admin's key, so whoever reads it can read your whole brain. A key can leave a machine by accident, when a folder is synced, zipped, shared, put under git or taken in whole by a tool. The assistant's folder holds no key, so sharing that folder doesn't share the key.
+
+An assistant that can run commands can still read the key on purpose. Claude Code is set to refuse to open the place where the key is kept. When that was tried on a made-up key, Claude Code refused with its file tools and with plain shell commands, and a small program that opened the file got through. Another assistant has only the line in `CLAUDE.md` that asks it not to look for the key. If your brain holds anything private, use Claude Code.
 
 ## The connector
 
@@ -52,7 +54,7 @@ Add `--connector read` to the line and the folder also gets the connector, which
 
 ## What it touches
 
-Everything goes into `~/tapestry-assistant`, or the folder you give with `--dir`. Give `--dir` a new or empty folder: the script stops if it finds files there that it didn't make. A folder an earlier version of the script set up is fine: run the script on it again, and it replaces the old pages.
+The assistant's folder is `~/tapestry-assistant`, or the one you give with `--dir`. Give `--dir` a new or empty folder: the script stops if it finds files there that it didn't make. A folder an earlier version of the script set up is fine: run the script on it again, and it replaces the old pages and moves the key out of the folder. Close any assistant session that is open on the folder first.
 
 | In the folder | What it is |
 |---|---|
@@ -60,17 +62,30 @@ Everything goes into `~/tapestry-assistant`, or the folder you give with `--dir`
 | `method.md`, `which-command-does-what.md` | The two pages the assistant reads first |
 | `tapestry` | The command the assistant runs to reach your brain, with the assistant's key already set |
 | `notes` | Your notes |
-| `.tapestry` | Hidden. The code the command runs from, and the assistant's key and sign-in |
+| `.tapestry` | Hidden. The code the command runs from |
 
-Outside that folder there's the `tapestry` command on your PATH, put there by `npm link`. If the script had to write `method.md`, there are also the packages from step 1, in a `node_modules` folder beside this one. If another `tapestry` is already on your PATH the script leaves it alone, and the assistant uses the one in its folder.
+The assistant's key and sign-in are outside that folder, in `~/.config/tapestry-assistant/`, in a folder named after your brain's address. There is one for each brain, shared by every folder you set up for that brain.
+
+Also outside it is the `tapestry` command on your PATH, put there by `npm link`. If the script had to write `method.md`, there are also the packages from step 1, in a `node_modules` folder beside this one. If another `tapestry` is already on your PATH the script leaves it alone, and the assistant uses the one in its folder.
 
 ## Undo
 
-Remove the key on the brain's Connect page, delete `~/tapestry-assistant`, and run `npm unlink -g tapestry-operations-cli`.
+1. Remove the key on the brain's Connect page.
+2. Delete `~/tapestry-assistant`.
+3. Delete the brain's folder under `~/.config/tapestry-assistant`. If you set up other folders for the same brain, they stop working too.
+4. Run `npm unlink -g tapestry-operations-cli`.
 
 ## If the key may have been read
 
-Remove the key on the brain's Connect page. That ends its access. Then delete `.tapestry/home` in the assistant's folder and run the script again. It makes a new key and asks you to add it.
+Remove the key on the brain's Connect page. The key stops being an admin, and anything it already has open may keep working until it closes.
+
+Then run the script again with `--new-key`:
+
+```bash
+bash connect-assistant.sh https://<name>.tapestry.ninja --new-key
+```
+
+It makes a new key in place of the old one, prints the old public key so you can check it's gone from the Connect page, and asks you to add the new one. If you set the folder up with `--dir` or `--connector`, give them again.
 
 ## Known rough edges
 

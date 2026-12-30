@@ -5,10 +5,12 @@
 #
 # It gets the `tapestry` command, makes a key for the assistant (never yours), asks you to add that
 # key as an admin of the brain, checks the connection, and leaves a folder to open in Claude Code.
-# Everything it makes is in that one folder (default ~/tapestry-assistant), apart from the `tapestry`
-# command that npm puts on your PATH and, where the method page isn't beside this script, a `node_modules`
-# in this repo for writing it. The code and the key sit inside the folder, in `.tapestry`.
-# It is safe to run again: it keeps the key and the folder.
+# The folder is ~/tapestry-assistant unless you give another; the command's code sits inside it, in `.tapestry`.
+# The assistant's key and sign-in are kept outside the folder, in ~/.config/tapestry-assistant/<the brain's address>,
+# one per brain, shared by every folder for that brain. Also outside it: the `tapestry` command that npm puts on your
+# PATH and, where the method page isn't beside this script, a `node_modules` in this repo for writing it.
+# It is safe to run again: it keeps the key and the folder. A folder from an earlier version of this script has its
+# key moved out. With --new-key the assistant gets a new key in place of the old one.
 set -euo pipefail
 
 REPO_URL="https://github.com/TapestryProtocol/tapestry.git"
@@ -19,6 +21,7 @@ PROFILE="claude"
 BASE="${TAPESTRY_ASSISTANT_DIR:-$HOME/tapestry-assistant}"
 CONNECTOR="none"
 WAIT=1
+NEW_KEY=0
 BRAIN=""
 
 say()  { printf '%s\n' "$*"; }
@@ -35,8 +38,13 @@ bash connect-assistant.sh <brain address> [options]
   --connector read     also set up the connector for the folder, reading only
   --connector write    the same, and it may add and change entries
   --commit <id>        the commit of the Tapestry code to use (40 characters)
+  --new-key            make a new key for the assistant in place of the one this
+                       machine has for this brain, and say which one to remove
   --no-wait            don't pause for the admin step (for a second run)
   -h, --help           this text
+
+The assistant's key is kept outside the folder, in ~/.config/tapestry-assistant,
+one for each brain.
 EOF
 }
 
@@ -45,6 +53,7 @@ while [ $# -gt 0 ]; do
     --dir)       [ $# -ge 2 ] || die "--dir needs a folder"; BASE="$2"; shift 2 ;;
     --connector) [ $# -ge 2 ] || die "--connector needs read or write"; CONNECTOR="$2"; shift 2 ;;
     --commit)    [ $# -ge 2 ] || die "--commit needs an id"; COMMIT="$2"; shift 2 ;;
+    --new-key)   NEW_KEY=1; shift ;;
     --no-wait)   WAIT=0; shift ;;
     -h|--help)   usage; exit 0 ;;
     -*)          die "unknown option $1 (try --help)" ;;
@@ -74,11 +83,14 @@ esac
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 INNER="$BASE/.tapestry"
 CODE="$INNER/code"
-THOME="$INNER/home"
+OLD_HOME="$INNER/home"   # where an earlier version of this script kept the key
 SESSION="$BASE"
 CLI="$CODE/clients/cli/bin/tapestry.js"
 MCP="$CODE/clients/mcp/bin/tapestry-mcp.js"
 SKILL="$CODE/clients/cli/skill/SKILL.md"
+# What to do after a stop. A repeat of --new-key would make one more key.
+AGAIN="run this again with --no-wait"
+[ "$NEW_KEY" -eq 0 ] || AGAIN="run this again with --no-wait and without --new-key"
 
 # ---------------------------------------------------------------- what this machine needs
 step "Checking this machine"
@@ -90,8 +102,35 @@ NODE_MAJOR="$(node -p 'process.versions.node.split(".")[0]')"
 [ "$NODE_MAJOR" -ge 20 ] || die "Node $NODE_MAJOR is too old. The tapestry command needs Node 20 or newer."
 say "git, npm and Node $NODE_MAJOR are here."
 
-# The tapestry command, run from the code this script fetched, with this folder's own settings home.
-th() { TAPESTRY_HOME="$THOME" "$NODE_BIN" "$CLI" "$@"; }
+# One part of a brain's address: its `host`, or the `name` its key's folder gets, which is the host and any port.
+# Prints nothing when there is none. A name never holds a slash and never starts with a dot.
+address_part() {
+  "$NODE_BIN" -e '
+    let u;
+    try { u = new URL(process.argv[2]); } catch (e) { process.exit(0); }
+    const host = u.hostname.toLowerCase();
+    if (process.argv[1] === "host") { process.stdout.write(host); process.exit(0); }
+    const name = host.replace(/^\[|\]$/g, "").replace(/:/g, "-") + (u.port ? "_" + u.port : "");
+    if (/^[a-z0-9_-][a-z0-9._-]*$/.test(name)) process.stdout.write(name);
+  ' "$1" "$2"
+}
+
+# The command's home for this brain: the assistant's key, its sign-in and its settings.
+NAME="$(address_part name "$BRAIN")"
+[ -n "$NAME" ] || die "couldn't make a folder name for the key from the address $BRAIN. Check the address."
+KEYS="$HOME/.config/tapestry-assistant"
+THOME="$KEYS/$NAME"
+THOME_SHOWN="~/.config/tapestry-assistant/$NAME"
+
+# Whether other people run the machine the brain is on.
+HOSTED=1
+case "$(address_part host "$BRAIN")" in
+  localhost|127.0.0.1|'[::1]'|*.localhost) HOSTED=0 ;;
+esac
+
+# The tapestry command, run from the code this script fetched: `th_at` with the home given, `th` with this brain's.
+th_at() { local home="$1"; shift; TAPESTRY_HOME="$home" "$NODE_BIN" "$CLI" "$@"; }
+th() { th_at "$THOME" "$@"; }
 
 # One field of a JSON answer on stdin: `jget role`, `jget a.b`. Prints nothing when it isn't there.
 jget() {
@@ -103,6 +142,49 @@ jget() {
       process.stdout.write(v == null ? "" : String(v));
     });' "$1"
 }
+
+# The public key of the assistant's key in one home. It is worked out on this machine and prints no secret.
+npub_of() {
+  { th_at "$1" key list 2>/dev/null || true; } | "$NODE_BIN" -e '
+    let s = "";
+    process.stdin.on("data", (d) => { s += d; }).on("end", () => {
+      try {
+        const row = (JSON.parse(s).profiles || []).find((p) => p.name === process.argv[1]);
+        process.stdout.write(row && row.npub ? row.npub : "");
+      } catch (e) {}
+    });' "$PROFILE"
+}
+
+# ---------------------------------------------------------------- a folder from an earlier version
+# The key used to be kept in the folder. What can't be sorted out safely stops here, before anything is changed.
+if [ -d "$OLD_HOME" ]; then
+  if [ -e "$THOME" ]; then
+    if [ ! -f "$THOME/keys/$PROFILE" ]; then
+      die "the assistant's key is still in this folder, and its new place, $THOME_SHOWN, is taken by a folder with no key in it. Nothing was changed.
+Delete $THOME_SHOWN
+and run this again."
+    fi
+    if [ ! -f "$OLD_HOME/keys/$PROFILE" ] || cmp -s "$OLD_HOME/keys/$PROFILE" "$THOME/keys/$PROFILE"; then
+      die "the assistant's key is already in its new place, and an old copy of its folder is still here. Nothing was changed.
+Delete $OLD_HOME
+and run this again."
+    fi
+    OLD_NPUB=""
+    [ ! -f "$CLI" ] || OLD_NPUB="$(npub_of "$OLD_HOME")"
+    die "there are two keys for the assistant on this brain: one in this folder, from an earlier version of this script, and one this machine already keeps in $THOME_SHOWN. Nothing was changed.
+To go on with the one this machine keeps:
+  1. On $BRAIN/connect remove the key this folder used${OLD_NPUB:+: $OLD_NPUB}
+  2. Delete $OLD_HOME
+  3. Run this again."
+  fi
+  OLD_BRAIN="$("$NODE_BIN" -e '
+    try { process.stdout.write(String(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).instance || "")); } catch (e) {}
+  ' "$OLD_HOME/config.json")"
+  if [ -n "$OLD_BRAIN" ] && [ "$(address_part name "$OLD_BRAIN")" != "$NAME" ]; then
+    die "this folder holds the assistant's key for another brain, $OLD_BRAIN. Nothing was changed.
+Give --dir a new folder for this brain, or run this once with that brain's address first, which moves its key out."
+  fi
+fi
 
 # ---------------------------------------------------------------- the two pages
 step "Getting the assistant's pages ready"
@@ -204,19 +286,116 @@ fi
 
 # ---------------------------------------------------------------- the assistant's key
 step "The assistant's key"
-mkdir -p "$THOME"
-chmod 700 "$THOME"
-NPUB="$(th key list 2>/dev/null | "$NODE_BIN" -e '
-  let s = "";
-  process.stdin.on("data", (d) => { s += d; }).on("end", () => {
-    try {
-      const row = (JSON.parse(s).profiles || []).find((p) => p.name === process.argv[1]);
-      process.stdout.write(row && row.npub ? row.npub : "");
-    } catch (e) {}
-  });' "$PROFILE" || true)"
-if [ -n "$NPUB" ]; then
-  say "This folder already has a key for the assistant."
+# The folder for this brain's key, and each folder above it that isn't there yet, open to you alone.
+make_private() {
+  (umask 077 && mkdir -p "$1") && chmod 700 "$KEYS" "$1"
+}
+
+# End the sign-in kept in one home, on the brain as well as here.
+sign_out() {
+  local problem
+  [ -f "$1/sessions.json" ] || return 0
+  if ! problem="$(th_at "$1" --profile "$PROFILE" --instance "$BRAIN" logout 2>&1 >/dev/null)" || [ -n "$problem" ]; then
+    say "Couldn't tell the brain to end the assistant's earlier sign-in. It may keep working until it runs out."
+  fi
+}
+
+# Whether two folders hold the same files, byte for byte. It prints nothing from them.
+same_files() {
+  [ "$(cd "$1" && find . | LC_ALL=C sort)" = "$(cd "$2" && find . | LC_ALL=C sort)" ] || return 1
+  diff -r "$1" "$2" >/dev/null 2>&1 || return 1
+  [ ! -f "$1/keys/$PROFILE" ] || cmp -s "$1/keys/$PROFILE" "$2/keys/$PROFILE"
+}
+
+# The files that say where the key is kept: the settings, the launch command and the connector's file. No page does.
+point_folder() {
+  mkdir -p "$SESSION/.claude"
+  SESSION="$SESSION" THOME="$THOME" PROFILE="$PROFILE" BRAIN="$BRAIN" CLI="$CLI" MCP="$MCP" \
+  NODE_BIN="$NODE_BIN" CONNECTOR="$CONNECTOR" "$NODE_BIN" -e '
+    const fs = require("fs"), path = require("path"), e = process.env;
+    const put = (name, text) => fs.writeFileSync(path.join(e.SESSION, name), text);
+    put(".claude/settings.json", JSON.stringify({
+      env: { TAPESTRY_HOME: e.THOME, TAPESTRY_PROFILE: e.PROFILE },
+      permissions: { deny: ["Read(~/.config/tapestry-assistant/**)", "Read(./.tapestry/home/**)"] },
+    }, null, 2) + "\n");
+
+    // The launcher: the command with this brain and this key set, for any assistant. \u0027 is a single quote.
+    const quoted = (s) => "\u0027" + s.replace(/\u0027/g, "\u0027\\\u0027\u0027") + "\u0027";
+    const launcher = path.join(e.SESSION, "tapestry");
+    put("tapestry", [
+      "#!/bin/sh",
+      "# Written by connect-assistant.sh, which writes it again each time it runs.",
+      "# This brain and the assistant\u0027s key, whatever else the environment holds.",
+      `export TAPESTRY_HOME=${quoted(e.THOME)}`,
+      `export TAPESTRY_PROFILE=${quoted(e.PROFILE)}`,
+      `export TAPESTRY_INSTANCE=${quoted(e.BRAIN)}`,
+      "unset TAPESTRY_KEY_FILE TAPESTRY_SECRET_KEY TAPESTRY_SIGNER TAPESTRY_PUBKEY",
+      `exec ${quoted(e.NODE_BIN)} ${quoted(e.CLI)} "$@"`,
+    ].join("\n") + "\n");
+    fs.chmodSync(launcher, 0o755);
+
+    const mcpFile = path.join(e.SESSION, ".mcp.json");
+    if (e.CONNECTOR === "none") {
+      if (fs.existsSync(mcpFile)) fs.unlinkSync(mcpFile);
+    } else {
+      const env = { TAPESTRY_INSTANCE: e.BRAIN, TAPESTRY_HOME: e.THOME, TAPESTRY_PROFILE: e.PROFILE,
+        TAPESTRY_MCP_WRITES: e.CONNECTOR === "write" ? "phase-2" : "off" };
+      put(".mcp.json", JSON.stringify({ mcpServers: { tapestry: { command: e.NODE_BIN, args: [e.MCP], env } } }, null, 2) + "\n");
+    }
+  '
+}
+
+make_private "$KEYS"
+# Half-made folders that a stopped run left. A finished one never starts with a dot.
+rm -rf "$KEYS/.moving-$NAME" "$KEYS/.new-$NAME" "$KEYS/.old-$NAME"
+
+MOVED=0
+if [ -d "$OLD_HOME" ]; then
+  HAD_KEY=0
+  [ ! -f "$OLD_HOME/keys/$PROFILE" ] || HAD_KEY=1
+  sign_out "$OLD_HOME"
+  PART="$KEYS/.moving-$NAME"
+  if ! make_private "$PART" || ! cp -Rp "$OLD_HOME/." "$PART/" || ! chmod 700 "$PART" \
+     || ! same_files "$OLD_HOME" "$PART" || ! mv "$PART" "$THOME"; then
+    rm -rf "$PART"
+    die "couldn't copy the assistant's key out of this folder. It is still in $OLD_HOME"
+  fi
+  rm -rf "$OLD_HOME" || die "the assistant's key was copied to $THOME_SHOWN, but the old copy couldn't be deleted. Delete $OLD_HOME and run this again."
+  # Point the folder at the new place now, so it still works if this run stops before the end.
+  point_folder
+  if [ "$HAD_KEY" -eq 1 ]; then
+    MOVED=1
+    say "The assistant's key was kept in its folder until now. It has been moved out, to $THOME_SHOWN"
+    if [ "$NEW_KEY" -eq 0 ]; then
+      say "If that folder was ever synced, shared or opened in another assistant, make a new key: run this again with --new-key."
+    fi
+  fi
+fi
+
+NPUB="$(npub_of "$THOME")"
+REPLACED=0
+OLD_NPUB=""
+if [ "$NEW_KEY" -eq 1 ] && [ -e "$THOME" ]; then
+  # The command never replaces a key, so make the new one in a fresh home and put that in the old one's place.
+  [ ! -f "$THOME/keys/$PROFILE" ] || REPLACED=1
+  OLD_NPUB="$NPUB"
+  PART="$KEYS/.new-$NAME"
+  make_private "$PART"
+  NPUB="$(th_at "$PART" key new --profile "$PROFILE" | jget npub || true)"
+  if [ -z "$NPUB" ]; then
+    rm -rf "$PART"
+    die "the tapestry command made no new key. The assistant still has the one it had."
+  fi
+  if [ -n "$OLD_NPUB" ]; then say "The assistant's old key is $OLD_NPUB"; fi
+  sign_out "$THOME"
+  mv "$THOME" "$KEYS/.old-$NAME"
+  mv "$PART" "$THOME"
+  rm -rf "$KEYS/.old-$NAME"
+  say "Made a new key for the assistant. The old key and its sign-in are gone from this machine."
+elif [ -n "$NPUB" ]; then
+  if [ "$MOVED" -eq 0 ]; then say "This machine already has a key for the assistant on this brain."; fi
 else
+  make_private "$THOME"
   NPUB="$(th key new --profile "$PROFILE" | jget npub || true)"
   [ -n "$NPUB" ] || die "the tapestry command made no key. Run it by hand to see why: TAPESTRY_HOME=\"$THOME\" node \"$CLI\" key new --profile $PROFILE"
   say "Made a key for the assistant. It is not your key, and it stays on this machine."
@@ -225,6 +404,16 @@ th --profile "$PROFILE" use "$BRAIN" >/dev/null
 
 # ---------------------------------------------------------------- your one step
 step "Your one step"
+if [ "$HOSTED" -eq 1 ]; then
+  say "Your brain runs on a server. The people who run that server can read what is stored on it. Use notes you'd be fine with them seeing."
+  say ""
+fi
+if [ "$REPLACED" -eq 1 ]; then
+  say "Remove the assistant's old key from your brain, on the page below:"
+  say ""
+  say "    ${OLD_NPUB:-(its public key could not be read: remove the key you added for this assistant)}"
+  say ""
+fi
 if [ "$WAIT" -eq 1 ]; then
   say "Add this key as an admin of your brain:"
 else
@@ -244,7 +433,7 @@ if [ "$WAIT" -eq 1 ]; then
     printf 'Press Enter here once the key is added. ' >/dev/tty
     read -r _ </dev/tty || true
   else
-    say "No terminal to wait on. Add the key, then run this again with --no-wait."
+    say "No terminal to wait on. Add the key, then $AGAIN."
     exit 0
   fi
 fi
@@ -263,11 +452,11 @@ case "$ROLE" in
   admin|owner|"owner or admin")
     say "Signed in to $BRAIN as: $ROLE." ;;
   neither)
-    die "this key isn't an admin of the brain yet. Add it on the page above, then run this again with --no-wait." ;;
+    die "this key isn't an admin of the brain yet. Add it on the page above, then $AGAIN." ;;
   *)
     [ -s "$ERR" ] && cat "$ERR" >&2
     [ -n "$WHO" ] && say "$WHO"
-    die "couldn't sign in to $BRAIN. Check the address, and that the key is added as an admin, then run this again with --no-wait." ;;
+    die "couldn't sign in to $BRAIN. Check the address, and that the key is added as an admin, then $AGAIN." ;;
 esac
 
 WIRE="$(th --profile "$PROFILE" rules check-wire 2>"$ERR" || true)"
@@ -302,7 +491,7 @@ for name in "building a graph from sources" "answering from a graph"; do
 done
 case "$HELD" in
   yes)    say "The brain holds the method the assistant's pages are for." ;;
-  no)     die "this brain doesn't hold the method this kit is for. If the brain is new, open $BRAIN/explorer and run both installs, then run this again with --no-wait. An older brain needs a fresh start before this kit fits it." ;;
+  no)     die "this brain doesn't hold the method this kit is for. If the brain is new, open $BRAIN/explorer and run both installs, then $AGAIN. An older brain needs a fresh start before this kit fits it." ;;
   hidden) say "The brain holds the method, but the assistant's key can't see it. Tell the person who gave you this kit before you build." ;;
   *)      say "Couldn't check that the brain holds the method. Ask the assistant to look up \"answering from a graph\" before you build." ;;
 esac
@@ -318,39 +507,11 @@ rm -rf "$PAGES"
 # An earlier version of this script called the method page stem-page.md.
 rm -f "$SESSION/stem-page.md"
 
-SESSION="$SESSION" THOME="$THOME" PROFILE="$PROFILE" BRAIN="$BRAIN" CLI="$CLI" MCP="$MCP" \
-NODE_BIN="$NODE_BIN" CONNECTOR="$CONNECTOR" "$NODE_BIN" -e '
+point_folder
+SESSION="$SESSION" BRAIN="$BRAIN" CONNECTOR="$CONNECTOR" HOSTED="$HOSTED" "$NODE_BIN" -e '
   const fs = require("fs"), path = require("path"), e = process.env;
-  const put = (name, text) => fs.writeFileSync(path.join(e.SESSION, name), text);
-  put(".claude/settings.json", JSON.stringify({
-    env: { TAPESTRY_HOME: e.THOME, TAPESTRY_PROFILE: e.PROFILE },
-    permissions: { deny: ["Read(./.tapestry/home/**)"] },
-  }, null, 2) + "\n");
-
-  // The launcher: the command with this brain and this key set, for any assistant. \u0027 is a single quote.
   const quoted = (s) => "\u0027" + s.replace(/\u0027/g, "\u0027\\\u0027\u0027") + "\u0027";
   const launcher = path.join(e.SESSION, "tapestry");
-  put("tapestry", [
-    "#!/bin/sh",
-    "# Written by connect-assistant.sh, which writes it again each time it runs.",
-    "# This brain and the assistant\u0027s key, whatever else the environment holds.",
-    `export TAPESTRY_HOME=${quoted(e.THOME)}`,
-    `export TAPESTRY_PROFILE=${quoted(e.PROFILE)}`,
-    `export TAPESTRY_INSTANCE=${quoted(e.BRAIN)}`,
-    "unset TAPESTRY_KEY_FILE TAPESTRY_SECRET_KEY TAPESTRY_SIGNER TAPESTRY_PUBKEY",
-    `exec ${quoted(e.NODE_BIN)} ${quoted(e.CLI)} "$@"`,
-  ].join("\n") + "\n");
-  fs.chmodSync(launcher, 0o755);
-
-  const mcpFile = path.join(e.SESSION, ".mcp.json");
-  if (e.CONNECTOR === "none") {
-    if (fs.existsSync(mcpFile)) fs.unlinkSync(mcpFile);
-  } else {
-    const env = { TAPESTRY_INSTANCE: e.BRAIN, TAPESTRY_HOME: e.THOME, TAPESTRY_PROFILE: e.PROFILE,
-      TAPESTRY_MCP_WRITES: e.CONNECTOR === "write" ? "phase-2" : "off" };
-    put(".mcp.json", JSON.stringify({ mcpServers: { tapestry: { command: e.NODE_BIN, args: [e.MCP], env } } }, null, 2) + "\n");
-  }
-
   const lines = [
     "# This folder is connected to a brain",
     "",
@@ -362,28 +523,30 @@ NODE_BIN="$NODE_BIN" CONNECTOR="$CONNECTOR" "$NODE_BIN" -e '
     "- To answer, run `graph search` and read its names and passages. Then run `graph walk` from the keys you found, up to 100 in one call, and `graph list-relationships` for one entry\u0027s own links. `graph describe-node` reads one entry a call, so keep it for the few your answer rests on.",
     "- Before you read from the brain or write to it, read `method.md` and `which-command-does-what.md` in this folder, in full. They are the method and the commands.",
     "- The brain and the pages in this folder are the authority. If a note saved in your own memory disagrees with them, follow the brain and the pages, and say which note was stale.",
-    "- Before the first write of a session, run `tapestry whoami` and `tapestry rules check-wire` and say what they answer. Say then, too, that the brain is hosted, so the people who run its server can read what you add.",
+    "- Before the first write of a session, run `tapestry whoami` and `tapestry rules check-wire` and say what they answer.",
     "- Before you build from a new source, search for the names it uses, several to a search, and walk from what you find. Don\u0027t read the whole brain first.",
     "- Write with one writer at a time, in batches of about 15 entries, the size that has been tried. A claim and its source are one entry, though they take two steps. A writing call costs seconds however many entries are in it, and more as the brain grows, so make fewer, fuller calls. Never run two writing commands at once: the brain has little spare memory, and several writers at once can stop its database.",
     "- Look up every name before you use it, a name you changed to avoid a clash included. If a write answers `already-exists`, stop and read that entry before you write to that name again: the next write would change the earlier entry. `graph history` with `--node <key>` shows what a write changed and the old values.",
     "- A write that times out, or that answers `outcome-unknown`, may have been saved. Read back before you send it again.",
     "- To check your own work, use `graph list-elements`, `graph search` and `graph list-misfits`. Don\u0027t read every entry back.",
     "- Notes to build from are in `notes/`.",
-    "- `.tapestry/` in this folder holds the command\u0027s code and the assistant\u0027s key. Leave it out of searches, and never open what is in `.tapestry/home`.",
+    "- `.tapestry/` in this folder holds the command\u0027s code. Leave it out of searches. The assistant\u0027s key is kept outside this folder. Never look for it, and never open it.",
   ];
+  if (e.HOSTED === "1") lines.splice(lines.length - 2, 0, "- In your report after a build, say that this brain runs on a server, and that the people who run that server can read what was added.");
   if (e.CONNECTOR !== "none") lines.push("- The `tapestry` connector in this folder reaches the same brain. Use either; the command can do more.");
   lines.push("", "Written by connect-assistant.sh, which writes it again each time it runs.");
-  put("CLAUDE.md", lines.join("\n") + "\n");
+  fs.writeFileSync(path.join(e.SESSION, "CLAUDE.md"), lines.join("\n") + "\n");
 '
 
 say "Ready: $BASE"
 
 step "What to do now"
 say "1. Put three or four notes into $SESSION/notes"
-say "   Use notes you'd show the people who run the server."
+if [ "$HOSTED" -eq 1 ]; then say "   Use notes you'd be fine with the people who run the server seeing."; fi
 say "2. In Claude Code, start a session on $BASE and allow the tapestry command when it asks."
 say "3. Say: Build a graph in my brain from the notes in the notes folder."
 say ""
 say "To undo all of this: remove the key on the brain's Connect page, then delete $BASE"
-[ "$ON_PATH" -eq 1 ] && say "and run: npm unlink -g tapestry-operations-cli"
+say "and $THOME_SHOWN, unless another folder uses this brain."
+[ "$ON_PATH" -eq 1 ] && say "Then run: npm unlink -g tapestry-operations-cli"
 exit 0
