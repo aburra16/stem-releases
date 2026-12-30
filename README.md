@@ -1,6 +1,6 @@
 # Stem releases
 
-The released files of Stem, a knowledge pack for a [Tapestry](https://github.com/TapestryProtocol/tapestry) instance. Each release is two files: a weft, and the text file that its weft names.
+The released files of Stem, a knowledge pack for a [Tapestry](https://github.com/TapestryProtocol/tapestry) instance, and the kit that connects an assistant to a brain that holds it. Each release is two files: a weft, and the text file that its weft names.
 
 ## Stem 1.2.0
 
@@ -17,6 +17,16 @@ Use addresses that are pinned to a commit of this repo, so the files can't chang
 
 It loads only on a Tapestry build that takes a weft together with its text file.
 
+## Connecting an assistant
+
+`assistant-setup/` connects Claude Code on your machine to a brain that holds Stem 1.2.0. Get this repo, then follow the readme in that folder:
+
+```bash
+git clone https://github.com/aburra16/stem-releases.git
+```
+
+`assistant-setup/method.md` is the method of release 1.2.0 as one page, written from the release's own entries. Its sha256 is `4cfcb7c4c8deedb2f80447a1edb71bb8fa0fc8019a2a72b770385577797766d2`.
+
 ## Licence
 
-No licence is granted for these files yet. One will be chosen later.
+Everything in this repo is under the GNU Affero General Public License, version 3, the licence Tapestry is under. The full text is in `LICENSE`.
