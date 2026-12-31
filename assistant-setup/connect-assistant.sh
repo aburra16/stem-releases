@@ -1,20 +1,33 @@
 #!/usr/bin/env bash
+{ # The whole file is one group, to the last line: bash reads all of it before it runs any, so a download that was cut off runs nothing.
 # Connects an assistant on this machine to one Tapestry brain.
 #
 #   bash connect-assistant.sh https://<name>.tapestry.ninja
+#
+# It also runs with no copy on disk, as `bash <(curl -fsSL <this file's address>) https://<name>.tapestry.ninja`.
+# It then fetches the assistant's two pages from the public kit and checks them before it uses them.
 #
 # It gets the `tapestry` command, makes a key for the assistant (never yours), asks you to add that
 # key as an admin of the brain, checks the connection, and leaves a folder to open in Claude Code.
 # The folder is ~/tapestry-assistant unless you give another; the command's code sits inside it, in `.tapestry`.
 # The assistant's key and sign-in are kept outside the folder, in ~/.config/tapestry-assistant/<the brain's address>,
 # one per brain, shared by every folder for that brain. Also outside it: the `tapestry` command that npm puts on your
-# PATH and, where the method page isn't beside this script, a `node_modules` in this repo for writing it.
+# PATH and, where this script writes the method page from its own repo, a `node_modules` in that repo.
 # It is safe to run again: it keeps the key and the folder. A folder from an earlier version of this script has its
 # key moved out. With --new-key the assistant gets a new key in place of the old one.
+
 set -euo pipefail
 
 REPO_URL="https://github.com/TapestryProtocol/tapestry.git"
 COMMIT="030d8819a4a773b9ffd0a69b20b1824510f3d369"
+# The assistant's two pages in the public kit, for a run with no pages beside this script: the kit's commit, and the
+# sha256 of each page at that commit. The three change together, whenever either page changes in the public kit.
+KIT_COMMIT="1d3aac8e1b99b35c4e15ee1ff919b131d897b33d"
+METHOD_SHA256="4cfcb7c4c8deedb2f80447a1edb71bb8fa0fc8019a2a72b770385577797766d2"
+WHICH_COMMAND_SHA256="04ac1b727ff8bd5b1e977f30b2539edfa76c0132a8bc7a95aed05b92675f4a63"
+# KIT_PAGES_FROM in the environment gives another place to fetch them from. It is for testing only. The pages are
+# checked against the same two values wherever they come from, so it can't get a different page used.
+KIT_PAGES="${KIT_PAGES_FROM:-https://raw.githubusercontent.com/aburra16/stem-releases/$KIT_COMMIT/assistant-setup}"
 # The Stem release whose guidance the assistant reads. It has to be the release the brain has loaded.
 STEM_RELEASE="1.2.0"
 PROFILE="claude"
@@ -201,12 +214,53 @@ PAGE_NAMES="which-command-does-what.md method.md"
 PAGE_ERR="$INNER/method-error.txt"
 rm -rf "$PAGES" "$PAGE_ERR"
 mkdir -p "$PAGES"
+
+# Fetch one page from the public kit and check it. It is kept outside the assistant's folder until it has passed.
+fetch_page() {
+  local f="$1" want="" got="" url="${KIT_PAGES%/}/$1" why rc=0
+  case "$f" in
+    method.md)                   want="$METHOD_SHA256" ;;
+    which-command-does-what.md)  want="$WHICH_COMMAND_SHA256" ;;
+  esac
+  command -v curl >/dev/null 2>&1 || die "curl isn't installed, and this script needs it to fetch the assistant's pages. Install it, then paste the line again."
+  FETCHED="$(mktemp)" || die "couldn't make a temporary file for $f."
+  trap 'rm -rf "$FETCHED" "$PAGES"' EXIT   # a stop here leaves no page behind, checked or not
+  why="$(curl -fsSL -o "$FETCHED" "$url" 2>&1)" || rc=$?
+  case "$rc" in
+    0) ;;
+    22|37)  # the server answered with an error, or a file:// address has no such file
+      die "couldn't fetch $f. It isn't at the address below, or the server there wouldn't send it.
+$url
+$why
+Check your connection and paste the line again." ;;
+    *)
+      die "couldn't fetch $f. The connection to the address below failed.
+$url
+$why
+Check your connection and paste the line again." ;;
+  esac
+  got="$("$NODE_BIN" -e '
+    process.stdout.write(require("crypto").createHash("sha256").update(require("fs").readFileSync(process.argv[1])).digest("hex"));
+  ' "$FETCHED")" || die "couldn't check $f after fetching it, so it has not been used. Paste the line again."
+  if [ -z "$want" ] || [ "$got" != "$want" ]; then
+    die "the $f this script fetched is not the page it was written for, so it has not been used.
+Check your connection and paste the line again. If it stops here again, tell the person who gave you the line."
+  fi
+  # Not mv: a temporary file is readable by you alone, and the page should be like any other file in the folder.
+  cat "$FETCHED" >"$PAGES/$f" || die "couldn't put $f in $PAGES."
+  rm -f "$FETCHED"
+  trap - EXIT
+}
+
+ALL_FETCHED=1   # stays 1 when neither page was at hand, so the person has no readme on disk either
 for f in $PAGE_NAMES; do
   if [ -f "$HERE/$f" ]; then
+    ALL_FETCHED=0
     cp "$HERE/$f" "$PAGES/$f" || die "couldn't copy $f from $HERE."
   elif [ "$f" = method.md ] && [ -f "$HERE/../bin/stem.js" ]; then
     # method.md is Stem's guidance as `stem guide` prints it. In Stem's repo there is no copy beside this script,
     # so the page is written from the repo's own release.
+    ALL_FETCHED=0
     if [ ! -d "$HERE/../node_modules" ]; then
       say "Installing what the method page needs"
       # npm warns on stderr about the Node version even when all is well, so its words go to the file.
@@ -218,10 +272,9 @@ for f in $PAGE_NAMES; do
       >"$PAGES/$f" 2>"$PAGE_ERR" && [ -s "$PAGES/$f" ] \
       || die "couldn't write method.md. What went wrong is in $PAGE_ERR"
     rm -f "$PAGE_ERR"
-  elif [ "$f" = method.md ]; then
-    die "couldn't find or write method.md. Run this script from its place in the repository, or put method.md beside it."
   else
-    die "$f isn't beside this script. Put it there, then run this again."
+    say "Fetching $f"
+    fetch_page "$f"
   fi
 done
 say "Both pages are ready."
@@ -552,4 +605,10 @@ say ""
 say "To undo all of this: remove the key on the brain's Connect page, then delete $BASE"
 say "and $THOME_SHOWN, unless another folder uses this brain."
 [ "$ON_PATH" -eq 1 ] && say "Then run: npm unlink -g tapestry-operations-cli"
+if [ "$ALL_FETCHED" -eq 1 ]; then
+  say ""
+  say "The full steps to undo this, and what to do if the assistant's key may have been read, are here:"
+  say "https://github.com/aburra16/stem-releases/tree/main/assistant-setup"
+fi
 exit 0
+}
