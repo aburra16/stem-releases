@@ -464,8 +464,8 @@ TIGHT="$(printf '%s' "$WIRE" | jget data.tight)"
 [ -n "$TIGHT" ] || TIGHT="$(printf '%s' "$WIRE" | jget tight)"
 case "$TIGHT" in
   true)  say "The brain's own check says everything is in order." ;;
-  false) say "The brain's own check found something out of order. Ask the assistant to run: tapestry rules check-wire" ;;
-  *)     say "Couldn't read the brain's own check. Ask the assistant to run: tapestry rules check-wire" ;;
+  false) say "The brain's own check found something out of order. Ask the assistant to run: ./tapestry rules check-wire" ;;
+  *)     say "Couldn't read the brain's own check. Ask the assistant to run: ./tapestry rules check-wire" ;;
 esac
 
 # The pages are for one release of the method. A brain that doesn't hold it, because it isn't set up yet or is an
@@ -522,9 +522,11 @@ SESSION="$SESSION" BRAIN="$BRAIN" CONNECTOR="$CONNECTOR" HOSTED="$HOSTED" "$NODE
     "- Search the brain, follow the links, and name the note each fact came from. Say plainly what the brain doesn\u0027t hold, and mark a guess as a guess.",
     "- To answer, run `graph search` and read its names and passages. Then run `graph walk` from the keys you found, up to 100 in one call, and `graph list-relationships` for one entry\u0027s own links. `graph describe-node` reads one entry a call, so keep it for the few your answer rests on.",
     "- Before you read from the brain or write to it, read `method.md` and `which-command-does-what.md` in this folder, in full. They are the method and the commands.",
+    "- The command\u0027s manual is `.claude/skills/tapestry-operations/SKILL.md`. Claude Code loads it by itself. Any other assistant reads it when the two pages don\u0027t say enough.",
     "- The brain and the pages in this folder are the authority. If a note saved in your own memory disagrees with them, follow the brain and the pages, and say which note was stale.",
-    "- Before the first write of a session, run `tapestry whoami` and `tapestry rules check-wire` and say what they answer.",
+    "- Before the first write of a session, run `./tapestry whoami` and `./tapestry rules check-wire` and say what they answer.",
     "- Before you build from a new source, search for the names it uses, several to a search, and walk from what you find. Don\u0027t read the whole brain first.",
+    "- Run every `./tapestry` command one at a time, reads and checks included. Wait for one to finish before you start the next.",
     "- Write with one writer at a time, in batches of about 15 entries, the size that has been tried. A claim and its source are one entry, though they take two steps. A writing call costs seconds however many entries are in it, and more as the brain grows, so make fewer, fuller calls. Never run two writing commands at once: the brain has little spare memory, and several writers at once can stop its database.",
     "- Look up every name before you use it, a name you changed to avoid a clash included. If a write answers `already-exists`, stop and read that entry before you write to that name again: the next write would change the earlier entry. `graph history` with `--node <key>` shows what a write changed and the old values.",
     "- A write that times out, or that answers `outcome-unknown`, may have been saved. Read back before you send it again.",
@@ -535,7 +537,8 @@ SESSION="$SESSION" BRAIN="$BRAIN" CONNECTOR="$CONNECTOR" HOSTED="$HOSTED" "$NODE
   if (e.HOSTED === "1") lines.splice(lines.length - 2, 0, "- In your report after a build, say that this brain runs on a server, and that the people who run that server can read what was added.");
   if (e.CONNECTOR !== "none") lines.push("- The `tapestry` connector in this folder reaches the same brain. Use either; the command can do more.");
   lines.push("", "Written by connect-assistant.sh, which writes it again each time it runs.");
-  fs.writeFileSync(path.join(e.SESSION, "CLAUDE.md"), lines.join("\n") + "\n");
+  // The same instructions twice, since assistants differ in which of the two names they read.
+  for (const name of ["CLAUDE.md", "AGENTS.md"]) fs.writeFileSync(path.join(e.SESSION, name), lines.join("\n") + "\n");
 '
 
 say "Ready: $BASE"

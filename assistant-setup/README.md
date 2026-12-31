@@ -40,13 +40,13 @@ The script sets up Claude Code on this one folder. The Chat tab doesn't know you
 
 ## Another assistant
 
-The folder is built for Claude Code and tried with it. One other assistant has been tried with it too. An assistant that reads `CLAUDE.md` and can run commands can use the folder by running `./tapestry` there.
+The folder is built for Claude Code and tried with it. One other assistant has been tried with it too. The folder's instructions are in two files with the same text, `CLAUDE.md` and `AGENTS.md`. An assistant that reads either one and can run commands can use the folder by running `./tapestry` there.
 
 Opening the folder in another assistant connects that assistant to your brain. It can read and change the whole brain through `./tapestry`, and what it reads goes to the company that runs that assistant.
 
 The assistant's key is an admin's key, so whoever reads it can read your whole brain. A key can leave a machine by accident, when a folder is synced, zipped, shared, put under git or taken in whole by a tool. The assistant's folder holds no key, so sharing that folder doesn't share the key.
 
-An assistant that can run commands can still read the key on purpose. Claude Code is set to refuse to open the place where the key is kept. When that was tried on a made-up key, Claude Code refused with its file tools and with plain shell commands, and a small program that opened the file got through. Another assistant has only the line in `CLAUDE.md` that asks it not to look for the key. If your brain holds anything private, use Claude Code.
+An assistant that can run commands can still read the key on purpose. Claude Code is set to refuse to open the place where the key is kept. When that was tried on a made-up key, Claude Code refused with its file tools and with plain shell commands, and a small program that opened the file got through. Another assistant has only the line in its instructions that asks it not to look for the key. If your brain holds anything private, use Claude Code.
 
 ## The connector
 
@@ -58,7 +58,8 @@ The assistant's folder is `~/tapestry-assistant`, or the one you give with `--di
 
 | In the folder | What it is |
 |---|---|
-| `CLAUDE.md`, `.claude` | The assistant's instructions and settings |
+| `CLAUDE.md`, `AGENTS.md` | The assistant's instructions, the same text in both |
+| `.claude` | Settings for Claude Code, and its manual for the command |
 | `method.md`, `which-command-does-what.md` | The two pages the assistant reads first |
 | `tapestry` | The command the assistant runs to reach your brain, with the assistant's key already set |
 | `notes` | Your notes |

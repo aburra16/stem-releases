@@ -2,16 +2,16 @@
 
 ## Where you are
 
-This page is for Stem release 1.2.0 on firmware v2, which this brain runs. Stem's page, `method.md`, is your method and the `tapestry` skill is your manual for the commands. This note tells you which command does each thing the page asks. Every operation below is called as `tapestry <group> <operation>`; where only a name stands, the group is `graph`. In the assistant's folder, run the command as `./tapestry`. Put single quotes around every key, since it holds a `#`.
+This page is for Stem release 1.2.0 on firmware v2, which this brain runs. Stem's page, `method.md`, is your method and the `tapestry` skill is your manual for the commands. This note tells you which command does each thing the page asks. Every operation below is called as `./tapestry <group> <operation>`, from the assistant's folder; where only a name stands, the group is `graph`. Where another page writes `tapestry`, run `./tapestry`. Put single quotes around every key, since it holds a `#`.
 
 ## Start here
 
 Stem has two procedures: "building a graph from sources", `stem#400679`, and "answering from a graph", `stem#401461`. When the page isn't at hand, read the rules from the graph:
 
-1. `tapestry graph describe-node --node 'stem#400679'` gives what a node says of itself.
-2. `tapestry graph list-relationships --node 'stem#400679' --type IS_A_STEP_OF --direction in` lists its steps. `STARTS_WITH`, out of the procedure, gives the first one, and `CAN_BE_FOLLOWED_BY`, out of a step, the next. The steps are named "step N of …", so their order shows in the names.
-3. A step's entry holds only its title. Its text is on the act it asks for: `tapestry graph list-relationships --node <step> --type ASKS_FOR --direction out`, then `describe-node` on that act. Each step has one.
-4. `tapestry graph list-relationships --node 'stem#401305' --type CAN_COME_UP_IN --direction in` lists what can come up in step 1. Use the step's own key for the others.
+1. `./tapestry graph describe-node --node 'stem#400679'` gives what a node says of itself.
+2. `./tapestry graph list-relationships --node 'stem#400679' --type IS_A_STEP_OF --direction in` lists its steps. `STARTS_WITH`, out of the procedure, gives the first one, and `CAN_BE_FOLLOWED_BY`, out of a step, the next. The steps are named "step N of …", so their order shows in the names.
+3. A step's entry holds only its title. Its text is on the act it asks for: `./tapestry graph list-relationships --node <step> --type ASKS_FOR --direction out`, then `describe-node` on that act. Each step has one.
+4. `./tapestry graph list-relationships --node 'stem#401305' --type CAN_COME_UP_IN --direction in` lists what can come up in step 1. Use the step's own key for the others.
 5. The same command on a situation, with `--direction out` and no type, shows the acts it `PRESCRIBES` or `FORBIDS`. The forms that end in `_UNLESS_EXCEPTED` are rules as well. Read each act with `describe-node`.
 
 Don't search for a guide: search finds only word entries for that.
@@ -45,7 +45,7 @@ A value that names a node is written `tapestry:<key>`, as in `"source":"tapestry
 | Stating a condition; one condition that holds both | Make in `stem#400835`, then link condition to concept, `IS_A_CONDITION_OF` | One condition each, or one with "or" in its words |
 | Stating conditions complete | `add-to-concept --node <concept> --concept 'stem#400747'` | After the conditions |
 | Keeping an example or a phrase in words | `update-concept --concept <key> --description <text>` for a concept, `update-node --node <key> --concept <its kind> --description <text>` for a thing | It replaces the old text, so send all of it |
-| Declaring a relation node | Make in `99001`; fields `alias`, `description`. Link the first concept's superset to it, `IS_THE_DOMAIN_OF`, and the second's, `IS_THE_RANGE_OF`. For the inverse, `IS_THE_INVERSE_OF`. For the reads-through mark, `add-to-concept --concept 'stem#400688'` | Read `list-relationship-types` first. Links use the alias; fields use the node's key |
+| Declaring a relation node | Make in `99001`; fields `alias`, `description`. Link the first concept's superset to it, `IS_THE_DOMAIN_OF`, and the second's, `IS_THE_RANGE_OF`. For the inverse, `IS_THE_INVERSE_OF`. For the reads-through mark, `add-to-concept --concept 'stem#400688'` | Read `list-relationship-types` first: its answer lists them under `types`, each with its name in `type`. Links use the alias; fields use the node's key |
 | Stating a lift, strict or unless excepted | Declare the lifted relation, link it to the base relation with `IS_THE_LIFT_OF` or `IS_THE_UNLESS_EXCEPTED_LIFT_OF`, then link the kind to the thing with it | Stem's rule relations have their lifts already |
 | Declaring a frame | `create-concept`; `link-set --parent 'stem#401414'`; link `stem#401413` to it, `SUBSUMES`; for each slot `add-property --concept <frame> --name <slot> --type string --required true`; then `enumerate --property <slot key> --source <concept>` | Leave `--required` out for the period slot, and give it `stem#401343` as its source. Finish the frame before its first case |
 | Placing by a class thread; giving a trait | Make in the concept. For a thing that is there, `add-to-concept --node <key> --concept <key>` | `already-exists` means that name is taken in that concept and nothing was saved: see whether it is the same thing |
@@ -126,7 +126,7 @@ Don't read the whole brain to learn what it holds. That is a call an entry, and 
 
 ## Many things at once
 
-`batch --steps-file steps.json` runs up to 500 steps, all or nothing. A step is `{"op":…,"as":…,"inputs":{…}}`, and `op` is `create-element`, `add-relationship`, `remove-relationship`, `update-node` or `update-concept`. A later step can use `{"ref":"<label>"}` for a thing made under that label in `as`, but only where an input takes a key, never inside `fields`. So make things and their links in one batch, take the keys from `labels` in the answer, and make the claims about them in a second. A claim's two writes go in one batch, as two steps, and the claim still counts as one entry:
+`batch --steps-file steps.json` runs up to 500 steps, all or nothing. A step is `{"op":…,"as":…,"inputs":{…}}`, and `op` is `create-element`, `add-relationship`, `remove-relationship`, `update-node` or `update-concept`. Making a kind, or putting it under a wider one, can't be a step: run `create-concept` and `link-set` each as its own call, one at a time, before the batch that makes the kind's instances. A later step can use `{"ref":"<label>"}` for a thing made under that label in `as`, but only where an input takes a key, never inside `fields`. So make things and their links in one batch, take the keys from `labels` in the answer, and make the claims about them in a second. A claim's two writes go in one batch, as two steps, and the claim still counts as one entry:
 
 ```
 {"op":"create-element","as":"c1","inputs":{"concept":"stem#401417","name":"…","fields":{"subject":"tapestry:<key>","relation":"tapestry:<key>","object":"tapestry:<key>"}}}
@@ -139,13 +139,13 @@ A label in `as` takes no space. Keep a batch to about 15 entries, and never run 
 
 ## Check your work
 
-Run the first two before you build as well, and compare.
+Run the first two before you build as well, and compare. Run checks one at a time, as you do every command.
 
-1. `tapestry rules check-wire`: `tight` should be true.
-2. `tapestry --all-pages graph list-misfits`: names every node whose fields don't fit. With `--concept 'stem#401413'` it finds each claim that still lacks its source.
+1. `./tapestry rules check-wire`: `tight` should be true.
+2. `./tapestry --all-pages graph list-misfits`: names every node whose fields don't fit. On each page of the answer, `misfits` is the count so far, and the entries are under `elements`, with any that couldn't be judged. With `--concept 'stem#401413'` it finds each claim that still lacks its source.
 3. `describe-node --node <key>` and `list-relationships --node <key>`: read back a sample against the source, never every entry.
-4. Doubles: `tapestry --all-pages graph list-elements --concept <key> --limit 200` gives every name in a concept. Sort them and look at those that repeat or nearly do. For one thing under two names, `search --q <words> --concept <key>`.
-5. Things with no source: `tapestry --all-pages graph walk --from <source> --types IS_RECORDED_FROM --direction in --limit 200` gives every thing recorded from a source. If the answer's `complete` is false, the walk stopped early: page `list-relationships --node <source> --type IS_RECORDED_FROM --direction in --limit 200` instead. A thing that `list-elements` gives and no source reaches has none. Periods, quantities, lexicon entries and claims never have that link.
+4. Doubles: `./tapestry --all-pages graph list-elements --concept <key> --limit 200` gives every name in a concept. Sort them and look at those that repeat or nearly do. For one thing under two names, `search --q <words> --concept <key>`. In `list-elements`, `--concept` takes a kind's key; for a set, a superset included, give its key to `--set` instead. A set's key in `--concept` is refused with `not-a-concept`.
+5. Things with no source: `./tapestry --all-pages graph walk --from <source> --types IS_RECORDED_FROM --direction in --limit 200` gives every thing recorded from a source. If the answer's `complete` is false, the walk stopped early: page `list-relationships --node <source> --type IS_RECORDED_FROM --direction in --limit 200` instead. A thing that `list-elements` gives and no source reaches has none. Periods, quantities, lexicon entries and claims never have that link.
 
 Before you say a link isn't there, read the node's own links with `list-relationships --node <key>`. `graph walk` shows each node once, by one path, so when two nodes are joined by two links it shows only one of them.
 
@@ -169,7 +169,7 @@ If you trim answers with a script, don't guess their shape. `list-relationships`
     "cursor": null } }
 ```
 
-`data.node` is the entry you asked about. The `node` inside a link is the entry at its other end. A `cursor` that isn't null means there is another page. With `tapestry --all-pages`, `data` is a list of these, one a page. The list is called `matches` in `search`, `nodes` in `walk` and `lookup-nodes`, and `elements` in `list-elements`.
+`data.node` is the entry you asked about. The `node` inside a link is the entry at its other end. A `cursor` that isn't null means there is another page. With `./tapestry --all-pages`, `data` is a list of these, one a page. The list is called `matches` in `search`, `nodes` in `walk` and `lookup-nodes`, and `elements` in `list-elements`.
 
 ## If you have the connector and not the command
 
