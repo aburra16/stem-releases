@@ -7,11 +7,22 @@ One script sets up your machine. You do one thing by hand: add a key on your bra
 - Your brain's address, such as `https://<name>.tapestry.ninja`, and a browser where you're signed in to it as its owner.
 - A brain that has been through Set up. Open `<address>/explorer`; if it shows the Set up page, run both installs there first.
 - `git`, `npm` and Node 20 or newer. It has been tried on Node 22 and 24.
+- `curl`, if you paste the line below.
 - Claude Code. The desktop app's Code tab works.
 
-Run the script from this folder. It puts two pages into the assistant's folder: `which-command-does-what.md`, and `method.md`, the brain's method.
+You can paste one line into Terminal, or run the script from a copy of this folder. Either way it puts two pages into the assistant's folder: `which-command-does-what.md`, and `method.md`, the brain's method.
 
 ## Run it
+
+Paste this line into Terminal, with your brain's address at the end. It needs no copy of this folder.
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/aburra16/stem-releases/ea9779c523b8acdcf2e9f1bb09f25a8042bc7dda/assistant-setup/connect-assistant.sh) https://<name>.tapestry.ninja
+```
+
+The line fetches this script from the public kit at one fixed version. The script fetches its two pages from the kit, also at a fixed version, and checks each one against a fingerprint written in the script before using it. It fetches the command's code at one fixed commit.
+
+If you have a copy of this folder, you can run the script from it instead:
 
 ```bash
 bash connect-assistant.sh https://<name>.tapestry.ninja
@@ -19,14 +30,14 @@ bash connect-assistant.sh https://<name>.tapestry.ninja
 
 In order, it:
 
-1. Gets the assistant's two pages ready. If `method.md` isn't in this folder, the script writes it. That needs one small package and the few it depends on, which the script installs beside this folder the first time.
+1. Gets the assistant's two pages ready. A page that is in this folder is copied. If `method.md` isn't there but the program that writes it is, one folder up in `bin`, the script writes the page. That needs one small package and the few it depends on, which the script installs beside this folder the first time. Any other missing page is fetched from the public kit and checked.
 2. Fetches the `tapestry` command's code at one fixed commit, about 2 MB, and installs the command from it.
 3. Makes a key for the assistant, or uses the one this machine already has for this brain. It isn't your key. It stays on this machine, outside the assistant's folder.
 4. Tells you who can read a brain that runs on a server, prints the key to add and the address of your brain's Connect page, then waits.
 5. After you add the key and press Enter, signs in, runs the brain's own check, and looks up the brain's method. If the brain doesn't hold the method this kit is for, it stops and says so.
 6. Fills `~/tapestry-assistant`, the folder you open in Claude Code.
 
-If it stops because the key isn't an admin yet, add the key and run the same line with `--no-wait` on the end. Running it again keeps the key and the folder. If you used `--new-key`, leave it off the second time, or you get one more key.
+If it stops because the key isn't an admin yet, add the key and run the same line with `--no-wait` on the end. If you pasted the line, paste it again and add `--no-wait` after the address. Running it again keeps the key and the folder. If you used `--new-key`, leave it off the second time, or you get one more key.
 
 ## Then
 
@@ -80,7 +91,7 @@ Also outside it is the `tapestry` command on your PATH, put there by `npm link`.
 
 Remove the key on the brain's Connect page. The key stops being an admin, and anything it already has open may keep working until it closes.
 
-Then run the script again with `--new-key`:
+Then run the script again with `--new-key`. If you pasted the line, paste it again and add `--new-key` after the address. From a copy of this folder:
 
 ```bash
 bash connect-assistant.sh https://<name>.tapestry.ninja --new-key
